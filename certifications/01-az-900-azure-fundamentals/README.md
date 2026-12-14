@@ -5,7 +5,7 @@
 >
 > Bu doküman, AZ-900 müfredatının **14 konusunun** teorik anlatımlarını, karşılaştırma matrislerini, sınav ipuçlarını ve **350'yi aşkın** sınav formatında özgün quiz ve deneme sınavı sorusunu tek bir kaynakta birleştirir. **İçerik yalnızca resmî AZ-900 müfredatındaki konularla sınırlıdır**; müfredat dışı servisler (ör. yük dengeleme, AI/ML, DevOps, destek planları/SLA hesapları) kasıtlı olarak yer almaz.
 
-> 📱 **Nasıl okunur?** Her konu kendi klasöründe: `README.md` konu anlatımı, `quiz.md` gerekçeli sorular. Her sayfanın başında ve sonunda *İçindekiler / Quiz / Sonraki konu* linkleri var; telefonda konudan konuya kaydırmadan geçebilirsin. Sınavdan önceki gün: [⚡ Hızlı Tekrar Kartı](5-practice-exam/cheat-sheet.md).
+> 📱 **Nasıl okunur?** Her konu kendi klasöründe: `README.md` konu anlatımı, `quiz.md` gerekçeli sorular. Her sayfanın başında ve sonunda *İçindekiler / Quiz / Sonraki konu* linkleri var; telefonda konudan konuya kaydırmadan geçebilirsin. Sınavdan önceki gün: [⚡ Cheat Sheet: tüm sınav tek sayfada](cheat-sheet.md).
 
 ---
 
@@ -81,4 +81,4 @@ Resmî AZ-900 müfredatındaki her başlık aşağıdaki konulardan birinde anla
     - [4.1 Sınav Stratejisi ve Hazırlık Rehberi](5-practice-exam/README.md#51-sınav-stratejisi-ve-hazırlık-rehberi)
     - [4.2 50 Soruluk AZ-900 Deneme Sınavı](5-practice-exam/quiz.md)
     - [4.3 Puanlama ve Zayıf Alan Analizi](5-practice-exam/quiz.md#puan-tablosu)
-    - [⚡ Hızlı Tekrar Kartı (sınavdan önceki gün)](5-practice-exam/cheat-sheet.md)
+    - [⚡ Cheat Sheet: tüm sınav tek sayfada (sınavdan önceki gün)](cheat-sheet.md)
