@@ -4,17 +4,17 @@
 
 > Teori: [README.md](README.md) · Sınav alanı: *Describe Azure management and governance* (%30-35) · 21 soru
 >
-> Sorular **özgündür** ve sınav formatındadır (tek seçim, çoklu seçim, evet/hayır, eşleştirme, senaryo); gerçek sınav soruları gizlilik sözleşmesi (NDA) kapsamındadır ve burada kullanılmaz. Hedef: **≥ 17/21**.
-
-> 💡 Soruları çözdükten sonra alttaki **Cevap** butonuna tıklayarak gerekçeli çözümü inceleyebilirsiniz. Hedef: ≥ %80 başarı.
+> Sorular gerçek sınavdaki gibi **İngilizce**dir ve Microsoft'un resmî soru tiplerini kullanır: multiple choice, multiple answer, Yes/No, hot area (cümle tamamlama), drag and drop (eşleştirme), scenario series ("Does this meet the goal?"). Gerçek sınav soruları NDA kapsamında olduğu için kullanılmadı; sorular özgündür, kalıp ve ifadeler resmî Practice Assessment'la aynı tarzdadır. Önce cevabını ver, sonra `<details>` içindeki Türkçe gerekçeyi oku. Hedef: **≥ 17/21**.
 
 ---
 
 #### Soru 1: Tek seçim
-Bir şirket, çalışanlarının yalnızca **West Europe** ve **North Europe** bölgelerinde kaynak oluşturabilmesini istiyor. Hangi Azure özelliğini kullanmalıdır?
+Your company wants employees to be able to create resources only in the **West Europe** and **North Europe** regions.
 
-- A) Azure RBAC
-- B) Resource lock
+Which Azure feature should the company use?
+
+- A) Azure role-based access control (Azure RBAC)
+- B) Resource locks
 - C) Azure Policy
 - D) Microsoft Purview
 
@@ -24,12 +24,14 @@ Bir şirket, çalışanlarının yalnızca **West Europe** ve **North Europe** b
 </details>
 
 #### Soru 2: Tek seçim
-Bir yönetici, üretim resource group'undaki kaynakların **kazara silinmesini** önlemek ama ekiplerin ayarları değiştirmesine izin vermek istiyor. Ne yapmalıdır?
+An administrator wants to prevent the resources in a production resource group from being **deleted accidentally**, while still allowing teams to change their settings.
 
-- A) Resource group'a ReadOnly lock uygulamak
-- B) Resource group'a CanNotDelete (Delete) lock uygulamak
-- C) Ekiplere Reader rolü vermek
-- D) Bir Audit politikası atamak
+What should the administrator do?
+
+- A) Apply a ReadOnly lock to the resource group.
+- B) Apply a CanNotDelete (Delete) lock to the resource group.
+- C) Assign the Reader role to the teams.
+- D) Assign a policy that has the Audit effect.
 
 <details><summary>Cevap</summary>
 
@@ -37,23 +39,26 @@ Bir yönetici, üretim resource group'undaki kaynakların **kazara silinmesini**
 </details>
 
 #### Soru 3: Evet / Hayır
+For each of the following statements, select **Yes** if the statement is true. Otherwise, select **No**.
 
-- a) Owner rolüne sahip bir kullanıcı, CanNotDelete lock'ı olan bir kaynağı lock'ı kaldırmadan silebilir. — Evet: ☐ · Hayır: ☐
-- b) Bir resource group'a uygulanan lock, içindeki kaynaklara miras kalır. — Evet: ☐ · Hayır: ☐
-- c) ReadOnly lock, kaynağın okunmasına izin verir ama değiştirilmesini ve silinmesini engeller. — Evet: ☐ · Hayır: ☐
+NOTE: Each correct selection is worth one point.
+
+- a) A user who has the Owner role can delete a resource that has a CanNotDelete lock without removing the lock. — Yes: ☐ · No: ☐
+- b) A lock that is applied to a resource group is inherited by the resources in the resource group. — Yes: ☐ · No: ☐
+- c) A ReadOnly lock allows a resource to be read but prevents it from being modified or deleted. — Yes: ☐ · No: ☐
 
 <details><summary>Cevap</summary>
 
-**a) Hayır · b) Evet · c) Evet.** Lock'lar rol yetkisinden bağımsızdır; Owner da önce lock'ı kaldırmak zorundadır. Lock'lar alt kapsamlara miras kalır.
+**a) No · b) Yes · c) Yes.** Lock'lar rol yetkisinden bağımsızdır; Owner da önce lock'ı kaldırmak zorundadır. Lock'lar alt kapsamlara miras kalır.
 </details>
 
 #### Soru 4: Tek seçim
-Azure Policy ile Azure RBAC arasındaki fark en iyi hangisiyle açıklanır?
+Which statement **best** describes the difference between Azure Policy and Azure RBAC?
 
-- A) Policy kullanıcıların izinlerini, RBAC kaynakların özelliklerini yönetir
-- B) Policy kaynakların özelliklerinin kurallara uymasını, RBAC kullanıcıların hangi işlemleri yapabileceğini yönetir
-- C) İkisi de aynı işi yapar; Policy yalnızca daha yenidir
-- D) Policy yalnızca maliyeti, RBAC yalnızca güvenliği yönetir
+- A) Azure Policy manages user permissions, and Azure RBAC manages resource properties.
+- B) Azure Policy ensures that resource properties comply with rules, and Azure RBAC manages which actions users can perform.
+- C) They do the same thing; Azure Policy is just newer.
+- D) Azure Policy manages only cost, and Azure RBAC manages only security.
 
 <details><summary>Cevap</summary>
 
@@ -61,12 +66,14 @@ Azure Policy ile Azure RBAC arasındaki fark en iyi hangisiyle açıklanır?
 </details>
 
 #### Soru 5: Tek seçim
-Bir kuruluş, kendi güvenlik standardını oluşturan **20 politika tanımını** tek bir birim olarak birçok subscription'a atamak ve uyumluluğu tek bir yerden izlemek istiyor. Hangisini kullanmalıdır?
+An organization wants to assign the **20 policy definitions** that make up its security standard to many subscriptions as a single unit, and to monitor compliance from one place.
 
-- A) Resource lock
-- B) Policy initiative
-- C) Management group
-- D) Tag
+What should the organization use?
+
+- A) A resource lock
+- B) A policy initiative
+- C) A management group
+- D) A tag
 
 <details><summary>Cevap</summary>
 
@@ -74,7 +81,9 @@ Bir kuruluş, kendi güvenlik standardını oluşturan **20 politika tanımını
 </details>
 
 #### Soru 6: Tek seçim
-Bir şirket, yeni politikasının mevcut dağıtımları bozup bozmayacağını görmek istiyor; uyumsuz kaynakların **engellenmesini değil**, yalnızca **raporlanmasını** istiyor. Hangi politika etkisini seçmelidir?
+Your company wants to see whether a new policy would break existing deployments. Noncompliant resources must **not be blocked**; they must only be **reported**.
+
+Which policy effect should you use?
 
 - A) Deny
 - B) Audit
@@ -87,25 +96,33 @@ Bir şirket, yeni politikasının mevcut dağıtımları bozup bozmayacağını 
 </details>
 
 #### Soru 7: Eşleştirme
-Her politika etkisini davranışıyla eşleştirin: **Deny · Audit · Modify · DeployIfNotExists**
+Match the Azure Policy effects to the correct behaviors.
 
-1. Eksik tanılama ayarını otomatik olarak dağıtır.
-2. Kurala aykırı oluşturma isteğini reddeder.
-3. Oluşturma sırasında eksik bir tag'i ekler.
-4. Uyumsuz kaynağa izin verir ama raporlar.
+To answer, drag the appropriate effect from the column on the left to its behavior on the right. Each effect may be used once, more than once, or not at all.
+
+NOTE: Each correct match is worth one point.
+
+**Effects:** Deny · Audit · Modify · DeployIfNotExists
+
+1. Automatically deploys a missing diagnostic setting. — ☐
+2. Rejects a create request that violates the rule. — ☐
+3. Adds a missing tag during creation. — ☐
+4. Allows a noncompliant resource but reports it. — ☐
 
 <details><summary>Cevap</summary>
 
 **1 → DeployIfNotExists · 2 → Deny · 3 → Modify · 4 → Audit.**
 </details>
 
-#### Soru 8: Senaryo
-Bir şirket, tüm subscription'larındaki (şu an 40, her ay yenileri ekleniyor) kaynakların zorunlu `costCenter` tag'ine sahip olmasını istiyor. Yönetim yükünü **en aza** indirmek için politikayı nereye atamalıdır?
+#### Soru 8: Tek seçim
+Your company wants all resources in all its subscriptions to have a mandatory `costCenter` tag. The company currently has 40 subscriptions and adds new subscriptions every month.
 
-- A) Her resource group'a ayrı ayrı
-- B) Her subscription'a ayrı ayrı
-- C) Subscription'ları içeren management group'a
-- D) Her kaynağa ayrı ayrı
+To **minimize administrative effort**, where should you assign the policy?
+
+- A) To each resource group separately
+- B) To each subscription separately
+- C) To the management group that contains the subscriptions
+- D) To each resource separately
 
 <details><summary>Cevap</summary>
 
@@ -113,23 +130,28 @@ Bir şirket, tüm subscription'larındaki (şu an 40, her ay yenileri ekleniyor)
 </details>
 
 #### Soru 9: Evet / Hayır
+For each of the following statements, select **Yes** if the statement is true. Otherwise, select **No**.
 
-- a) Deny etkili bir politika atandığında, kurala aykırı **mevcut** kaynaklar otomatik olarak silinir. — Evet: ☐ · Hayır: ☐
-- b) Azure Policy, mevcut kaynakların uyumluluk durumunu bir panoda gösterir. — Evet: ☐ · Hayır: ☐
-- c) Azure Policy'yi management group, subscription veya resource group kapsamına atayabilirsiniz. — Evet: ☐ · Hayır: ☐
+NOTE: Each correct selection is worth one point.
+
+- a) When a policy that has the Deny effect is assigned, **existing** resources that violate the rule are deleted automatically. — Yes: ☐ · No: ☐
+- b) Azure Policy shows the compliance state of existing resources in a dashboard. — Yes: ☐ · No: ☐
+- c) You can assign Azure Policy at the management group, subscription, or resource group scope. — Yes: ☐ · No: ☐
 
 <details><summary>Cevap</summary>
 
-**a) Hayır · b) Evet · c) Evet.** Mevcut uyumsuz kaynaklar silinmez, "non-compliant" olarak raporlanır; düzeltme için remediation task veya elle müdahale gerekir.
+**a) No · b) Yes · c) Yes.** Mevcut uyumsuz kaynaklar silinmez, "non-compliant" olarak raporlanır; düzeltme için remediation task veya elle müdahale gerekir.
 </details>
 
 #### Soru 10: Tek seçim
-Bir yönetici, kritik bir storage account'a **ReadOnly** lock uyguladıktan sonra bir uygulamanın hesabın erişim anahtarlarını listeleyemediğini fark ediyor. Bunun sebebi nedir?
+After applying a **ReadOnly** lock to a critical storage account, an administrator notices that an application can no longer list the access keys of the account.
 
-- A) Lock, storage account'taki tüm blob'ları şifreledi
-- B) ReadOnly lock, anahtar listeleme gibi Resource Manager üzerinden yapılan bazı POST işlemlerini de engeller
-- C) Uygulamanın rolü otomatik olarak Reader'a düşürüldü
-- D) Lock, storage account'u başka bir bölgeye taşıdı
+What is the cause?
+
+- A) The lock encrypted all the blobs in the storage account.
+- B) A ReadOnly lock also blocks some POST operations through Azure Resource Manager, such as listing keys.
+- C) The role of the application was automatically downgraded to Reader.
+- D) The lock moved the storage account to another region.
 
 <details><summary>Cevap</summary>
 
@@ -137,7 +159,9 @@ Bir yönetici, kritik bir storage account'a **ReadOnly** lock uyguladıktan sonr
 </details>
 
 #### Soru 11: Tek seçim
-Bir şirketin veri ekibi; Azure SQL Database, Azure Data Lake, on-prem SQL Server ve Amazon S3'teki verilerin **tek bir haritasını** çıkarmak, hassas verileri **otomatik sınıflandırmak** ve verinin hangi kaynaktan geldiğini (soy ağacı) görmek istiyor. Hangi çözümü kullanmalıdır?
+A data team wants to create a **single map** of the data in Azure SQL Database, Azure Data Lake, on-premises SQL Server, and Amazon S3, **automatically classify** sensitive data, and see where the data came from (lineage).
+
+Which solution should the team use?
 
 - A) Azure Policy
 - B) Microsoft Purview
@@ -150,12 +174,14 @@ Bir şirketin veri ekibi; Azure SQL Database, Azure Data Lake, on-prem SQL Serve
 </details>
 
 #### Soru 12: Çoklu seçim (iki doğru cevap)
-Microsoft Purview ile **hangi ikisi** yapılabilir?
+Which **two** tasks can you perform by using Microsoft Purview? Each correct answer presents a complete solution.
 
-- A) Kredi kartı numarası gibi hassas verileri otomatik keşfedip sınıflandırmak
-- B) Kullanıcılara MFA zorunluluğu getirmek
-- C) Veri kaynaklarını tarayıp aranabilir bir veri kataloğu ve veri soy ağacı (lineage) oluşturmak
-- D) Sanal makinelerin boyutunu otomatik büyütmek
+NOTE: Each correct selection is worth one point.
+
+- A) Automatically discover and classify sensitive data, such as credit card numbers
+- B) Require MFA for users
+- C) Scan data sources to build a searchable data catalog and data lineage
+- D) Automatically increase the size of virtual machines
 
 <details><summary>Cevap</summary>
 
@@ -163,33 +189,41 @@ Microsoft Purview ile **hangi ikisi** yapılabilir?
 </details>
 
 #### Soru 13: Tek seçim
-Bir denetçi, abonelikteki hangi kaynakların kurumun **"yalnızca West Europe'ta kaynak açılabilir"** kuralına **uymadığını** görmek istiyor. Hangi aracın raporuna bakmalıdır?
+An auditor wants to see which resources in a subscription **do not comply** with the company rule that "resources can be created only in West Europe."
 
-- A) Azure Policy compliance (uyumluluk) panosu
-- B) Azure RBAC rol atamaları
-- C) Resource lock listesi
-- D) Resource tag'leri
+Which report should the auditor review?
+
+- A) The Azure Policy compliance dashboard
+- B) Azure RBAC role assignments
+- C) The list of resource locks
+- D) Resource tags
 
 <details><summary>Cevap</summary>
 
 **A.** Azure Policy, kaynakların kurallara uyumunu değerlendirir ve uyumsuz kaynakları compliance panosunda listeler. RBAC kimin ne yapabileceğini, lock silme/değiştirme korumasını, tag meta veriyi gösterir.
 </details>
 
-#### Soru 14: Senaryo
-Bir ekip, her gece otomatik olarak bir test resource group'unu silip yeniden oluşturan bir pipeline çalıştırıyor. Bir yönetici bu RG'ye CanNotDelete lock koyduktan sonra pipeline hata vermeye başladı. **En doğru** çözüm hangisidir?
+#### Soru 14: Senaryo serisi
+Note: This question is part of a series of questions that present the same scenario. Each question in the series contains a unique solution that might meet the stated goals. Some question sets might have more than one correct solution, while others might not have a correct solution.
 
-- A) Pipeline'ın kimliğine Owner rolü vermek
-- B) Lock'ı test RG'sinden kaldırmak (lock'ı üretim kaynaklarında tutmak)
-- C) Lock'ı ReadOnly'ye çevirmek
-- D) Bir Audit politikası atamak
+A team runs a pipeline that automatically deletes and re-creates a test resource group every night. After an administrator applies a CanNotDelete lock to the resource group, the pipeline starts to fail. You need to ensure that the pipeline succeeds.
+
+Solution: You assign the Owner role to the identity that the pipeline uses.
+
+Does this meet the goal?
+
+- A) Yes
+- B) No
 
 <details><summary>Cevap</summary>
 
-**B.** Lock rol yetkisinden bağımsızdır; Owner olmak (A) silmeyi sağlamaz. ReadOnly (C) durumu kötüleştirir. Düzenli silinen test kaynakları için lock uygun değildir; lock kalıcı/üretim kaynakları içindir.
+**B (No).** Lock rol yetkisinden bağımsızdır; Owner olmak silmeyi sağlamaz. Doğru çözüm **lock'ı test RG'sinden kaldırmaktır** (lock'ı kalıcı/üretim kaynaklarında tutmak). ReadOnly'ye çevirmek durumu kötüleştirir; Audit politikası lock'ı etkilemez.
 </details>
 
 #### Soru 15: Cümle tamamlama
-"Azure Policy'de, ilişkili bir kaynak veya ayar mevcut değilse onu **otomatik olarak dağıtan** etkiye \_\_\_\_\_\_\_\_\_\_ denir."
+Select the answer that correctly completes the sentence.
+
+> In Azure Policy, the effect that **automatically deploys** a related resource or setting when it does not exist is called **[answer choice]**.
 
 - A) Append
 - B) AuditIfNotExists
@@ -202,36 +236,47 @@ Bir ekip, her gece otomatik olarak bir test resource group'unu silip yeniden olu
 </details>
 
 #### Soru 16: Evet / Hayır
+For each of the following statements, select **Yes** if the statement is true. Otherwise, select **No**.
 
-- a) Resource lock'lar subscription, resource group veya tek kaynak düzeyinde uygulanabilir. — Evet: ☐ · Hayır: ☐
-- b) CanNotDelete lock'lı bir storage account'taki blob'lar da silinemez. — Evet: ☐ · Hayır: ☐
-- c) Owner rolündeki bir kullanıcı da lock'lı kaynağı lock'ı kaldırmadan silemez. — Evet: ☐ · Hayır: ☐
+NOTE: Each correct selection is worth one point.
+
+- a) Resource locks can be applied at the subscription, resource group, or individual resource level. — Yes: ☐ · No: ☐
+- b) The blobs in a storage account that has a CanNotDelete lock cannot be deleted. — Yes: ☐ · No: ☐
+- c) Even a user who has the Owner role cannot delete a locked resource without removing the lock. — Yes: ☐ · No: ☐
 
 <details><summary>Cevap</summary>
 
-**a) Evet · b) Hayır · c) Evet.** Lock kaynağın kendisini (storage account'u) korur, içindeki veriyi değil. Lock rol yetkisinden bağımsızdır: Owner bile önce lock'ı kaldırmalıdır.
+**a) Yes · b) No · c) Yes.** Lock kaynağın kendisini (storage account'u) korur, içindeki veriyi değil. Lock rol yetkisinden bağımsızdır: Owner bile önce lock'ı kaldırmalıdır.
 </details>
 
 #### Soru 17: Eşleştirme
-Her gereksinimi doğru araçla eşleştirin: **Azure Policy · RBAC · Resource lock · Microsoft Purview**
+Match the Azure tools to the correct requirements.
 
-1. Pazarlama ekibi yalnızca kendi resource group'undaki kaynakları yönetebilsin.
-2. Yalnızca onaylı VM boyutları kullanılabilsin.
-3. Ağ omurgası kaynakları kazara silinmesin.
-4. Hangi veri kaynaklarında kişisel veri olduğu bilinsin.
+To answer, drag the appropriate tool from the column on the left to its requirement on the right. Each tool may be used once, more than once, or not at all.
+
+NOTE: Each correct match is worth one point.
+
+**Tools:** Azure Policy · Azure RBAC · Resource locks · Microsoft Purview
+
+1. The marketing team must be able to manage only the resources in its own resource group. — ☐
+2. Only approved virtual machine sizes must be allowed. — ☐
+3. Core network resources must not be deleted accidentally. — ☐
+4. The company must know which data sources contain personal data. — ☐
 
 <details><summary>Cevap</summary>
 
-**1 → RBAC** (kim ne yapabilir, RG kapsamında Contributor) · **2 → Azure Policy** (izin verilen SKU'lar) · **3 → Resource lock** (CanNotDelete) · **4 → Microsoft Purview** (veri keşfi ve sınıflandırma).
+**1 → Azure RBAC** (kim ne yapabilir, RG kapsamında Contributor) · **2 → Azure Policy** (izin verilen SKU'lar) · **3 → Resource locks** (CanNotDelete) · **4 → Microsoft Purview** (veri keşfi ve sınıflandırma).
 </details>
 
 #### Soru 18: Tek seçim
-Bir şirket, kaynaklara `env` tag'inin **resource group'tan otomatik olarak kopyalanmasını** ve mevcut tag'siz kaynakların da düzeltilmesini istiyor. Ne yapmalıdır?
+Your company wants the `env` tag to be **copied automatically from the resource group** to its resources, and wants existing resources that lack the tag to be fixed as well.
 
-- A) Resource group'a tag vermek yeterlidir; tag'ler otomatik miras alınır
-- B) *Inherit a tag from the resource group* gibi **Modify** etkili bir politika atamak ve mevcut kaynaklar için **remediation task** çalıştırmak
-- C) Resource group'a ReadOnly lock uygulamak
-- D) Tüm kullanıcılara Contributor rolü vermek
+What should you do?
+
+- A) Add the tag to the resource group; tags are inherited automatically.
+- B) Assign a policy that has the **Modify** effect, such as *Inherit a tag from the resource group*, and run a **remediation task** for existing resources.
+- C) Apply a ReadOnly lock to the resource group.
+- D) Assign the Contributor role to all users.
 
 <details><summary>Cevap</summary>
 
@@ -239,12 +284,14 @@ Bir şirket, kaynaklara `env` tag'inin **resource group'tan otomatik olarak kopy
 </details>
 
 #### Soru 19: Tek seçim
-Bir şirket, geliştirme aboneliğinde yalnızca **VM, VNet ve storage account** oluşturulabilmesini, diğer tüm kaynak türlerinin (ör. veritabanları) engellenmesini istiyor. Hangi çözüm uygundur?
+Your company wants to allow only **virtual machines, virtual networks, and storage accounts** to be created in a development subscription. All other resource types, such as databases, must be blocked.
 
-- A) Abonelik kapsamında *Allowed resource types* Azure Policy tanımını Deny etkisiyle atamak
-- B) Aboneliğe CanNotDelete lock uygulamak
-- C) Geliştiricilere Reader rolü vermek
-- D) Tüm kaynaklara `env=dev` tag'i eklemek
+What should you do?
+
+- A) Assign the *Allowed resource types* Azure Policy definition with the Deny effect at the subscription scope.
+- B) Apply a CanNotDelete lock to the subscription.
+- C) Assign the Reader role to the developers.
+- D) Add the `env=dev` tag to all resources.
 
 <details><summary>Cevap</summary>
 
@@ -252,12 +299,18 @@ Bir şirket, geliştirme aboneliğinde yalnızca **VM, VNet ve storage account**
 </details>
 
 #### Soru 20: Eşleştirme
-Her Azure Policy kavramını tanımıyla eşleştirin: **Policy definition · Policy assignment · Initiative · Compliance**
+Match the Azure Policy concepts to the correct descriptions.
 
-1. Kuralın belirli bir kapsama (management group, subscription, resource group) uygulanması
-2. Koşulu ve etkiyi (ör. Deny) içeren kural
-3. Kaynakların kurallara uyup uymadığını gösteren değerlendirme sonucu
-4. Birlikte yönetilen birden çok kural tanımının grubu
+To answer, drag the appropriate concept from the column on the left to its description on the right. Each concept may be used once, more than once, or not at all.
+
+NOTE: Each correct match is worth one point.
+
+**Concepts:** Policy definition · Policy assignment · Initiative · Compliance
+
+1. Applying a rule to a specific scope (management group, subscription, or resource group) — ☐
+2. A rule that contains a condition and an effect, such as Deny — ☐
+3. The evaluation result that shows whether resources comply with the rules — ☐
+4. A group of multiple rule definitions that are managed together — ☐
 
 <details><summary>Cevap</summary>
 
@@ -265,12 +318,18 @@ Her Azure Policy kavramını tanımıyla eşleştirin: **Policy definition · Po
 </details>
 
 #### Soru 21: Eşleştirme
-Her ihtiyacı Microsoft Purview yeteneğiyle eşleştirin: **Data discovery · Data catalog · Data classification · Data lineage**
+Match the Microsoft Purview capabilities to the correct requirements.
 
-1. "Bu rapordaki veri hangi kaynaktan geliyor, hangi işlemlerden geçti?"
-2. "Kuruluşun hangi sistemlerinde veri var?" sorusu için kaynakları otomatik taramak
-3. Kullanıcıların veri varlıklarını aranabilir bir listede bulması
-4. Kredi kartı numarası içeren sütunların otomatik etiketlenmesi
+To answer, drag the appropriate capability from the column on the left to its requirement on the right. Each capability may be used once, more than once, or not at all.
+
+NOTE: Each correct match is worth one point.
+
+**Capabilities:** Data discovery · Data catalog · Data classification · Data lineage
+
+1. Understanding which source the data in a report came from and which processes it went through — ☐
+2. Automatically scanning sources to answer the question "Which systems in the organization contain data?" — ☐
+3. Allowing users to find data assets in a searchable list — ☐
+4. Automatically labeling columns that contain credit card numbers — ☐
 
 <details><summary>Cevap</summary>
 

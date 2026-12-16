@@ -4,14 +4,12 @@
 
 > Teori: [README.md](README.md) · Sınav alanı: *Describe Azure architecture and services* (%35-40) · 25 soru
 >
-> Sorular **özgündür** ve sınav formatındadır (tek seçim, çoklu seçim, evet/hayır, eşleştirme, senaryo). Gerçek sınav soruları gizlilik sözleşmesi (NDA) kapsamındadır ve burada kullanılmaz. Hedef: **≥ 20/25**.
-
-> 💡 Soruları çözdükten sonra alttaki **Cevap** butonuna tıklayarak gerekçeli çözümü inceleyebilirsiniz. Hedef: ≥ %80 başarı.
+> Sorular gerçek sınavdaki gibi **İngilizce**dir ve Microsoft'un resmî soru tiplerini kullanır: multiple choice, multiple answer, Yes/No, hot area (cümle tamamlama), drag and drop (eşleştirme). Gerçek sınav soruları NDA kapsamında olduğu için kullanılmadı; sorular özgündür, kalıp ve ifadeler resmî Practice Assessment'la aynı tarzdadır. Önce cevabını ver, sonra `<details>` içindeki Türkçe gerekçeyi oku. Hedef: **≥ 20/25**.
 
 ---
 
 #### Soru 1: Tek seçim
-Microsoft'un bulut tabanlı kimlik ve erişim yönetimi servisi hangisidir?
+Which Microsoft service is a cloud-based identity and access management service?
 
 - A) Microsoft Entra Domain Services
 - B) Microsoft Entra ID
@@ -23,13 +21,15 @@ Microsoft'un bulut tabanlı kimlik ve erişim yönetimi servisi hangisidir?
 **B.** Entra ID (eski adı Azure AD), kullanıcı, grup, uygulama ve cihaz kimliklerini yöneten bulut kimlik servisidir. Domain Services klasik AD özelliklerini yönetilen olarak sunar; Policy kaynak kurallarıdır; Defender güvenlik duruşudur.
 </details>
 
-#### Soru 2: Senaryo
-Bir şirket, **LDAP ve Kerberos** kullanan ve sunucularının **domain'e katılmasını** gerektiren eski bir uygulamayı Azure VM'lerine taşıyacak. Şirket domain controller kurmak, yamalamak ve yedeklemek istemiyor. Hangi servisi kullanmalıdır?
+#### Soru 2: Tek seçim
+Your company plans to migrate a legacy application to Azure virtual machines. The application uses **LDAP and Kerberos** and requires the servers to be **joined to a domain**. The company does not want to deploy, patch, or back up domain controllers.
+
+Which service should the company use?
 
 - A) Microsoft Entra ID
 - B) Microsoft Entra Domain Services
 - C) Microsoft Entra External ID
-- D) Azure RBAC
+- D) Azure role-based access control (Azure RBAC)
 
 <details><summary>Cevap</summary>
 
@@ -37,23 +37,26 @@ Bir şirket, **LDAP ve Kerberos** kullanan ve sunucularının **domain'e katılm
 </details>
 
 #### Soru 3: Evet / Hayır
+For each of the following statements, select **Yes** if the statement is true. Otherwise, select **No**.
 
-- a) Microsoft Entra ID, OAuth 2.0, OpenID Connect ve SAML gibi modern protokolleri kullanır. — Evet: ☐ · Hayır: ☐
-- b) Microsoft Entra ID, sanal makinelerin geleneksel domain join işlemini doğrudan sağlar. — Evet: ☐ · Hayır: ☐
-- c) Microsoft Entra ID, Microsoft 365 ve Azure'un kullandığı bulut tabanlı kimlik servisidir. — Evet: ☐ · Hayır: ☐
+NOTE: Each correct selection is worth one point.
+
+- a) Microsoft Entra ID uses modern protocols such as OAuth 2.0, OpenID Connect, and SAML. — Yes: ☐ · No: ☐
+- b) Microsoft Entra ID directly provides the traditional domain join of virtual machines. — Yes: ☐ · No: ☐
+- c) Microsoft Entra ID is the cloud-based identity service that is used by Microsoft 365 and Azure. — Yes: ☐ · No: ☐
 
 <details><summary>Cevap</summary>
 
-**a) Evet · b) Hayır · c) Evet.** Geleneksel domain join (Kerberos/LDAP/GPO) Entra **Domain Services**'tır. Entra ID, Microsoft'un bulut tabanlı kimlik ve erişim yönetimi servisidir.
+**a) Yes · b) No · c) Yes.** Geleneksel domain join (Kerberos/LDAP/GPO) Entra **Domain Services**'tır. Entra ID, Microsoft'un bulut tabanlı kimlik ve erişim yönetimi servisidir.
 </details>
 
 #### Soru 4: Tek seçim
-Aşağıdaki ifadelerden hangisi **Microsoft Entra ID ile kurum içi Active Directory (AD DS)** arasındaki farkı doğru anlatır?
+Which statement correctly describes the difference between **Microsoft Entra ID** and **on-premises Active Directory Domain Services (AD DS)**?
 
-- A) Entra ID Kerberos ve LDAP ile domain join sağlar; AD DS yalnızca bulutta çalışır
-- B) Entra ID, HTTP/HTTPS tabanlı modern protokolleri (SAML, OAuth 2.0, OpenID Connect) kullanan bulut kimlik servisidir; AD DS ise Kerberos/LDAP kullanan, kendi domain controller'larınızda çalışan klasik dizin servisidir
-- C) İkisi de tamamen aynı servisin farklı adlarıdır
-- D) Entra ID yalnızca fiziksel sunucuları yönetir
+- A) Entra ID provides domain join by using Kerberos and LDAP, and AD DS runs only in the cloud.
+- B) Entra ID is a cloud identity service that uses modern HTTP/HTTPS-based protocols (SAML, OAuth 2.0, OpenID Connect), and AD DS is a traditional directory service that uses Kerberos and LDAP and runs on your own domain controllers.
+- C) They are different names for exactly the same service.
+- D) Entra ID manages only physical servers.
 
 <details><summary>Cevap</summary>
 
@@ -61,11 +64,13 @@ Aşağıdaki ifadelerden hangisi **Microsoft Entra ID ile kurum içi Active Dire
 </details>
 
 #### Soru 5: Çoklu seçim (iki doğru cevap)
-Aşağıdakilerden **hangi ikisi** Microsoft Entra ID'nin faydalarındandır?
+Which **two** are benefits of Microsoft Entra ID? Each correct answer presents a complete solution.
+
+NOTE: Each correct selection is worth one point.
 
 - A) Self-service password reset
-- B) Sanal makine yedekleme
-- C) SaaS uygulamalarına single sign-on
+- B) Virtual machine backup
+- C) Single sign-on (SSO) to SaaS applications
 - D) Storage account redundancy
 
 <details><summary>Cevap</summary>
@@ -74,12 +79,18 @@ Aşağıdakilerden **hangi ikisi** Microsoft Entra ID'nin faydalarındandır?
 </details>
 
 #### Soru 6: Eşleştirme
-Her ifadeyi **Authentication** veya **Authorization** ile eşleştirin.
+Match the concepts to the correct descriptions.
 
-1. Kullanıcının iddia ettiği kişi olduğunu kanıtlaması
-2. Kullanıcının bir resource group'ta Reader olması
-3. Şifre ve Authenticator bildirimiyle giriş
-4. Kullanıcının bir VM'i silip silemeyeceğine karar verilmesi
+To answer, drag the appropriate concept from the column on the left to its description on the right. Each concept may be used once, more than once, or not at all.
+
+NOTE: Each correct match is worth one point.
+
+**Concepts:** Authentication · Authorization
+
+1. A user proves that they are who they claim to be. — ☐
+2. A user has the Reader role on a resource group. — ☐
+3. A user signs in by using a password and a Microsoft Authenticator notification. — ☐
+4. The system decides whether a user can delete a virtual machine. — ☐
 
 <details><summary>Cevap</summary>
 
@@ -87,11 +98,11 @@ Her ifadeyi **Authentication** veya **Authorization** ile eşleştirin.
 </details>
 
 #### Soru 7: Tek seçim
-Kullanıcıların **bir kez** giriş yaparak Microsoft 365, Salesforce ve şirket içi web uygulamalarına tekrar şifre girmeden erişmesini sağlayan özellik hangisidir?
+Which feature allows users to sign in **once** and then access Microsoft 365, Salesforce, and internal web applications without entering a password again?
 
-- A) Multi-factor authentication
+- A) Multifactor authentication (MFA)
 - B) Conditional Access
-- C) Single sign-on
+- C) Single sign-on (SSO)
 - D) Passwordless authentication
 
 <details><summary>Cevap</summary>
@@ -100,12 +111,12 @@ Kullanıcıların **bir kez** giriş yaparak Microsoft 365, Salesforce ve şirke
 </details>
 
 #### Soru 8: Tek seçim
-Aşağıdakilerden hangisi **multi-factor authentication** örneğidir?
+Which of the following is an example of **multifactor authentication (MFA)**?
 
-- A) Kullanıcının şifresini ve ardından güvenlik sorusunun cevabını girmesi
-- B) Kullanıcının şifresini girmesi ve telefonundaki Microsoft Authenticator bildirimini onaylaması
-- C) Kullanıcının iki farklı şifre girmesi
-- D) Kullanıcının tek bir uzun parola kullanması
+- A) A user enters a password and then the answer to a security question.
+- B) A user enters a password and then approves a Microsoft Authenticator notification on their phone.
+- C) A user enters two different passwords.
+- D) A user uses a single long passphrase.
 
 <details><summary>Cevap</summary>
 
@@ -113,27 +124,35 @@ Aşağıdakilerden hangisi **multi-factor authentication** örneğidir?
 </details>
 
 #### Soru 9: Eşleştirme
-Her kimlik doğrulama faktörünü türüyle eşleştirin: **Bildiğin · Sahip olduğun · Olduğun**
+Match the authentication factors to the correct factor types.
 
-1. Parmak izi
-2. PIN
-3. FIDO2 güvenlik anahtarı
-4. Yüz tanıma
-5. Şifre
+To answer, drag the appropriate factor type from the column on the left to its authentication factor on the right. Each factor type may be used once, more than once, or not at all.
+
+NOTE: Each correct match is worth one point.
+
+**Factor types:** Something you know · Something you have · Something you are
+
+1. A fingerprint — ☐
+2. A PIN — ☐
+3. A FIDO2 security key — ☐
+4. Facial recognition — ☐
+5. A password — ☐
 
 <details><summary>Cevap</summary>
 
-**1 → Olduğun · 2 → Bildiğin · 3 → Sahip olduğun · 4 → Olduğun · 5 → Bildiğin.**
+**1 → Something you are · 2 → Something you know · 3 → Something you have · 4 → Something you are · 5 → Something you know.**
 </details>
 
 #### Soru 10: Çoklu seçim (üç doğru cevap)
-Microsoft'un passwordless kimlik doğrulama seçenekleri hangileridir?
+Which **three** are passwordless authentication options that Microsoft provides? Each correct answer presents a complete solution.
+
+NOTE: Each correct selection is worth one point.
 
 - A) Windows Hello for Business
-- B) SMS ile tek kullanımlık kod + şifre
-- C) Microsoft Authenticator (phone sign-in / passkey)
-- D) FIDO2 güvenlik anahtarları
-- E) Güvenlik soruları
+- B) A one-time code sent by SMS, combined with a password
+- C) Microsoft Authenticator (phone sign-in or passkey)
+- D) FIDO2 security keys
+- E) Security questions
 
 <details><summary>Cevap</summary>
 
@@ -141,23 +160,28 @@ Microsoft'un passwordless kimlik doğrulama seçenekleri hangileridir?
 </details>
 
 #### Soru 11: Evet / Hayır
+For each of the following statements, select **Yes** if the statement is true. Otherwise, select **No**.
 
-- a) Passwordless kimlik doğrulama, şifreye göre phishing saldırılarına daha dayanıklıdır. — Evet: ☐ · Hayır: ☐
-- b) Windows Hello for Business, kullanıcının cihazına bağlı biyometri veya PIN kullanır. — Evet: ☐ · Hayır: ☐
-- c) Passwordless yöntemler, kullanıcı deneyimini zorlaştırdığı için yalnızca yöneticilere önerilir. — Evet: ☐ · Hayır: ☐
+NOTE: Each correct selection is worth one point.
+
+- a) Passwordless authentication is more resistant to phishing attacks than passwords. — Yes: ☐ · No: ☐
+- b) Windows Hello for Business uses biometrics or a PIN that is bound to the user's device. — Yes: ☐ · No: ☐
+- c) Passwordless methods are recommended only for administrators because they make the user experience more difficult. — Yes: ☐ · No: ☐
 
 <details><summary>Cevap</summary>
 
-**a) Evet · b) Evet · c) Hayır.** Passwordless hem daha güvenli hem daha kolaydır; tüm kullanıcılar için önerilir.
+**a) Yes · b) Yes · c) No.** Passwordless hem daha güvenli hem daha kolaydır; tüm kullanıcılar için önerilir.
 </details>
 
-#### Soru 12: Senaryo
-Bir şirket, dış danışmanlık firmasının çalışanlarının **kendi şirket hesaplarıyla** giriş yaparak şirketin SharePoint sitesine ve bir Azure resource group'una erişmesini istiyor. Danışmanlara yeni şifre verilmeyecek. Ne kullanılmalıdır?
+#### Soru 12: Tek seçim
+Your company wants employees of an external consulting firm to sign in **by using their own corporate accounts** to access the company's SharePoint site and an Azure resource group. The consultants will not be given new passwords.
 
-- A) Microsoft Entra External ID — B2B collaboration (guest kullanıcı daveti)
+What should you use?
+
+- A) Microsoft Entra External ID B2B collaboration (guest user invitations)
 - B) Azure Policy
 - C) Microsoft Entra Domain Services
-- D) Her danışmana şirket tenant'ında yeni bir kullanıcı hesabı oluşturmak
+- D) A new user account for each consultant in the company's tenant
 
 <details><summary>Cevap</summary>
 
@@ -165,12 +189,12 @@ Bir şirket, dış danışmanlık firmasının çalışanlarının **kendi şirk
 </details>
 
 #### Soru 13: Tek seçim
-Microsoft Entra External ID kapsamındaki **guest user (misafir kullanıcı)** için aşağıdakilerden hangisi doğrudur?
+Which statement about a **guest user** in Microsoft Entra External ID is true?
 
-- A) Misafir kullanıcı, kendi kimliğiyle (kendi kurumunun hesabı, Microsoft hesabı vb.) giriş yapar ve davet eden tenant'ta grup/rol atamalarıyla yönetilir
-- B) Misafir kullanıcıya her zaman davet eden kurumun yeni bir şifresi verilmelidir
-- C) Misafir kullanıcılar Azure RBAC rolü alamaz
-- D) Misafir kullanıcı yalnızca fiziksel datacenter'lara erişebilir
+- A) A guest user signs in by using their own identity (such as their organization's account or a Microsoft account) and is managed by group and role assignments in the inviting tenant.
+- B) A guest user must always be given a new password by the inviting organization.
+- C) Guest users cannot be assigned Azure RBAC roles.
+- D) A guest user can access only physical datacenters.
 
 <details><summary>Cevap</summary>
 
@@ -178,25 +202,27 @@ Microsoft Entra External ID kapsamındaki **guest user (misafir kullanıcı)** i
 </details>
 
 #### Soru 14: Tek seçim
-Microsoft Entra Conditional Access'in işlevini **en iyi** hangisi tanımlar?
+Which statement **best** describes the function of Microsoft Entra Conditional Access?
 
-- A) Kaynakların hangi Azure bölgelerinde oluşturulabileceğini kısıtlar
-- B) Kullanıcı, konum, cihaz ve risk gibi sinyalleri değerlendirerek erişime izin verir, MFA ister veya erişimi engeller
-- C) Kaynakların kazara silinmesini engeller
-- D) Kullanıcıların şifrelerini Azure Storage'a yedekler
+- A) It restricts the Azure regions in which resources can be created.
+- B) It evaluates signals such as user, location, device, and risk to allow access, require MFA, or block access.
+- C) It prevents resources from being deleted accidentally.
+- D) It backs up user passwords to Azure Storage.
 
 <details><summary>Cevap</summary>
 
 **B.** Conditional Access, sinyal → karar → uygulama mantığıyla çalışan if-then politika motorudur. A Azure Policy, C resource lock, D ise bir senkronizasyon aracıdır.
 </details>
 
-#### Soru 15: Senaryo
-Bir şirket, kullanıcıların **ofis ağından** girişte yalnızca şifre kullanmasını, ama **ofis dışından** girişte ek olarak MFA yapmasını istiyor. Ne yapılandırılmalıdır?
+#### Soru 15: Tek seçim
+Your company wants users who sign in **from the office network** to use only a password, and users who sign in **from outside the office** to also complete MFA.
 
-- A) Her kullanıcıya Owner rolü vermek
-- B) Bir Conditional Access politikası (konum koşulu → MFA iste)
-- C) Azure Policy ile *Allowed locations*
-- D) Resource group üzerinde Reader rol ataması
+What should you configure?
+
+- A) Assign the Owner role to each user.
+- B) A Conditional Access policy that requires MFA based on a location condition
+- C) The Allowed locations policy in Azure Policy
+- D) A Reader role assignment on a resource group
 
 <details><summary>Cevap</summary>
 
@@ -204,23 +230,28 @@ Bir şirket, kullanıcıların **ofis ağından** girişte yalnızca şifre kull
 </details>
 
 #### Soru 16: Evet / Hayır
+For each of the following statements, select **Yes** if the statement is true. Otherwise, select **No**.
 
-- a) Conditional Access, cihazın kurumsal politikalara uyumlu olup olmadığını bir sinyal olarak kullanabilir. — Evet: ☐ · Hayır: ☐
-- b) Conditional Access, konuma göre MFA isteyebilir veya erişimi engelleyebilir. — Evet: ☐ · Hayır: ☐
-- c) Conditional Access, bir kullanıcının bir VM'i yeniden başlatma iznini belirler. — Evet: ☐ · Hayır: ☐
+NOTE: Each correct selection is worth one point.
+
+- a) Conditional Access can use whether a device is compliant with corporate policies as a signal. — Yes: ☐ · No: ☐
+- b) Conditional Access can require MFA or block access based on location. — Yes: ☐ · No: ☐
+- c) Conditional Access determines whether a user has permission to restart a virtual machine. — Yes: ☐ · No: ☐
 
 <details><summary>Cevap</summary>
 
-**a) Evet · b) Evet · c) Hayır.** Kaynak üzerindeki işlem izni Azure RBAC'ın işidir; Conditional Access girişe ve uygulamaya erişime karar verir.
+**a) Yes · b) Yes · c) No.** Kaynak üzerindeki işlem izni Azure RBAC'ın işidir; Conditional Access girişe ve uygulamaya erişime karar verir.
 </details>
 
 #### Soru 17: Tek seçim
-Bir kullanıcının bir resource group'taki tüm kaynakları **görüntüleyebilmesi** ama hiçbir şeyi değiştirememesi gerekiyor. Hangi built-in rol atanmalıdır?
+A user must be able to **view** all the resources in a resource group but must not be able to change anything.
+
+Which built-in role should you assign?
 
 - A) Owner
 - B) Contributor
 - C) Reader
-- D) Bir Entra ID Global Administrator rolü
+- D) The Global Administrator role in Microsoft Entra ID
 
 <details><summary>Cevap</summary>
 
@@ -228,7 +259,9 @@ Bir kullanıcının bir resource group'taki tüm kaynakları **görüntüleyebil
 </details>
 
 #### Soru 18: Tek seçim
-Bir geliştirici ekibi bir resource group'ta kaynak oluşturup silebilmeli, ancak **başka kullanıcılara rol atayamamalıdır**. En az yetki ilkesine göre hangi rol uygundur?
+A development team must be able to create and delete resources in a resource group but must **not be able to assign roles to other users**.
+
+Based on the principle of least privilege, which role should you assign?
 
 - A) Owner
 - B) Contributor
@@ -241,23 +274,28 @@ Bir geliştirici ekibi bir resource group'ta kaynak oluşturup silebilmeli, anca
 </details>
 
 #### Soru 19: Evet / Hayır
+For each of the following statements, select **Yes** if the statement is true. Otherwise, select **No**.
 
-- a) Bir subscription kapsamında atanan rol, o subscription'daki tüm resource group'lara ve kaynaklara miras kalır. — Evet: ☐ · Hayır: ☐
-- b) Bir rol ataması; bir güvenlik sorumlusu, bir rol tanımı ve bir kapsamdan oluşur. — Evet: ☐ · Hayır: ☐
-- c) Azure RBAC rolleri yalnızca tek tek kullanıcılara atanabilir, gruplara atanamaz. — Evet: ☐ · Hayır: ☐
+NOTE: Each correct selection is worth one point.
+
+- a) A role that is assigned at the subscription scope is inherited by all the resource groups and resources in the subscription. — Yes: ☐ · No: ☐
+- b) A role assignment consists of a security principal, a role definition, and a scope. — Yes: ☐ · No: ☐
+- c) Azure RBAC roles can be assigned only to individual users, not to groups. — Yes: ☐ · No: ☐
 
 <details><summary>Cevap</summary>
 
-**a) Evet · b) Evet · c) Hayır.** Roller kullanıcı, grup, service principal ve managed identity'ye atanabilir. En iyi uygulama gruplara atamaktır.
+**a) Yes · b) Yes · c) No.** Roller kullanıcı, grup, service principal ve managed identity'ye atanabilir. En iyi uygulama gruplara atamaktır.
 </details>
 
-#### Soru 20: Senaryo
-Bir şirketin 40 subscription'ı var. Güvenlik denetim ekibinin **tüm subscription'lardaki** kaynakları görüntüleyebilmesi gerekiyor ve ileride eklenecek subscription'lara da erişimi otomatik olarak olmalı. En verimli çözüm nedir?
+#### Soru 20: Tek seçim
+Your company has 40 subscriptions. A security audit team must be able to view the resources in **all the subscriptions**, and must automatically get access to any subscriptions that are added later.
 
-- A) Her subscription'da denetim ekibine ayrı ayrı Reader rolü atamak
-- B) Subscription'ları bir management group altında toplayıp denetim ekibinin grubuna o management group kapsamında Reader rolü atamak
-- C) Denetim ekibine tenant'ta Global Administrator rolü vermek
-- D) Her resource group'a Reader rolü atamak
+What is the most efficient solution?
+
+- A) Assign the Reader role to the audit team separately in each subscription.
+- B) Place the subscriptions under a management group, and assign the Reader role to the audit team's group at the management group scope.
+- C) Assign the Global Administrator role in the tenant to the audit team.
+- D) Assign the Reader role on each resource group.
 
 <details><summary>Cevap</summary>
 
@@ -265,12 +303,14 @@ Bir şirketin 40 subscription'ı var. Güvenlik denetim ekibinin **tüm subscrip
 </details>
 
 #### Soru 21: Tek seçim
-Bir kullanıcının subscription kapsamında **Reader**, aynı subscription'daki `rg-web` resource group'unda ise **Contributor** rolü var. Kullanıcı `rg-web` içinde ne yapabilir?
+A user has the **Reader** role at the subscription scope and the **Contributor** role on a resource group named `rg-web` in the same subscription.
 
-- A) Yalnızca kaynakları görüntüleyebilir; daha kısıtlayıcı rol geçerlidir
-- B) Kaynak oluşturabilir, değiştirebilir ve silebilir; izinler toplanır
-- C) Hiçbir şey yapamaz; çakışan roller birbirini iptal eder
-- D) Rol atayabilir
+What can the user do in `rg-web`?
+
+- A) Only view resources, because the more restrictive role applies
+- B) Create, modify, and delete resources, because the permissions are additive
+- C) Nothing, because conflicting roles cancel each other out
+- D) Assign roles
 
 <details><summary>Cevap</summary>
 
@@ -278,33 +318,42 @@ Bir kullanıcının subscription kapsamında **Reader**, aynı subscription'daki
 </details>
 
 #### Soru 22: Tek seçim
-Aşağıdaki gereksinimlerden hangisi Azure RBAC ile **değil**, Azure Policy ile karşılanır?
+Which requirement is met by using Azure Policy, **not** Azure RBAC?
 
-- A) Geliştiricilerin yalnızca `rg-dev` içinde kaynak oluşturabilmesi
-- B) Denetçilerin kaynakları yalnızca görüntüleyebilmesi
-- C) Hiç kimsenin (Owner dahil) West Europe dışındaki bir bölgede kaynak oluşturamaması
-- D) Bir ekibin yalnızca rol atamalarını yönetebilmesi
+- A) Developers can create resources only in `rg-dev`.
+- B) Auditors can only view resources.
+- C) Nobody, including Owners, can create resources in any region other than West Europe.
+- D) A team can manage only role assignments.
 
 <details><summary>Cevap</summary>
 
 **C.** RBAC **kullanıcının** ne yapabileceğini, Policy **kaynağın** nasıl olabileceğini (bölge, SKU, tag) belirler. Policy'nin Deny etkisi Owner'ı da durdurur (→ C1.12). A, B ve D rol atamalarıyla çözülür.
 </details>
 
-#### Soru 23: Sıralama
-Aşağıdaki kimlik doğrulama yaklaşımlarını **güvenlik düzeyi en düşükten en yükseğe** doğru sıralayın: Passwordless (FIDO2 anahtarı / Windows Hello) · Yalnızca parola · Parola + MFA
+#### Soru 23: Cümle tamamlama
+Select the answer that correctly completes the sentence.
+
+> When compared to a password combined with MFA, passwordless authentication by using a FIDO2 security key or Windows Hello for Business **[answer choice]**.
+
+- A) is more secure and more convenient for users
+- B) is less secure because no password is used
+- C) requires users to remember more passwords
+- D) can be used only by administrators
 
 <details><summary>Cevap</summary>
 
-**Yalnızca parola → Parola + MFA → Passwordless.** Parola tek başına tahmin edilir, tekrar kullanılır ve phishing ile çalınır; MFA ikinci bir faktör ekler; passwordless parolayı tamamen kaldırır ve phishing'e dayanıklı, zaten çok faktörlü yöntemler kullanır.
+**A.** Güvenlik düzeyi en düşükten en yükseğe: **Yalnızca parola → Parola + MFA → Passwordless.** Parola tek başına tahmin edilir, tekrar kullanılır ve phishing ile çalınır; MFA ikinci bir faktör ekler; passwordless parolayı tamamen kaldırır ve phishing'e dayanıklı, zaten çok faktörlü yöntemler kullanır.
 </details>
 
 #### Soru 24: Tek seçim
-Bir şirket, kullanıcının oturumu **riskli** görüldüğünde (ör. sızdırılmış kimlik bilgisi şüphesi, olağandışı konumdan giriş) ek doğrulama istemek, risk çok yüksekse erişimi **engellemek** istiyor. Hangi özellik kullanılır?
+Your company wants to require additional verification when a user's sign-in is considered **risky** (for example, suspected leaked credentials or a sign-in from an unusual location), and to **block** access when the risk is very high.
+
+Which feature should you use?
 
 - A) Azure Policy
-- B) Risk sinyalini kullanan bir Microsoft Entra Conditional Access politikası
-- C) Resource lock
-- D) Azure RBAC'ta Reader rolü
+- B) A Microsoft Entra Conditional Access policy that uses the risk signal
+- C) A resource lock
+- D) The Reader role in Azure RBAC
 
 <details><summary>Cevap</summary>
 
@@ -312,11 +361,17 @@ Bir şirket, kullanıcının oturumu **riskli** görüldüğünde (ör. sızdır
 </details>
 
 #### Soru 25: Eşleştirme
-Bir rol atamasının her parçasını örneğiyle eşleştirin: **Security principal · Role definition · Scope**
+Match the parts of a role assignment to the correct examples.
 
-1. `rg-web-prod` resource group'u
-2. "Denetçiler" Entra ID grubu
-3. *Reader* rolünün izin listesi (yalnızca okuma)
+To answer, drag the appropriate part from the column on the left to its example on the right. Each part may be used once, more than once, or not at all.
+
+NOTE: Each correct match is worth one point.
+
+**Parts:** Security principal · Role definition · Scope
+
+1. The `rg-web-prod` resource group — ☐
+2. A Microsoft Entra ID group named Auditors — ☐
+3. The list of permissions in the Reader role (read-only) — ☐
 
 <details><summary>Cevap</summary>
 

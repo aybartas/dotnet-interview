@@ -4,19 +4,17 @@
 
 > Teori: [README.md](README.md) · Sınav alanı: *Describe cloud concepts* (%25-30) · 22 soru
 >
-> Sorular **özgündür** ve sınav formatındadır (tek seçim, çoklu seçim, evet/hayır, sıralama, senaryo); gerçek sınav soruları gizlilik sözleşmesi (NDA) kapsamındadır ve burada kullanılmaz. Önce cevabını ver, sonra `<details>` içindeki gerekçeyi oku. Hedef: **≥ 18/22**.
-
-> 💡 Soruları çözdükten sonra alttaki **Cevap** butonuna tıklayarak gerekçeli çözümü inceleyebilirsiniz. Hedef: ≥ %80 başarı.
+> Sorular gerçek sınavdaki gibi **İngilizce**dir ve Microsoft'un resmî soru tiplerini kullanır: multiple choice, multiple answer, Yes/No, hot area (cümle tamamlama), drag and drop (eşleştirme). Gerçek sınav soruları NDA kapsamında olduğu için kullanılmadı; sorular özgündür, kalıp ve ifadeler resmî Practice Assessment'la aynı tarzdadır. Önce cevabını ver, sonra `<details>` içindeki Türkçe gerekçeyi oku. Hedef: **≥ 18/22**.
 
 ---
 
 #### Soru 1: Tek seçim
-Aşağıdakilerden hangisi cloud computing'in tanımını **en iyi** ifade eder?
+Which statement **best** describes cloud computing?
 
-- A) Şirketin kendi sunucularını sanallaştırarak tek bir fiziksel makinede toplaması
-- B) Bilgi işlem hizmetlerinin internet üzerinden, ihtiyaç anında ve kullanım kadar ücretle sunulması
-- C) Uygulamaların yalnızca web tarayıcısı üzerinden çalıştırılması
-- D) Verilerin birden fazla datacenter'a yedeklenmesi
+- A) Consolidating a company's own servers onto a single physical host by using virtualization
+- B) The delivery of computing services over the internet, on demand, with pay-as-you-go pricing
+- C) Running applications only through a web browser
+- D) Backing up data to more than one datacenter
 
 <details><summary>Cevap</summary>
 
@@ -24,37 +22,41 @@ Aşağıdakilerden hangisi cloud computing'in tanımını **en iyi** ifade eder?
 </details>
 
 #### Soru 2: Çoklu seçim (iki doğru cevap)
-NIST tanımına göre aşağıdakilerden **hangi ikisi** cloud computing'in temel niteliklerindendir?
+Which **two** are characteristics of cloud computing? Each correct answer presents a complete solution.
+
+NOTE: Each correct selection is worth one point.
 
 - A) On-demand self-service
-- B) Tek kiracılı (single-tenant) donanım
+- B) Dedicated single-tenant hardware
 - C) Measured service
-- D) Uzun dönemli donanım sözleşmesi
+- D) Long-term hardware contracts
 
 <details><summary>Cevap</summary>
 
-**A ve C.** Beş nitelik: on-demand self-service, broad network access, resource pooling (çok kiracılı havuz — B'nin tersi), rapid elasticity, measured service. D, bulutun ortadan kaldırdığı şeydir.
+**A ve C.** Bulutun beş temel niteliği (NIST): on-demand self-service, broad network access, resource pooling (çok kiracılı havuz — B'nin tersi), rapid elasticity, measured service. D, bulutun ortadan kaldırdığı şeydir.
 </details>
 
 #### Soru 3: Evet / Hayır
-Her ifade için Evet veya Hayır seçin.
+For each of the following statements, select **Yes** if the statement is true. Otherwise, select **No**.
 
-- a) SaaS modelinde kullanıcı hesaplarının ve erişim izinlerinin yönetimi müşterinin sorumluluğundadır. — Evet: ☐ · Hayır: ☐
-- b) IaaS modelinde fiziksel sunucuların bakımı müşterinin sorumluluğundadır. — Evet: ☐ · Hayır: ☐
-- c) PaaS modelinde işletim sistemi yamaları Microsoft'un sorumluluğundadır. — Evet: ☐ · Hayır: ☐
+NOTE: Each correct selection is worth one point.
+
+- a) With SaaS, managing user accounts and access permissions is the responsibility of the customer. — Yes: ☐ · No: ☐
+- b) With IaaS, maintaining the physical servers is the responsibility of the customer. — Yes: ☐ · No: ☐
+- c) With PaaS, operating system patches are the responsibility of Microsoft. — Yes: ☐ · No: ☐
 
 <details><summary>Cevap</summary>
 
-**a) Evet · b) Hayır · c) Evet.** Hesaplar ve kimlikler her modelde müşteride; fiziksel katmanlar bulutun her modelinde Microsoft'ta; işletim sistemi IaaS'ta müşteride, PaaS'ta Microsoft'ta.
+**a) Yes · b) No · c) Yes.** Hesaplar ve kimlikler her modelde müşteride; fiziksel katmanlar bulutun her modelinde Microsoft'ta; işletim sistemi IaaS'ta müşteride, PaaS'ta Microsoft'ta.
 </details>
 
 #### Soru 4: Tek seçim
-Bir şirket Azure'da bir sanal makine (IaaS) çalıştırıyor. Aşağıdakilerden hangisi **Microsoft'un** sorumluluğundadır?
+Your company runs an Azure virtual machine (IaaS). Which of the following is the responsibility of **Microsoft**?
 
-- A) VM'deki işletim sisteminin güvenlik yamaları
-- B) VM'e erişen kullanıcıların MFA kullanması
-- C) VM'in çalıştığı fiziksel host'un donanım arızası
-- D) VM üzerindeki uygulamanın güvenlik duvarı kuralları
+- A) Applying security patches to the operating system of the virtual machine
+- B) Ensuring that users who access the virtual machine use multifactor authentication (MFA)
+- C) Replacing failed hardware on the physical host that runs the virtual machine
+- D) Configuring the firewall rules of the application on the virtual machine
 
 <details><summary>Cevap</summary>
 
@@ -62,41 +64,52 @@ Bir şirket Azure'da bir sanal makine (IaaS) çalıştırıyor. Aşağıdakilerd
 </details>
 
 #### Soru 5: Tek seçim
-Shared responsibility model'de aşağıdakilerden hangisi **tüm dağıtım modellerinde** (on-prem, IaaS, PaaS, SaaS) müşteride kalır?
+According to the shared responsibility model, for which of the following is the customer **always** responsible, regardless of the deployment type?
 
-- A) İşletim sistemi
-- B) Ağ kontrolleri
-- C) Bilgi ve veri
-- D) Uygulamalar
+- A) Operating systems
+- B) Network controls
+- C) Information and data
+- D) Applications
 
 <details><summary>Cevap</summary>
 
 **C.** Her zaman müşteride kalan üçlü: bilgi ve veri; cihazlar (mobil ve PC); hesaplar ve kimlikler. OS PaaS'ta, ağ kontrolleri ve uygulamalar SaaS'ta Microsoft'a geçer.
 </details>
 
-#### Soru 6: Sıralama
-Aşağıdaki dağıtım modellerini, **müşterinin sorumluluğu en fazladan en aza** doğru sıralayın: PaaS · On-prem · SaaS · IaaS
+#### Soru 6: Cümle tamamlama
+Select the answer that correctly completes the sentence.
+
+> According to the shared responsibility model, **[answer choice]** places the most management responsibility on the customer.
+
+- A) Infrastructure as a service (IaaS)
+- B) Platform as a service (PaaS)
+- C) Software as a service (SaaS)
+- D) Serverless computing
 
 <details><summary>Cevap</summary>
 
-**On-prem → IaaS → PaaS → SaaS.** Her adımda bir katman grubu Microsoft'a geçer: IaaS'ta fiziksel katman, PaaS'ta işletim sistemi (ve kısmen ağ/uygulama), SaaS'ta uygulama ve ağ kontrolleri.
+**A.** Müşterinin sorumluluğu en fazladan en aza: **On-prem → IaaS → PaaS → SaaS.** Bulut hizmet türleri arasında en fazla yönetim yükü IaaS'tadır (OS, runtime, uygulama, ağ kontrolleri müşteride). Her adımda bir katman grubu Microsoft'a geçer: IaaS'ta fiziksel katman, PaaS'ta işletim sistemi, SaaS'ta uygulama. Serverless (D) PaaS'ın bir alt türüdür.
 </details>
 
 #### Soru 7: Cümle tamamlama
-"PaaS modelinde kimlik ve directory altyapısı \_\_\_\_\_\_\_\_\_\_."
+Select the answer that correctly completes the sentence.
 
-- A) tamamen müşterinin sorumluluğundadır
-- B) müşteri ile Microsoft arasında paylaşılır
-- C) tamamen Microsoft'un sorumluluğundadır
-- D) hiçbir tarafın sorumluluğunda değildir
+> With PaaS, responsibility for the identity and directory infrastructure is **[answer choice]**.
+
+- A) assigned entirely to the customer
+- B) shared between the customer and Microsoft
+- C) assigned entirely to Microsoft
+- D) assigned to neither the customer nor Microsoft
 
 <details><summary>Cevap</summary>
 
 **B.** Kimlik altyapısı IaaS'ta müşteride, PaaS ve SaaS'ta **paylaşımlıdır**: altyapıyı (ör. Entra ID) Microsoft işletir, doğru yapılandırmayı (politikalar, roller) müşteri yapar.
 </details>
 
-#### Soru 8: Senaryo
-Bir banka, regülasyon gereği müşteri verisini kendi datacenter'ında tutmak zorunda. Aynı zamanda mobil bankacılık uygulamasının ön yüzünün, kampanya dönemlerinde hızla ölçeklenmesini istiyor. Hangi cloud modeli **en uygundur**?
+#### Soru 8: Tek seçim
+A bank must keep customer data in its own datacenter to meet regulatory requirements. The bank also wants the front end of its mobile banking app to scale quickly during marketing campaigns.
+
+Which cloud model should the bank use?
 
 - A) Public cloud
 - B) Private cloud
@@ -109,7 +122,9 @@ Bir banka, regülasyon gereği müşteri verisini kendi datacenter'ında tutmak 
 </details>
 
 #### Soru 9: Tek seçim
-Bir şirket iş yüklerini hem Azure'da hem de başka bir public cloud sağlayıcısında çalıştırıyor. Kendi datacenter'ı yok. Bu yaklaşımın adı nedir?
+A company runs workloads in Azure and in another public cloud provider. The company does **not** have its own datacenter.
+
+Which term describes this approach?
 
 - A) Hybrid cloud
 - B) Private cloud
@@ -122,23 +137,26 @@ Bir şirket iş yüklerini hem Azure'da hem de başka bir public cloud sağlayı
 </details>
 
 #### Soru 10: Evet / Hayır
+For each of the following statements, select **Yes** if the statement is true. Otherwise, select **No**.
 
-- a) Private cloud, tek bir kuruluşun kullanımına ayrılmış bulut altyapısıdır. — Evet: ☐ · Hayır: ☐
-- b) Public cloud kullanmak için önce sunucu donanımı satın almak gerekir. — Evet: ☐ · Hayır: ☐
-- c) Hybrid cloud, yerel kapasite yetmediğinde fazla yükün public cloud'a taşınmasına (cloud bursting) olanak tanır. — Evet: ☐ · Hayır: ☐
+NOTE: Each correct selection is worth one point.
+
+- a) A private cloud is cloud infrastructure dedicated to a single organization. — Yes: ☐ · No: ☐
+- b) To use a public cloud, you must first purchase server hardware. — Yes: ☐ · No: ☐
+- c) A hybrid cloud lets you move excess workload to the public cloud when on-premises capacity is insufficient. — Yes: ☐ · No: ☐
 
 <details><summary>Cevap</summary>
 
-**a) Evet · b) Hayır · c) Evet.** Public cloud'da ön yatırım yoktur; donanım sağlayıcınındır. Cloud bursting, hybrid'in klasik kullanım senaryosudur.
+**a) Yes · b) No · c) Yes.** Public cloud'da ön yatırım yoktur; donanım sağlayıcınındır. Fazla yükü public cloud'a taşımak (cloud bursting), hybrid'in klasik kullanım senaryosudur.
 </details>
 
 #### Soru 11: Tek seçim
-Aşağıdakilerden hangisi bir **CapEx** (capital expenditure) örneğidir?
+Which of the following is an example of **capital expenditure (CapEx)**?
 
-- A) Aylık Azure faturası
-- B) Kendi datacenter'ı için sunucu ve depolama ünitesi satın almak
-- C) Kullanıcı başına aylık Microsoft 365 aboneliği
-- D) Saatlik ücretlendirilen bir sanal makine
+- A) A monthly Azure invoice
+- B) Purchasing servers and storage units for an on-premises datacenter
+- C) A per-user monthly Microsoft 365 subscription
+- D) A virtual machine that is billed per hour
 
 <details><summary>Cevap</summary>
 
@@ -146,12 +164,14 @@ Aşağıdakilerden hangisi bir **CapEx** (capital expenditure) örneğidir?
 </details>
 
 #### Soru 12: Çoklu seçim (iki doğru cevap)
-Consumption-based (tüketim bazlı) modelin **hangi ikisi** faydasıdır?
+Which **two** are benefits of the consumption-based model? Each correct answer presents a complete solution.
 
-- A) Ön yatırım (upfront cost) gerekmez
-- B) Fatura her ay sabittir
-- C) Kullanılmayan kapasite için ödeme yapılmaz
-- D) Donanım müşterinin mülkiyetine geçer
+NOTE: Each correct selection is worth one point.
+
+- A) No upfront costs
+- B) A fixed monthly bill
+- C) No payment for capacity that is not used
+- D) Ownership of the hardware transfers to the customer
 
 <details><summary>Cevap</summary>
 
@@ -159,38 +179,46 @@ Consumption-based (tüketim bazlı) modelin **hangi ikisi** faydasıdır?
 </details>
 
 #### Soru 13: Cümle tamamlama
-"Bir kuruluşun kendi datacenter'ından public cloud'a geçmesi, BT harcamalarını genellikle \_\_\_\_\_\_\_\_\_\_ kaydırır."
+Select the answer that correctly completes the sentence.
 
-- A) OpEx'ten CapEx'e
-- B) CapEx'ten OpEx'e
-- C) CapEx'ten CapEx'e
-- D) Hiçbir değişiklik olmaz
+> Migrating from an on-premises datacenter to a public cloud typically shifts IT spending **[answer choice]**.
+
+- A) from operational expenditure (OpEx) to capital expenditure (CapEx)
+- B) from capital expenditure (CapEx) to operational expenditure (OpEx)
+- C) from capital expenditure (CapEx) to capital expenditure (CapEx)
+- D) No change is required
 
 <details><summary>Cevap</summary>
 
 **B.** Donanım yatırımı (CapEx) yerine dönemsel hizmet bedeli (OpEx) ödenir.
 </details>
 
-#### Soru 14: Senaryo
-Bir şirketin muhasebe uygulaması, önümüzdeki üç yıl boyunca 7/24, yükü neredeyse hiç değişmeden çalışacak. Maliyeti **en aza** indirmek için hangi fiyatlandırma modeli **en uygundur**?
+#### Soru 14: Tek seçim
+Your company has an accounting application that will run 24/7 for the next three years. The workload is steady and predictable.
+
+You need to minimize the compute costs for the application.
+
+Which pricing option should you recommend?
 
 - A) Pay-as-you-go
-- B) Spot VM
-- C) 3 yıllık reserved instance (veya savings plan)
-- D) Ücretsiz katman
+- B) Azure Spot Virtual Machines
+- C) Azure reservations (three-year term) or an Azure savings plan
+- D) An Azure free account
 
 <details><summary>Cevap</summary>
 
-**C.** Sabit ve uzun süreli yükte taahhüt karşılığı indirim en ucuzudur. Spot (B) kesilebildiği için 7/24 kritik iş için uygun değildir; pay-as-you-go (A) esneklik için ödenen primdir; ücretsiz katman (D) üretim yükü için değildir.
+**C.** Sabit ve uzun süreli yükte taahhüt karşılığı indirim en ucuzudur. Spot (B) kesilebildiği için 7/24 kritik iş için uygun değildir; pay-as-you-go (A) esneklik için ödenen primdir; ücretsiz hesap (D) üretim yükü için değildir.
 </details>
 
-#### Soru 15: Senaryo
-Bir film stüdyosu, her gece binlerce kareyi işleyen bir render işi çalıştırıyor. İş kesilirse kaldığı yerden devam edebiliyor ve maliyet en önemli kriter. Hangi seçenek **en uygundur**?
+#### Soru 15: Tek seçim
+A film studio runs a nightly rendering job that processes thousands of frames. The job can resume from where it stopped if it is interrupted. Cost is the most important requirement.
 
-- A) Spot VM
-- B) 3 yıllık reserved instance
-- C) Pay-as-you-go standart VM
-- D) Kendi datacenter'ına sunucu almak
+Which compute option should you recommend?
+
+- A) Azure Spot Virtual Machines
+- B) Azure reservations (three-year term)
+- C) Standard pay-as-you-go virtual machines
+- D) Servers purchased for an on-premises datacenter
 
 <details><summary>Cevap</summary>
 
@@ -198,38 +226,43 @@ Bir film stüdyosu, her gece binlerce kareyi işleyen bir render işi çalışt�
 </details>
 
 #### Soru 16: Evet / Hayır
+For each of the following statements, select **Yes** if the statement is true. Otherwise, select **No**.
 
-| İfade | Evet | Hayır |
-|---|---|---|
-| a) Reserved instance alındığında, VM kapalı kalsa bile taahhüt bedeli ödenir. | ☐ | ☐ |
-| b) Spot VM'ler, Azure kapasiteye ihtiyaç duyduğunda kesilebilir. | ☐ | ☐ |
-| c) Pay-as-you-go modelinde uzun dönem taahhüt gerekir. | ☐ | ☐ |
+NOTE: Each correct selection is worth one point.
+
+- a) When you purchase an Azure reservation, you pay for the commitment even if the virtual machine is stopped. — Yes: ☐ · No: ☐
+- b) Azure Spot Virtual Machines can be evicted when Azure needs the capacity back. — Yes: ☐ · No: ☐
+- c) The pay-as-you-go pricing model requires a long-term commitment. — Yes: ☐ · No: ☐
 
 <details><summary>Cevap</summary>
 
-**a) Evet · b) Evet · c) Hayır.** Reservation bir taahhüttür (kullanım değil, rezerve edilen kapasite ödenir); spot kesilebilir kapasitedir; pay-as-you-go'nun tanımı taahhütsüzlüktür.
+**a) Yes · b) Yes · c) No.** Reservation bir taahhüttür (kullanım değil, rezerve edilen kapasite ödenir); spot kesilebilir kapasitedir; pay-as-you-go'nun tanımı taahhütsüzlüktür.
 </details>
 
 #### Soru 17: Tek seçim
-Bir geliştirici Azure'u öğrenmeye başlıyor ve beklenmedik bir faturayla karşılaşmamak istiyor. **İlk** yapması gereken nedir?
+A developer is starting to learn Azure and wants to avoid an unexpected invoice.
 
-- A) Reserved instance satın almak
-- B) Aboneliğe bir bütçe (budget) ve uyarı eşiği tanımlamak
-- C) Tüm kaynakları tek bir region'da açmak
-- D) Spot VM kullanmak
+What should the developer do **first**?
+
+- A) Purchase an Azure reservation.
+- B) Create a budget with alert thresholds for the subscription.
+- C) Deploy all resources to a single Azure region.
+- D) Use Azure Spot Virtual Machines.
 
 <details><summary>Cevap</summary>
 
 **B.** Cost Management bütçesi, harcama eşiğe yaklaşınca uyarı gönderir. Dikkat: bütçe harcamayı **durdurmaz**, yalnızca bildirir. Her laboratuvarı kaynakları silerek (`az group delete`) bitirmek ikinci kuraldır.
 </details>
 
-#### Soru 18: Senaryo
-Bir şirket e-posta altyapısını kendi Exchange sunucularından Microsoft 365'e (SaaS) taşıdı. Taşımadan sonra aşağıdakilerden hangisi **hâlâ şirketin** sorumluluğundadır?
+#### Soru 18: Tek seçim
+Your company migrates its email from on-premises Exchange servers to Microsoft 365 (SaaS).
 
-- A) E-posta sunucularının işletim sistemi yamaları
-- B) Datacenter'daki sunucu donanımının yenilenmesi
-- C) Çalışanların hesaplarında MFA'nın zorunlu tutulması ve posta kutusu verisinin doğru sınıflandırılması
-- D) E-posta uygulamasının yeni sürüme yükseltilmesi
+After the migration, which task remains the responsibility of **your company**?
+
+- A) Patching the operating systems of the email servers
+- B) Replacing the server hardware in the datacenter
+- C) Enforcing MFA for user accounts and classifying mailbox data correctly
+- D) Upgrading the email application to a new version
 
 <details><summary>Cevap</summary>
 
@@ -237,23 +270,31 @@ Bir şirket e-posta altyapısını kendi Exchange sunucularından Microsoft 365'
 </details>
 
 #### Soru 19: Evet / Hayır
+For each of the following statements, select **Yes** if the statement is true. Otherwise, select **No**.
 
-- a) IaaS modelinde, VM'lerin üzerinde çalıştığı **sanallaştırma katmanı (hypervisor)** Microsoft'un sorumluluğundadır. — Evet: ☐ · Hayır: ☐
-- b) PaaS modelinde **fiziksel datacenter**'ın güvenliği müşteri ile Microsoft arasında paylaşılır. — Evet: ☐ · Hayır: ☐
-- c) IaaS modelinde VM'in **işletim sistemi yamaları** müşterinin sorumluluğundadır. — Evet: ☐ · Hayır: ☐
+NOTE: Each correct selection is worth one point.
+
+- a) With IaaS, the virtualization layer (hypervisor) that runs the virtual machines is the responsibility of Microsoft. — Yes: ☐ · No: ☐
+- b) With PaaS, the security of the physical datacenter is shared between the customer and Microsoft. — Yes: ☐ · No: ☐
+- c) With IaaS, patching the operating system of a virtual machine is the responsibility of the customer. — Yes: ☐ · No: ☐
 
 <details><summary>Cevap</summary>
 
-**a) Evet · b) Hayır · c) Evet.** Fiziksel datacenter, fiziksel ağ, host'lar ve üzerlerindeki sanallaştırma katmanı bulutun **her** modelinde tamamen Microsoft'tadır (paylaşılmaz). İşletim sistemi IaaS'ta müşteride, PaaS ve SaaS'ta Microsoft'tadır.
+**a) Yes · b) No · c) Yes.** Fiziksel datacenter, fiziksel ağ, host'lar ve üzerlerindeki sanallaştırma katmanı bulutun **her** modelinde tamamen Microsoft'tadır (paylaşılmaz). İşletim sistemi IaaS'ta müşteride, PaaS ve SaaS'ta Microsoft'tadır.
 </details>
 
-#### Soru 20: Senaryo
-Bir sağlık kuruluşu, yasa gereği hasta verisinin **Türkiye dışına çıkmamasını** ve ayrıca verinin kuruluşun **fiziksel kontrolünde** kalmasını zorunlu tutuyor. Randevu web sitesinin ise kampanya dönemlerinde hızla ölçeklenmesi gerekiyor. Hangi dağıtım modeli bu gereksinimlerin **ikisini birden** karşılar?
+#### Soru 20: Tek seçim
+A healthcare organization has the following requirements:
 
-- A) Yalnızca public cloud
-- B) Hybrid cloud — hasta verisi kurum içi private altyapıda, web sitesi public cloud'da
-- C) Multicloud — iki farklı public cloud sağlayıcısı
-- D) Yalnızca SaaS uygulamaları
+- Patient data must remain under the **physical control** of the organization.
+- The appointment website must scale quickly during campaigns.
+
+Which deployment model meets **both** requirements?
+
+- A) Public cloud only
+- B) Hybrid cloud, with patient data in on-premises private infrastructure and the website in the public cloud
+- C) Multicloud, with two different public cloud providers
+- D) SaaS applications only
 
 <details><summary>Cevap</summary>
 
@@ -261,12 +302,12 @@ Bir sağlık kuruluşu, yasa gereği hasta verisinin **Türkiye dışına çıkm
 </details>
 
 #### Soru 21: Tek seçim
-Aşağıdakilerden hangisi **private cloud**'un bir **sınırlamasıdır**?
+Which of the following is a **limitation** of a private cloud?
 
-- A) Fiziksel altyapı üzerinde hiçbir kontrol olmaması
-- B) Kapasitenin sahip olunan donanımla sınırlı olması ve donanım, bakım ve personel maliyetinin kuruluşta kalması
-- C) Kaynakların başka kuruluşlarla aynı fiziksel altyapıda paylaşılması
-- D) Kullandıkça ödeme modelinin zorunlu olması
+- A) The organization has no control over the physical infrastructure.
+- B) Capacity is limited to the hardware that the organization owns, and the organization pays for hardware, maintenance, and staff.
+- C) Resources share the same physical infrastructure with other organizations.
+- D) The pay-as-you-go model is mandatory.
 
 <details><summary>Cevap</summary>
 
@@ -274,12 +315,16 @@ Aşağıdakilerden hangisi **private cloud**'un bir **sınırlamasıdır**?
 </details>
 
 #### Soru 22: Çoklu seçim (iki doğru cevap)
-Bir şirket kendi datacenter'ından **consumption-based (tüketim bazlı)** bir bulut modeline geçiyor. Aşağıdakilerden **hangi ikisi** bu geçişin doğrudan sonucudur?
+Your company plans to move from its on-premises datacenter to a consumption-based cloud model.
 
-- A) Zirve yüke göre önceden donanım satın alma ihtiyacı ortadan kalkar
-- B) Kaynak silindiğinde o kaynak için ödeme durur
-- C) Aylık fatura her zaman sabit ve önceden bellidir
-- D) Datacenter'ın fiziksel güvenliği şirketin sorumluluğuna geçer
+Which **two** outcomes are a direct result of the move? Each correct answer presents a complete solution.
+
+NOTE: Each correct selection is worth one point.
+
+- A) The company no longer needs to purchase hardware in advance for peak load.
+- B) The company stops paying for a resource when the resource is deleted.
+- C) The monthly bill is always fixed and known in advance.
+- D) The physical security of the datacenter becomes the responsibility of the company.
 
 <details><summary>Cevap</summary>
 

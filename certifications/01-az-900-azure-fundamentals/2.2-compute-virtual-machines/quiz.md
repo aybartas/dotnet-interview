@@ -4,14 +4,14 @@
 
 > Teori: [README.md](README.md) · Sınav alanı: *Describe Azure architecture and services* (%35-40) · 21 soru
 >
-> Sorular **özgündür** ve sınav formatındadır (tek seçim, çoklu seçim, evet/hayır, eşleştirme, senaryo); gerçek sınav soruları gizlilik sözleşmesi (NDA) kapsamındadır ve burada kullanılmaz. Hedef: **≥ 17/21**.
-
-> 💡 Soruları çözdükten sonra alttaki **Cevap** butonuna tıklayarak gerekçeli çözümü inceleyebilirsiniz. Hedef: ≥ %80 başarı.
+> Sorular gerçek sınavdaki gibi **İngilizce**dir ve Microsoft'un resmî soru tiplerini kullanır: multiple choice, multiple answer, Yes/No, drag and drop (eşleştirme), scenario series ("Does this meet the goal?"). Gerçek sınav soruları NDA kapsamında olduğu için kullanılmadı; sorular özgündür, kalıp ve ifadeler resmî Practice Assessment'la aynı tarzdadır. Önce cevabını ver, sonra `<details>` içindeki Türkçe gerekçeyi oku. Hedef: **≥ 17/21**.
 
 ---
 
 #### Soru 1: Tek seçim
-Bir şirket, kurum içindeki bir uygulamayı özel bir sürücüye ihtiyaç duyduğu için işletim sistemi üzerinde tam kontrolle Azure'a taşımak istiyor. Hangi compute seçeneği **en uygundur**?
+Your company plans to migrate an on-premises application to Azure. The application requires a custom driver, so the company needs full control of the operating system.
+
+Which compute option should you recommend?
 
 - A) Azure Functions
 - B) Azure App Service
@@ -24,12 +24,16 @@ Bir şirket, kurum içindeki bir uygulamayı özel bir sürücüye ihtiyaç duyd
 </details>
 
 #### Soru 2: Çoklu seçim (iki doğru cevap)
-Bir Azure VM oluşturulurken **hangi ikisi** VM'in çalışması için **gerekli** kaynaklardır?
+You plan to create an Azure virtual machine.
 
-- A) Network interface (NIC)
-- B) Public IP adresi
-- C) Virtual network / subnet
-- D) App Service plan
+Which **two** resources are **required** for the virtual machine to run? Each correct answer presents part of the solution.
+
+NOTE: Each correct selection is worth one point.
+
+- A) A network interface (NIC)
+- B) A public IP address
+- C) A virtual network and subnet
+- D) An App Service plan
 
 <details><summary>Cevap</summary>
 
@@ -37,12 +41,12 @@ Bir Azure VM oluşturulurken **hangi ikisi** VM'in çalışması için **gerekli
 </details>
 
 #### Soru 3: Tek seçim
-Aşağıdakilerden hangisi bir Azure VM için **isteğe bağlıdır**?
+Which of the following is **optional** for an Azure virtual machine?
 
-- A) OS diski
-- B) VM boyutu
-- C) Public IP adresi
-- D) Image
+- A) An OS disk
+- B) A virtual machine size
+- C) A public IP address
+- D) An image
 
 <details><summary>Cevap</summary>
 
@@ -50,12 +54,14 @@ Aşağıdakilerden hangisi bir Azure VM için **isteğe bağlıdır**?
 </details>
 
 #### Soru 4: Tek seçim
-Bir geliştirici, gece kullanılmayan test VM'leri için **compute ücreti ödememek** ama diskleri ve yapılandırmayı korumak istiyor. Ne yapmalıdır?
+A developer has test virtual machines that are not used at night. The developer wants to **stop paying compute charges** for the virtual machines at night but keep their disks and configuration.
 
-- A) VM'in içinden işletim sistemini kapatmak
-- B) VM'i deallocate etmek
-- C) VM'i silmek
-- D) VM boyutunu küçültmek
+What should the developer do?
+
+- A) Shut down the operating system from inside the virtual machines.
+- B) Stop (deallocate) the virtual machines.
+- C) Delete the virtual machines.
+- D) Resize the virtual machines to a smaller size.
 
 <details><summary>Cevap</summary>
 
@@ -63,25 +69,28 @@ Bir geliştirici, gece kullanılmayan test VM'leri için **compute ücreti ödem
 </details>
 
 #### Soru 5: Evet / Hayır
+For each of the following statements, select **Yes** if the statement is true. Otherwise, select **No**.
 
-| İfade | Evet | Hayır |
-|---|---|---|
-| a) Deallocate edilmiş bir VM'in managed diskleri için ücret ödenmeye devam edilir. | ☐ | ☐ |
-| b) İşletim sisteminden kapatılan (Stopped) bir VM için compute ücreti alınmaz. | ☐ | ☐ |
-| c) Bir VM'in boyutu oluşturulduktan sonra değiştirilebilir. | ☐ | ☐ |
+NOTE: Each correct selection is worth one point.
+
+- a) You continue to pay for the managed disks of a virtual machine that is deallocated. — Yes: ☐ · No: ☐
+- b) You are not charged for compute for a virtual machine that is shut down from the operating system (Stopped). — Yes: ☐ · No: ☐
+- c) The size of a virtual machine can be changed after the virtual machine is created. — Yes: ☐ · No: ☐
 
 <details><summary>Cevap</summary>
 
-**a) Evet · b) Hayır · c) Evet.** Diskler deallocate sonrası da depolama ücreti üretir. *Stopped* durumunda donanım ayrılmış kaldığından compute ücreti sürer. Boyut değiştirilebilir (genellikle yeniden başlatma ile).
+**a) Yes · b) No · c) Yes.** Diskler deallocate sonrası da depolama ücreti üretir. *Stopped* durumunda donanım ayrılmış kaldığından compute ücreti sürer. Boyut değiştirilebilir (genellikle yeniden başlatma ile).
 </details>
 
 #### Soru 6: Tek seçim
-Bir web uygulamasının trafiği gün içinde çok dalgalanıyor. Şirket, **aynı yapılandırmadaki** VM'lerin sayısının CPU kullanımına göre **otomatik** artıp azalmasını istiyor. Ne kullanmalıdır?
+The traffic of a web application fluctuates significantly during the day. The company wants the number of **identically configured** virtual machines to increase and decrease **automatically** based on CPU usage.
 
-- A) Availability set
-- B) Availability zone
-- C) Virtual Machine Scale Set
-- D) Tek, büyük bir VM
+What should the company use?
+
+- A) An availability set
+- B) An availability zone
+- C) Azure Virtual Machine Scale Sets
+- D) A single large virtual machine
 
 <details><summary>Cevap</summary>
 
@@ -89,12 +98,12 @@ Bir web uygulamasının trafiği gün içinde çok dalgalanıyor. Şirket, **ayn
 </details>
 
 #### Soru 7: Tek seçim
-Bir availability set'te **fault domain** neyi temsil eder?
+In an availability set, what does a **fault domain** represent?
 
-- A) Planlı bakım sırasında aynı anda yeniden başlatılan VM grubunu
-- B) Ortak güç kaynağını ve ağ anahtarını paylaşan donanım (raf) grubunu
-- C) Bir region içindeki ayrı bir datacenter'ı
-- D) Bir subscription'daki resource group'ları
+- A) A group of virtual machines that are restarted at the same time during planned maintenance
+- B) A group of hardware (a rack) that shares a common power source and network switch
+- C) A separate datacenter within an Azure region
+- D) The resource groups in a subscription
 
 <details><summary>Cevap</summary>
 
@@ -102,12 +111,12 @@ Bir availability set'te **fault domain** neyi temsil eder?
 </details>
 
 #### Soru 8: Tek seçim
-Azure'un planlı bakım sırasında bir uygulamanın tüm VM'lerini **aynı anda** yeniden başlatmasını önleyen availability set kavramı hangisidir?
+Which availability set concept prevents Azure from restarting all the virtual machines of an application **at the same time** during planned maintenance?
 
-- A) Fault domain
-- B) Update domain
-- C) Availability zone
-- D) Scale set
+- A) Fault domains
+- B) Update domains
+- C) Availability zones
+- D) Scale sets
 
 <details><summary>Cevap</summary>
 
@@ -115,38 +124,43 @@ Azure'un planlı bakım sırasında bir uygulamanın tüm VM'lerini **aynı anda
 </details>
 
 #### Soru 9: Evet / Hayır
+For each of the following statements, select **Yes** if the statement is true. Otherwise, select **No**.
 
-| İfade | Evet | Hayır |
-|---|---|---|
-| a) Availability set kullanmak için VM ücretine ek bir ücret ödenir. | ☐ | ☐ |
-| b) Bir availability set, bir datacenter'ın tamamen çökmesine karşı koruma sağlar. | ☐ | ☐ |
-| c) Bir availability set en fazla 3 fault domain içerebilir. | ☐ | ☐ |
+NOTE: Each correct selection is worth one point.
+
+- a) You pay an additional charge, on top of the virtual machine charges, to use an availability set. — Yes: ☐ · No: ☐
+- b) An availability set protects against the complete failure of a datacenter. — Yes: ☐ · No: ☐
+- c) An availability set can contain up to three fault domains. — Yes: ☐ · No: ☐
 
 <details><summary>Cevap</summary>
 
-**a) Hayır · b) Hayır · c) Evet.** Availability set'in kendisi ücretsizdir. Set tek bir datacenter içindedir; datacenter arızası için availability zone gerekir. Fault domain sayısı en çok 3'tür (update domain varsayılan 5, en çok 20).
+**a) No · b) No · c) Yes.** Availability set'in kendisi ücretsizdir. Set tek bir datacenter içindedir; datacenter arızası için availability zone gerekir. Fault domain sayısı en çok 3'tür (update domain varsayılan 5, en çok 20).
 </details>
 
-#### Soru 10: Senaryo
-Bir şirket, iki VM'li uygulamasının **datacenter düzeyinde** bir arızada da çalışmaya devam etmesini istiyor; uygulama tek bir region'da kalacak. Hangi seçenek **en uygundur**?
+#### Soru 10: Senaryo serisi
+Note: This question is part of a series of questions that present the same scenario. Each question in the series contains a unique solution that might meet the stated goals. Some question sets might have more than one correct solution, while others might not have a correct solution.
 
-- A) VM'leri aynı availability set'e koymak
-- B) VM'leri iki farklı availability zone'a dağıtmak
-- C) VM'leri aynı resource group'a koymak
-- D) VM'leri daha büyük bir boyuta yükseltmek
+Your company has an application that runs on two Azure virtual machines in a single Azure region. You need to ensure that the application remains available if a **datacenter** fails. The application must remain in the same region.
+
+Solution: You deploy the two virtual machines to the **same availability set**.
+
+Does this meet the goal?
+
+- A) Yes
+- B) No
 
 <details><summary>Cevap</summary>
 
-**B.** Availability zone'lar bir region içinde fiziksel olarak ayrı datacenter gruplarıdır. Availability set tek datacenter içinde korur; resource group yalnızca mantıksal bir kaptır, fiziksel yerleşimi değiştirmez.
+**B (No).** Availability set VM'leri tek bir datacenter **içinde** farklı raflara (fault domain) ve update domain'lere dağıtır; datacenter'ın tamamı çökerse iki VM de etkilenir. Doğru çözüm VM'leri **iki farklı availability zone**'a dağıtmaktır — zone'lar region içinde fiziksel olarak ayrı datacenter gruplarıdır. Aynı resource group'a koymak (mantıksal kap) veya VM'i büyütmek de hedefi karşılamaz.
 </details>
 
 #### Soru 11: Tek seçim
-Bir VM oluşturulurken seçilen **image** neyi belirler?
+When you create a virtual machine, what does the **image** that you select determine?
 
-- A) VM'in bağlanacağı subnet'i
-- B) VM'in kurulacağı işletim sistemini ve (varsa) hazır yazılımı
-- C) VM'in aylık bütçe sınırını
-- D) VM'in bulunacağı availability zone'u
+- A) The subnet to which the virtual machine connects
+- B) The operating system and any preinstalled software of the virtual machine
+- C) The monthly budget limit of the virtual machine
+- D) The availability zone in which the virtual machine is located
 
 <details><summary>Cevap</summary>
 
@@ -154,25 +168,31 @@ Bir VM oluşturulurken seçilen **image** neyi belirler?
 </details>
 
 #### Soru 12: Eşleştirme
-Her gereksinimi doğru seçenekle eşleştirin: **Availability set · Availability zone · VM Scale Set · Deallocate**
+Match the Azure features to the correct requirements.
 
-1. "Yük artınca yeni VM'ler otomatik eklensin."
-2. "Aynı datacenter'da kalsınlar ama aynı raf arızasından etkilenmesinler."
-3. "Bir datacenter yansa da uygulama çalışsın."
-4. "Gece kullanılmayan VM için compute ücreti ödenmesin."
+To answer, drag the appropriate feature from the column on the left to its requirement on the right. Each feature may be used once, more than once, or not at all.
+
+NOTE: Each correct match is worth one point.
+
+**Features:** Availability set · Availability zone · Virtual Machine Scale Sets · Deallocate
+
+1. New virtual machines must be added automatically when the load increases. — ☐
+2. Virtual machines must stay in the same datacenter but must not be affected by the same rack failure. — ☐
+3. The application must keep running even if a datacenter is destroyed. — ☐
+4. No compute charges must be incurred for a virtual machine that is not used at night. — ☐
 
 <details><summary>Cevap</summary>
 
-**1 → VM Scale Set · 2 → Availability set · 3 → Availability zone · 4 → Deallocate** (yalnızca işletim sisteminden kapatmak yetmez; donanım ayrılmış kalır).
+**1 → Virtual Machine Scale Sets · 2 → Availability set · 3 → Availability zone · 4 → Deallocate** (yalnızca işletim sisteminden kapatmak yetmez; donanım ayrılmış kalır).
 </details>
 
 #### Soru 13: Tek seçim
-Bir VM'i bir VNet içindeki subnet'e bağlayan ve VM'in **özel IP adresini** taşıyan sanal ağ bileşeni hangisidir?
+Which component connects a virtual machine to a subnet in a virtual network and holds the **private IP address** of the virtual machine?
 
-- A) Network interface (NIC)
-- B) Managed disk
-- C) Availability set
-- D) Resource group
+- A) A network interface (NIC)
+- B) A managed disk
+- C) An availability set
+- D) A resource group
 
 <details><summary>Cevap</summary>
 
@@ -180,12 +200,14 @@ Bir VM'i bir VNet içindeki subnet'e bağlayan ve VM'in **özel IP adresini** ta
 </details>
 
 #### Soru 14: Çoklu seçim (iki doğru cevap)
-VM Scale Sets ile ilgili **hangi iki** ifade doğrudur?
+Which **two** statements about Azure Virtual Machine Scale Sets are true? Each correct answer presents a complete solution.
 
-- A) Scale set'teki VM'ler aynı yapılandırmayla oluşturulur ve merkezi olarak yönetilir
-- B) Scale set kullanmak, VM ücretlerine ek olarak ayrı bir lisans ücreti gerektirir
-- C) Scale set instance'ları availability zone'lara yayılabilir
-- D) Scale set yalnızca Windows VM'leri destekler
+NOTE: Each correct selection is worth one point.
+
+- A) The virtual machines in a scale set are created from the same configuration and are managed centrally.
+- B) Using a scale set requires a separate license fee in addition to the virtual machine charges.
+- C) Scale set instances can be spread across availability zones.
+- D) Scale sets support only Windows virtual machines.
 
 <details><summary>Cevap</summary>
 
@@ -193,12 +215,14 @@ VM Scale Sets ile ilgili **hangi iki** ifade doğrudur?
 </details>
 
 #### Soru 15: Tek seçim
-Bir yönetici bir VM'i siliyor ama ay sonunda faturada hâlâ o VM'le ilgili disk ve public IP ücretleri görüyor. En olası neden nedir?
+An administrator deletes a virtual machine. At the end of the month, the invoice still shows disk and public IP address charges related to the virtual machine.
 
-- A) Deallocate edilen VM'ler faturalanmaya devam eder
-- B) VM silinse de OS diski ve public IP gibi ilişkili kaynaklar ayrıca silinmedi
-- C) Azure silme işlemini 30 gün geciktirir
-- D) Availability set ücreti ödenir
+What is the most likely cause?
+
+- A) Deallocated virtual machines continue to be billed.
+- B) The associated resources, such as the OS disk and the public IP address, were not deleted separately.
+- C) Azure delays deletions by 30 days.
+- D) Availability sets incur charges.
 
 <details><summary>Cevap</summary>
 
@@ -206,36 +230,46 @@ Bir yönetici bir VM'i siliyor ama ay sonunda faturada hâlâ o VM'le ilgili dis
 </details>
 
 #### Soru 16: Evet / Hayır
+For each of the following statements, select **Yes** if the statement is true. Otherwise, select **No**.
 
-- a) VM Scale Set, ölçekleme kurallarına göre instance sayısını otomatik değiştirebilir. — Evet: ☐ · Hayır: ☐
-- b) Availability set, bir datacenter'ın tamamen çökmesine karşı da korur. — Evet: ☐ · Hayır: ☐
-- c) Var olan, çalışan bir VM sonradan bir availability set'e eklenebilir. — Evet: ☐ · Hayır: ☐
+NOTE: Each correct selection is worth one point.
+
+- a) A virtual machine scale set can automatically change the number of instances based on scaling rules. — Yes: ☐ · No: ☐
+- b) An availability set also protects against the complete failure of a datacenter. — Yes: ☐ · No: ☐
+- c) An existing, running virtual machine can be added to an availability set later. — Yes: ☐ · No: ☐
 
 <details><summary>Cevap</summary>
 
-**a) Evet · b) Hayır · c) Hayır.** Availability set tek datacenter içindedir; datacenter arızası için availability zone gerekir. VM availability set'e oluşturulurken yerleştirilir.
+**a) Yes · b) No · c) No.** Availability set tek datacenter içindedir; datacenter arızası için availability zone gerekir. VM availability set'e oluşturulurken yerleştirilir.
 </details>
 
 #### Soru 17: Tek seçim
-Bir şirketin veritabanı sunucusu yüksek disk performansı (IOPS) ve düşük gecikme gerektiriyor. VM için hangi disk türü **en uygundur**?
+A database server of your company requires high disk performance (IOPS) and low latency.
+
+Which disk type should you use for the virtual machine?
 
 - A) Standard HDD
 - B) Standard SSD
 - C) Premium SSD
-- D) Disk gerekmez
+- D) No disk is required
 
 <details><summary>Cevap</summary>
 
 **C.** Premium SSD (veya daha uç ihtiyaçlarda Premium SSD v2 / Ultra Disk) üretim veritabanları için yüksek IOPS ve düşük gecikme sağlar.
 </details>
 
-#### Soru 18: Senaryo
-Bir e-ticaret sitesinin web katmanı için şu gereksinimler var: (1) trafik artınca VM sayısı otomatik artsın, (2) bir datacenter arızasında site ayakta kalsın. Hangi tasarım **her iki** gereksinimi de karşılar?
+#### Soru 18: Tek seçim
+The web tier of an e-commerce website has the following requirements:
 
-- A) Tek bir availability set'te iki VM
-- B) Availability zone'lara yayılmış ve autoscale kuralı tanımlı bir VM Scale Set
-- C) Aynı VM'e bağlı dört veri diski
-- D) Tek bir büyük VM ve günlük yedek
+- The number of virtual machines must increase automatically when traffic increases.
+- The website must remain available if a datacenter fails.
+
+Which design meets **both** requirements?
+
+- A) Two virtual machines in a single availability set
+- B) A virtual machine scale set that spans availability zones and has an autoscale rule
+- C) Four data disks attached to the same virtual machine
+- D) A single large virtual machine and a daily backup
 
 <details><summary>Cevap</summary>
 
@@ -243,36 +277,47 @@ Bir e-ticaret sitesinin web katmanı için şu gereksinimler var: (1) trafik art
 </details>
 
 #### Soru 19: Eşleştirme
-Her VM bileşenini, sağladığı yetenekle eşleştirin: **VM boyutu (size) · Image · Managed disk · NIC**
+Match the virtual machine components to the correct capabilities.
 
-1. VM'in kurulacağı işletim sistemi ve hazır yazılım
-2. vCPU, bellek ve ağ bant genişliği miktarı
-3. İşletim sistemi ve verinin kalıcı olarak saklandığı blok depolama
-4. VM'i subnet'e bağlayan ve özel IP'yi taşıyan sanal ağ kartı
+To answer, drag the appropriate component from the column on the left to its capability on the right. Each component may be used once, more than once, or not at all.
+
+NOTE: Each correct match is worth one point.
+
+**Components:** VM size · Image · Managed disk · Network interface (NIC)
+
+1. The operating system and preinstalled software of the virtual machine — ☐
+2. The amount of vCPUs, memory, and network bandwidth — ☐
+3. Block storage that persistently stores the operating system and data — ☐
+4. A virtual network card that connects the virtual machine to a subnet and holds the private IP address — ☐
 
 <details><summary>Cevap</summary>
 
-**1 → Image · 2 → VM boyutu · 3 → Managed disk · 4 → NIC.** Boyut **compute**, disk **storage**, NIC/VNet **networking** bileşenidir; image ise VM'in başlangıç işletim sistemini belirler.
+**1 → Image · 2 → VM size · 3 → Managed disk · 4 → NIC.** Boyut **compute**, disk **storage**, NIC/VNet **networking** bileşenidir; image ise VM'in başlangıç işletim sistemini belirler.
 </details>
 
 #### Soru 20: Evet / Hayır
+For each of the following statements, select **Yes** if the statement is true. Otherwise, select **No**.
 
-- a) Bir availability set'teki VM'ler, planlı bakım sırasında **update domain**'lere göre sırayla yeniden başlatılır. — Evet: ☐ · Hayır: ☐
-- b) Farklı **fault domain**'lerdeki VM'ler aynı güç kaynağını ve ağ anahtarını paylaşır. — Evet: ☐ · Hayır: ☐
-- c) Bir VM'in boyutu, ihtiyaç değiştiğinde sonradan büyütülebilir veya küçültülebilir. — Evet: ☐ · Hayır: ☐
+NOTE: Each correct selection is worth one point.
+
+- a) During planned maintenance, the virtual machines in an availability set are restarted sequentially, based on **update domains**. — Yes: ☐ · No: ☐
+- b) Virtual machines in different **fault domains** share the same power source and network switch. — Yes: ☐ · No: ☐
+- c) The size of a virtual machine can be increased or decreased later when requirements change. — Yes: ☐ · No: ☐
 
 <details><summary>Cevap</summary>
 
-**a) Evet · b) Hayır · c) Evet.** Fault domain, ortak güç ve ağ donanımını paylaşan raf grubudur; VM'leri **farklı** fault domain'lere koymak, bir raf arızasının hepsini etkilemesini önler. Boyut değişikliği genellikle yeniden başlatma gerektirir.
+**a) Yes · b) No · c) Yes.** Fault domain, ortak güç ve ağ donanımını paylaşan raf grubudur; VM'leri **farklı** fault domain'lere koymak, bir raf arızasının hepsini etkilemesini önler. Boyut değişikliği genellikle yeniden başlatma gerektirir.
 </details>
 
 #### Soru 21: Tek seçim
-Bir şirket, tüm VM'lerinin kurumun onayladığı güvenlik ayarları ve yazılımlarla **aynı başlangıç durumundan** kurulmasını istiyor. Ne kullanmalıdır?
+Your company wants all its virtual machines to be deployed from the **same starting state**, with the security settings and software that the company has approved.
 
-- A) Her VM için Azure Marketplace'ten farklı bir image seçmek
-- B) Onaylı yapılandırmayı içeren **özel (custom) bir VM image**'ı oluşturup tüm VM'leri bundan dağıtmak
-- C) VM'leri farklı region'lara dağıtmak
-- D) VM'lere public IP atamak
+What should you use?
+
+- A) A different image from Azure Marketplace for each virtual machine
+- B) A **custom virtual machine image** that contains the approved configuration, used to deploy all the virtual machines
+- C) Virtual machines deployed to different regions
+- D) Public IP addresses assigned to the virtual machines
 
 <details><summary>Cevap</summary>
 

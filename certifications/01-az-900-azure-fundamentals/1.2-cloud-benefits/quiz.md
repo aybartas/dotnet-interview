@@ -4,14 +4,14 @@
 
 > Teori: [README.md](README.md) · Sınav alanı: *Describe cloud concepts* (%25-30) · 22 soru
 >
-> Sorular **özgündür** ve sınav formatındadır; gerçek sınav soruları gizlilik sözleşmesi (NDA) kapsamındadır ve burada kullanılmaz. Hedef: **≥ 18/22**.
-
-> 💡 Soruları çözdükten sonra alttaki **Cevap** butonuna tıklayarak gerekçeli çözümü inceleyebilirsiniz. Hedef: ≥ %80 başarı.
+> Sorular gerçek sınavdaki gibi **İngilizce**dir ve Microsoft'un resmî soru tiplerini kullanır: multiple choice, multiple answer, Yes/No, hot area (cümle tamamlama), drag and drop (eşleştirme). Gerçek sınav soruları NDA kapsamında olduğu için kullanılmadı; sorular özgündür, kalıp ve ifadeler resmî Practice Assessment'la aynı tarzdadır. Önce cevabını ver, sonra `<details>` içindeki Türkçe gerekçeyi oku. Hedef: **≥ 18/22**.
 
 ---
 
 #### Soru 1: Tek seçim
-Bir e-ticaret sitesinin çalıştığı datacenter'lardan birinde elektrik kesintisi oldu; site, başka bir availability zone'daki kopyası sayesinde kullanıcılar fark etmeden yayında kaldı. Bu, bulutun hangi faydasını gösterir?
+A datacenter that hosts an e-commerce website experiences a power outage. The website remains online without users noticing, because a copy of the website runs in another availability zone.
+
+Which cloud benefit does this demonstrate?
 
 - A) Scalability
 - B) High availability
@@ -24,7 +24,9 @@ Bir e-ticaret sitesinin çalıştığı datacenter'lardan birinde elektrik kesin
 </details>
 
 #### Soru 2: Tek seçim
-Bir uygulama, bütün bir Azure region'ını etkileyen bir felaketten sonra eşleşik bölgede yeniden ayağa kaldırıldı ve verilerin çoğu korunmuş olarak çalışmaya devam etti. Bu en iyi hangi faydayla açıklanır?
+After a disaster affects an entire Azure region, an application is brought back online in the paired region, and most of its data is preserved.
+
+Which cloud benefit **best** describes this?
 
 - A) Reliability
 - B) Elasticity
@@ -37,11 +39,13 @@ Bir uygulama, bütün bir Azure region'ını etkileyen bir felaketten sonra eşl
 </details>
 
 #### Soru 3: Tek seçim
-Bir yönetici, kampanya öncesinde uygulamanın çalıştığı VM'in boyutunu 2 vCPU'dan 8 vCPU'ya yükseltti. Bu işlemin adı nedir?
+Before a marketing campaign, an administrator changes the size of the virtual machine that runs an application from 2 vCPUs to 8 vCPUs.
 
-- A) Scale out
-- B) Scale in
-- C) Scale up
+What is this action called?
+
+- A) Scaling out
+- B) Scaling in
+- C) Scaling up
 - D) Failover
 
 <details><summary>Cevap</summary>
@@ -50,7 +54,9 @@ Bir yönetici, kampanya öncesinde uygulamanın çalıştığı VM'in boyutunu 2
 </details>
 
 #### Soru 4: Tek seçim
-Bir uygulamanın instance sayısı, CPU kullanımı %70'i geçtiğinde **otomatik olarak** 2'den 6'ya çıkıyor ve yük azalınca tekrar 2'ye iniyor. Bu, bulutun hangi faydasıdır?
+The number of instances of an application **automatically** increases from 2 to 6 when CPU usage exceeds 70 percent, and returns to 2 when the load decreases.
+
+Which cloud benefit does this demonstrate?
 
 - A) Elasticity
 - B) High availability
@@ -59,22 +65,27 @@ Bir uygulamanın instance sayısı, CPU kullanımı %70'i geçtiğinde **otomati
 
 <details><summary>Cevap</summary>
 
-**A.** Ölçeklemenin yüke göre **otomatik** yapılması elasticity'dir. (Scalability bu yeteneğin kendisidir; "otomatik" kelimesi elasticity'yi işaret eder.)
+**A.** Ölçeklemenin yüke göre **otomatik** yapılması elasticity'dir. (Scalability bu yeteneğin kendisidir; "automatically" kelimesi elasticity'yi işaret eder.)
 </details>
 
 #### Soru 5: Evet / Hayır
+For each of the following statements, select **Yes** if the statement is true. Otherwise, select **No**.
 
-- **a) Scale out, mevcut sunucuya daha fazla bellek eklemek demektir.** — Evet: ☐ · Hayır: ☐
-- **b) Horizontal scaling, kaynak sayısını artırmak veya azaltmaktır.** — Evet: ☐ · Hayır: ☐
-- c) Vertical scaling'in, kullanılabilecek en büyük makine boyutuyla sınırlı bir üst limiti vardır. — Evet: ☐ · Hayır: ☐
+NOTE: Each correct selection is worth one point.
+
+- a) Scaling out means adding more memory to an existing server. — Yes: ☐ · No: ☐
+- b) Horizontal scaling means increasing or decreasing the number of resources. — Yes: ☐ · No: ☐
+- c) Vertical scaling has an upper limit that is determined by the largest available machine size. — Yes: ☐ · No: ☐
 
 <details><summary>Cevap</summary>
 
-**a) Hayır · b) Evet · c) Evet.** Bellek/CPU eklemek scale **up**'tır; scale out instance sayısını artırır. Vertical scaling en büyük boyutla sınırlıdır.
+**a) No · b) Yes · c) Yes.** Bellek/CPU eklemek scale **up**'tır; scale out instance sayısını artırır. Vertical scaling en büyük boyutla sınırlıdır.
 </details>
 
 #### Soru 6: Cümle tamamlama
-"Bir sistemin talebe göre kaynak ekleme veya çıkarma **yeteneğine** \_\_\_\_\_\_\_\_\_\_ denir; bunun yüke göre **otomatik** yapılmasına ise \_\_\_\_\_\_\_\_\_\_ denir."
+Select the answer that correctly completes the sentence.
+
+> The **ability** of a system to add or remove resources based on demand is called **[answer choice 1]**, and doing so **automatically** based on load is called **[answer choice 2]**.
 
 - A) elasticity · scalability
 - B) scalability · elasticity
@@ -87,7 +98,9 @@ Bir uygulamanın instance sayısı, CPU kullanımı %70'i geçtiğinde **otomati
 </details>
 
 #### Soru 7: Tek seçim
-Bir finans ekibi, önümüzdeki çeyreğin bulut harcamasını gerçek kullanım verilerine dayanarak tahmin edebiliyor ve bütçe aşımı olmadan planlama yapıyor. Bu hangi faydadır?
+A finance team can forecast next quarter's cloud spending based on actual usage data and plan without exceeding the budget.
+
+Which cloud benefit does this demonstrate?
 
 - A) Governance
 - B) Predictability
@@ -100,7 +113,9 @@ Bir finans ekibi, önümüzdeki çeyreğin bulut harcamasını gerçek kullanım
 </details>
 
 #### Soru 8: Tek seçim
-Bir web sitesinin kullanıcı sayısı gün içinde 10 kat dalgalanmasına rağmen, autoscale ve yeterli kapasite sayesinde sayfa yanıt süresi sürekli aynı aralıkta kalıyor. Bu en iyi hangi faydayla açıklanır?
+The number of users of a website fluctuates tenfold during the day. Because of autoscaling and sufficient capacity, the page response time stays within the same range.
+
+Which cloud benefit **best** describes this?
 
 - A) Performance predictability
 - B) Cost predictability
@@ -113,7 +128,9 @@ Bir web sitesinin kullanıcı sayısı gün içinde 10 kat dalgalanmasına rağm
 </details>
 
 #### Soru 9: Tek seçim
-Bir kuruluş, tüm aboneliklerinde yalnızca Avrupa Birliği içindeki region'larda kaynak oluşturulmasına izin veren ve uyumsuz kaynakları raporlayan kurallar uyguluyor. Bu hangi faydadır?
+An organization applies rules that allow resources to be created only in Azure regions in the European Union, and reports any noncompliant resources.
+
+Which cloud benefit does this demonstrate?
 
 - A) Security
 - B) Governance
@@ -126,7 +143,9 @@ Bir kuruluş, tüm aboneliklerinde yalnızca Avrupa Birliği içindeki region'la
 </details>
 
 #### Soru 10: Tek seçim
-Bir şirket PaaS'a geçtikten sonra işletim sistemi güvenlik yamalarının bulut sağlayıcısı tarafından otomatik uygulanmasından ve altyapının DDoS saldırılarına karşı korunmasından faydalanıyor. Bu hangi faydadır?
+After moving to PaaS, a company benefits from operating system security patches that the cloud provider applies automatically, and from infrastructure protection against DDoS attacks.
+
+Which cloud benefit does this demonstrate?
 
 - A) Security
 - B) Governance
@@ -139,12 +158,14 @@ Bir şirket PaaS'a geçtikten sonra işletim sistemi güvenlik yamalarının bul
 </details>
 
 #### Soru 11: Çoklu seçim (iki doğru cevap)
-Aşağıdakilerden **hangi ikisi** *management of the cloud* (bulutun yönetimi) örneğidir?
+Which **two** are examples of management **of** the cloud? Each correct answer presents a complete solution.
 
-- A) Kaynakların talebe göre otomatik ölçeklenmesi
-- B) Azure portal üzerinden kaynak oluşturulması
-- C) Bir kaynak sorun yaşadığında uyarı gönderilmesi
-- D) Azure CLI komutlarının kullanılması
+NOTE: Each correct selection is worth one point.
+
+- A) Automatically scaling resources based on demand
+- B) Creating resources by using the Azure portal
+- C) Sending an alert when a resource has a problem
+- D) Running Azure CLI commands
 
 <details><summary>Cevap</summary>
 
@@ -152,18 +173,23 @@ Aşağıdakilerden **hangi ikisi** *management of the cloud* (bulutun yönetimi)
 </details>
 
 #### Soru 12: Evet / Hayır
+For each of the following statements, select **Yes** if the statement is true. Otherwise, select **No**.
 
-- a) Bir VM'in boyutunu 2 vCPU'dan 8 vCPU'ya çıkarmak **horizontal scaling**'dir. — Evet: ☐ · Hayır: ☐
-- b) VM sayısını 2'den 6'ya çıkarmak **scale out**'tur. — Evet: ☐ · Hayır: ☐
-- c) Horizontal scaling'de uygulamanın durumsuz (stateless) tasarlanması işi kolaylaştırır. — Evet: ☐ · Hayır: ☐
+NOTE: Each correct selection is worth one point.
+
+- a) Increasing the size of a virtual machine from 2 vCPUs to 8 vCPUs is an example of horizontal scaling. — Yes: ☐ · No: ☐
+- b) Increasing the number of virtual machines from 2 to 6 is an example of scaling out. — Yes: ☐ · No: ☐
+- c) Designing an application to be stateless makes horizontal scaling easier. — Yes: ☐ · No: ☐
 
 <details><summary>Cevap</summary>
 
-**a) Hayır · b) Evet · c) Evet.** Aynı kaynağı güçlendirmek **vertical** (scale up) ölçeklemedir. Kaynak **sayısını** artırmak horizontal (scale out) ölçeklemedir; instance'lar arasında oturum durumu tutulmazsa yeni instance'lar yükü sorunsuz paylaşır.
+**a) No · b) Yes · c) Yes.** Aynı kaynağı güçlendirmek **vertical** (scale up) ölçeklemedir. Kaynak **sayısını** artırmak horizontal (scale out) ölçeklemedir; instance'lar arasında oturum durumu tutulmazsa yeni instance'lar yükü sorunsuz paylaşır.
 </details>
 
 #### Soru 13: Tek seçim
-Bir şirket, gelecek ayın bulut faturasını Cost Management ile tahmin edebiliyor ve uygulamanın yanıt süresi kullanıcı sayısı artsa da hedefte kalıyor. Bu iki durum bulutun hangi faydasını gösterir?
+A company can forecast next month's cloud bill by using Microsoft Cost Management, and the response time of its application stays on target even as the number of users grows.
+
+Which cloud benefit do these two situations demonstrate?
 
 - A) Governance
 - B) Predictability
@@ -176,7 +202,9 @@ Bir şirket, gelecek ayın bulut faturasını Cost Management ile tahmin edebili
 </details>
 
 #### Soru 14: Tek seçim
-Bir kuruluş, kaynakların yalnızca onaylı region'larda oluşturulmasını zorunlu kılmak ve uyumsuz kaynakları raporlamak istiyor. Bu ihtiyaç bulutun hangi faydasıyla ilgilidir?
+An organization wants to enforce that resources are created only in approved regions and to report noncompliant resources.
+
+Which cloud benefit does this requirement relate to?
 
 - A) Security
 - B) Scalability
@@ -189,12 +217,14 @@ Bir kuruluş, kaynakların yalnızca onaylı region'larda oluşturulmasını zor
 </details>
 
 #### Soru 15: Tek seçim
-Bir ekip uygulamasının **yüksek erişilebilirliğini** artırmak istiyor. Hangi değişiklik bunu **en etkili** biçimde sağlar?
+A team wants to increase the **availability** of an application that runs on a single virtual machine.
 
-- A) Tek VM'i daha büyük bir boyuta yükseltmek
-- B) Aynı VM'in iki kopyasını farklı availability zone'lara dağıtmak
-- C) VM'i her gece elle yeniden başlatmak
-- D) VM'in diskini küçültmek
+Which change will **most** effectively achieve this goal?
+
+- A) Resize the virtual machine to a larger size.
+- B) Deploy two copies of the virtual machine to different availability zones.
+- C) Restart the virtual machine manually every night.
+- D) Reduce the size of the virtual machine disk.
 
 <details><summary>Cevap</summary>
 
@@ -202,12 +232,12 @@ Bir ekip uygulamasının **yüksek erişilebilirliğini** artırmak istiyor. Han
 </details>
 
 #### Soru 16: Tek seçim
-Aşağıdakilerden hangisi bulutta **"management in the cloud"** (bulutta yönetim) kapsamında yer alır?
+Which of the following is an example of management **in** the cloud?
 
-- A) Azure portal, Azure CLI ve REST API ile kaynakları yönetmek
-- B) Yük artınca kaynakların otomatik ölçeklenmesi
-- C) Arızalı kaynağın otomatik değiştirilmesi
-- D) Şablonla otomatik ve tekrarlanabilir dağıtım
+- A) Managing resources by using the Azure portal, the Azure CLI, and the REST API
+- B) Automatically scaling resources when the load increases
+- C) Automatically replacing a failed resource
+- D) Automated, repeatable deployments by using templates
 
 <details><summary>Cevap</summary>
 
@@ -215,12 +245,18 @@ Aşağıdakilerden hangisi bulutta **"management in the cloud"** (bulutta yönet
 </details>
 
 #### Soru 17: Eşleştirme
-Her senaryoyu doğru faydayla eşleştirin: **High availability · Scalability · Reliability · Manageability**
+Match the cloud benefits to the correct scenarios.
 
-1. Geliştiriciler kaynakları Azure CLI ve REST API ile yönetiyor.
-2. Kampanya için uygulamaya elle 10 yeni instance eklendi.
-3. Datacenter arızasında uygulama başka zone'dan yayında kaldı.
-4. Bölgesel felaketten sonra sistem yedek bölgede yeniden çalıştırıldı.
+To answer, drag the appropriate benefit from the column on the left to its scenario on the right. Each benefit may be used once, more than once, or not at all.
+
+NOTE: Each correct match is worth one point.
+
+**Benefits:** High availability · Scalability · Reliability · Manageability
+
+1. Developers manage resources by using the Azure CLI and the REST API. — ☐
+2. An administrator manually adds 10 new instances to an application for a campaign. — ☐
+3. When a datacenter fails, the application stays online from another zone. — ☐
+4. After a regional disaster, the system is brought back online in a backup region. — ☐
 
 <details><summary>Cevap</summary>
 
@@ -228,18 +264,23 @@ Her senaryoyu doğru faydayla eşleştirin: **High availability · Scalability �
 </details>
 
 #### Soru 18: Evet / Hayır
+For each of the following statements, select **Yes** if the statement is true. Otherwise, select **No**.
 
-- a) Elasticity, kaynakların iş yüküne göre otomatik olarak artırılıp azaltılmasıdır. — Evet: ☐ · Hayır: ☐
-- b) High availability, bir felaketten sonra verilerin yedekten geri yüklenmesi anlamına gelir. — Evet: ☐ · Hayır: ☐
-- c) Governance, kuruluşun kurallarına ve regülasyonlara uyumu sağlamaya yardımcı olur. — Evet: ☐ · Hayır: ☐
+NOTE: Each correct selection is worth one point.
+
+- a) Elasticity is the ability to automatically increase or decrease resources based on the workload. — Yes: ☐ · No: ☐
+- b) High availability means restoring data from a backup after a disaster. — Yes: ☐ · No: ☐
+- c) Governance helps ensure compliance with organizational rules and regulations. — Yes: ☐ · No: ☐
 
 <details><summary>Cevap</summary>
 
-**a) Evet · b) Hayır · c) Evet.** Felaketten sonra geri dönüş reliability/disaster recovery'dir; HA, kesinti **olmadan** çalışmayı sürdürmektir.
+**a) Yes · b) No · c) Yes.** Felaketten sonra geri dönüş reliability/disaster recovery'dir; HA, kesinti **olmadan** çalışmayı sürdürmektir.
 </details>
 
 #### Soru 19: Tek seçim
-Bir ekip, uygulamanın altyapısını her ortam için aynı **şablondan** dağıtıyor ve kaynakların sağlığını izleyip sorun olduğunda uyarı alıyor. Bu, bulutun hangi faydasının örneğidir?
+A team deploys the infrastructure of an application from the same **template** for every environment. The team also monitors the health of the resources and receives alerts when there is a problem.
+
+Which cloud benefit does this demonstrate?
 
 - A) Manageability
 - B) Elasticity
@@ -251,13 +292,15 @@ Bir ekip, uygulamanın altyapısını her ortam için aynı **şablondan** dağ�
 **A.** Şablonla dağıtım ve izleme/uyarı, *management of the cloud* yani manageability'dir (araçlar: ARM template'leri, Azure Monitor → C1.13, C1.14).
 </details>
 
-#### Soru 20: Senaryo
-Bir haber sitesi, büyük bir olay olduğunda **önceden tahmin edilemeyen** trafik sıçramaları yaşıyor. Hem sıçrama anında kesinti yaşamamak hem de sakin zamanlarda boşta kapasite için ödeme yapmamak istiyor. Hangi yaklaşım **en uygundur**?
+#### Soru 20: Tek seçim
+A news website experiences **unpredictable** traffic spikes during major events. The company wants to avoid outages during the spikes and avoid paying for idle capacity during quiet periods.
 
-- A) Zirve trafiğe göre boyutlanmış sabit sayıda sunucu çalıştırmak
-- B) Her sabah elle sunucu sayısını artırmak
-- C) Metrik tabanlı autoscale kuralları ile yatay ölçekleme (elasticity)
-- D) Tek bir çok büyük VM kullanmak
+What should you recommend?
+
+- A) Run a fixed number of servers sized for peak traffic.
+- B) Manually increase the number of servers every morning.
+- C) Scale horizontally by using metric-based autoscale rules.
+- D) Use a single very large virtual machine.
 
 <details><summary>Cevap</summary>
 
@@ -265,12 +308,18 @@ Bir haber sitesi, büyük bir olay olduğunda **önceden tahmin edilemeyen** tra
 </details>
 
 #### Soru 21: Eşleştirme
-Her senaryoyu doğru faydayla eşleştirin: **Scalability · Predictability · Security · Governance**
+Match the cloud benefits to the correct scenarios.
 
-1. Kuruluş, tüm kaynakların kurumsal adlandırma ve bölge kurallarına uyduğunu otomatik denetliyor.
-2. Ekip, yük artmadan önce kaynak sayısını elle 4'ten 10'a çıkarabiliyor.
-3. Sağlayıcı, işletim sistemi yamalarını PaaS'ta otomatik uyguluyor ve altyapıyı tehditlere karşı koruyor.
-4. Finans ekibi, gelecek çeyreğin bulut harcamasını kullanım verisine göre güvenle tahmin ediyor.
+To answer, drag the appropriate benefit from the column on the left to its scenario on the right. Each benefit may be used once, more than once, or not at all.
+
+NOTE: Each correct match is worth one point.
+
+**Benefits:** Scalability · Predictability · Security · Governance
+
+1. The organization automatically audits whether all resources comply with corporate naming and region rules. — ☐
+2. The team can manually increase the number of resources from 4 to 10 before the load increases. — ☐
+3. The provider automatically applies operating system patches for PaaS services and protects the infrastructure against threats. — ☐
+4. The finance team confidently forecasts next quarter's cloud spending based on usage data. — ☐
 
 <details><summary>Cevap</summary>
 
@@ -278,14 +327,17 @@ Her senaryoyu doğru faydayla eşleştirin: **Scalability · Predictability · S
 </details>
 
 #### Soru 22: Evet / Hayır
+For each of the following statements, select **Yes** if the statement is true. Otherwise, select **No**.
 
-- a) Vertical scaling'in (scale up) bir üst sınırı vardır: en büyük VM boyutundan daha büyüğüne çıkılamaz. — Evet: ☐ · Hayır: ☐
-- b) Horizontal scaling (scale out), birden çok instance kullandığı için yüksek erişilebilirliğe de katkı sağlar. — Evet: ☐ · Hayır: ☐
-- c) Reliability, hizmetin hiçbir zaman kesintiye uğramayacağının garantisidir. — Evet: ☐ · Hayır: ☐
+NOTE: Each correct selection is worth one point.
+
+- a) Vertical scaling (scaling up) has an upper limit: you cannot scale beyond the largest virtual machine size. — Yes: ☐ · No: ☐
+- b) Horizontal scaling (scaling out) also contributes to high availability because it uses multiple instances. — Yes: ☐ · No: ☐
+- c) Reliability is a guarantee that a service will never be interrupted. — Yes: ☐ · No: ☐
 
 <details><summary>Cevap</summary>
 
-**a) Evet · b) Evet · c) Hayır.** Scale up tek kaynağın sınırına takılır; scale out instance sayısını artırdığı için tek arıza noktasını da kaldırır. Reliability "hiç kesinti olmaz" değil, arızadan **toparlanıp** çalışmaya devam edebilmektir.
+**a) Yes · b) Yes · c) No.** Scale up tek kaynağın sınırına takılır; scale out instance sayısını artırdığı için tek arıza noktasını da kaldırır. Reliability "hiç kesinti olmaz" değil, arızadan **toparlanıp** çalışmaya devam edebilmektir.
 </details>
 
 ---

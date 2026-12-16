@@ -6,17 +6,17 @@
 >
 > **Kurallar:** 45 dakika, kapalı kitap. Cevaplarını ayrı bir yere yaz; `<details>` bloklarını sınav bitene kadar açma. Her sorunun etiketi, sorunun **konusunu** (C1.x) ve **alanını** gösterir: **A** = Describe cloud concepts · **B** = Describe Azure architecture and services · **C** = Describe Azure management and governance.
 >
-> Dağılım resmî ağırlıklara göre: **A 14 soru (%28) · B 19 soru (%38) · C 17 soru (%34)**. Sorular **özgündür**; gerçek sınav soruları gizlilik sözleşmesi (NDA) kapsamındadır ve burada kullanılmaz. Gerçek sınavın puanı ölçeklenmiştir (geçme 700/1000); buradaki yüzde yalnızca bir göstergedir.
+> Dağılım resmî ağırlıklara göre: **A 14 soru (%28) · B 19 soru (%38) · C 17 soru (%34)**. Sorular gerçek sınavdaki gibi **İngilizce**dir ve Microsoft'un resmî soru tiplerini kullanır (multiple choice, multiple answer, Yes/No, hot area, drag and drop, scenario series); gerekçeler Türkçedir. Gerçek sınav soruları NDA kapsamında olduğu için kullanılmadı; sorular özgündür. Gerçek sınavın puanı ölçeklenmiştir (geçme 700/1000); buradaki yüzde yalnızca bir göstergedir.
 
 ---
 
 #### Soru 1: `[A · C1.1]` Tek seçim
-Aşağıdakilerden hangisi bir **operational expenditure (OpEx)** örneğidir?
+Which of the following is an example of **operational expenditure (OpEx)**?
 
-- A) Yeni bir datacenter binası inşa etmek
-- B) Beş yıl kullanılacak depolama ünitesi satın almak
-- C) Kullanılan saat kadar ödenen bir Azure sanal makinesi
-- D) Sunucu odası için jeneratör satın almak
+- A) Constructing a new datacenter building
+- B) Purchasing a storage unit that will be used for five years
+- C) An Azure virtual machine that is billed for the hours that it is used
+- D) Purchasing a generator for a server room
 
 <details><summary>Cevap</summary>
 
@@ -24,12 +24,14 @@ Aşağıdakilerden hangisi bir **operational expenditure (OpEx)** örneğidir?
 </details>
 
 #### Soru 2: `[B · C1.4]` Tek seçim
-Bir uygulamanın, bir Azure region'ı içindeki **tek bir datacenter'ın** tamamen devre dışı kalmasından etkilenmemesi isteniyor. Ne kullanılmalıdır?
+You need to ensure that an application is not affected if **a single datacenter** within an Azure region becomes completely unavailable.
 
-- A) Region pair
-- B) Availability zone'lar
-- C) Resource group
-- D) Management group
+What should you use?
+
+- A) Region pairs
+- B) Availability zones
+- C) Resource groups
+- D) Management groups
 
 <details><summary>Cevap</summary>
 
@@ -37,12 +39,14 @@ Bir uygulamanın, bir Azure region'ı içindeki **tek bir datacenter'ın** tamam
 </details>
 
 #### Soru 3: `[C · C1.12]` Tek seçim
-Bir şirket, çalışanlarının yalnızca **West Europe ve North Europe** region'larında kaynak oluşturabilmesini, diğer bölgelerdeki denemelerin **reddedilmesini** istiyor. Ne kullanmalıdır?
+Your company wants employees to be able to create resources only in the **West Europe and North Europe** regions. Attempts to create resources in other regions must be **denied**.
 
-- A) Resource lock
+What should the company use?
+
+- A) Resource locks
 - B) Azure Policy
-- C) Azure RBAC
-- D) Resource tag
+- C) Azure role-based access control (Azure RBAC)
+- D) Resource tags
 
 <details><summary>Cevap</summary>
 
@@ -50,12 +54,18 @@ Bir şirket, çalışanlarının yalnızca **West Europe ve North Europe** regio
 </details>
 
 #### Soru 4: `[A · C1.3]` Eşleştirme
-Her ürünü hizmet türüyle eşleştirin: **IaaS · PaaS · SaaS**
+Match the Azure services to the correct cloud service types.
 
-1. Azure Functions
-2. Azure Virtual Machine Scale Sets
-3. Microsoft 365
-4. Azure App Service
+To answer, drag the appropriate cloud service type from the column on the left to its service on the right. Each cloud service type may be used once, more than once, or not at all.
+
+NOTE: Each correct match is worth one point.
+
+**Cloud service types:** IaaS · PaaS · SaaS
+
+1. Azure Functions — ☐
+2. Azure Virtual Machine Scale Sets — ☐
+3. Microsoft 365 — ☐
+4. Azure App Service — ☐
 
 <details><summary>Cevap</summary>
 
@@ -63,12 +73,14 @@ Her ürünü hizmet türüyle eşleştirin: **IaaS · PaaS · SaaS**
 </details>
 
 #### Soru 5: `[B · C1.8]` Tek seçim
-Bir storage account'taki verinin, birincil bölgede **zone arızasına** dayanması ve **bölgesel bir felaket sırasında da okunabilmesi** gerekiyor. Hangi redundancy seçeneği **en uygundur**?
+The data in a storage account must withstand a **zone failure** in the primary region and must remain **readable during a regional disaster**.
 
-- A) LRS
-- B) ZRS
-- C) GRS
-- D) RA-GZRS
+Which redundancy option should you use?
+
+- A) Locally redundant storage (LRS)
+- B) Zone-redundant storage (ZRS)
+- C) Geo-redundant storage (GRS)
+- D) Read-access geo-zone-redundant storage (RA-GZRS)
 
 <details><summary>Cevap</summary>
 
@@ -76,7 +88,9 @@ Bir storage account'taki verinin, birincil bölgede **zone arızasına** dayanma
 </details>
 
 #### Soru 6: `[C · C1.14]` Tek seçim
-Bir yönetici, Microsoft'un **kendi aboneliğindeki** kaynakları etkileyecek **planlı bakım** etkinlikleri hakkında bilgi ve bildirim almak istiyor. Hangi servisi kullanmalıdır?
+An administrator wants to receive information and notifications about **planned maintenance** that Microsoft will perform and that will affect the resources **in their subscription**.
+
+Which service should the administrator use?
 
 - A) Azure Advisor
 - B) Azure Service Health
@@ -89,18 +103,23 @@ Bir yönetici, Microsoft'un **kendi aboneliğindeki** kaynakları etkileyecek **
 </details>
 
 #### Soru 7: `[B · C1.9]` Evet / Hayır
+For each of the following statements, select **Yes** if the statement is true. Otherwise, select **No**.
 
-- **a) Authentication, bir kullanıcının kimliğini doğrulama işlemidir.** — Evet: ☐ · Hayır: ☐
-- b) Authorization, kimliği doğrulanmış bir kullanıcının hangi kaynaklara ne düzeyde erişebileceğini belirler. — Evet: ☐ · Hayır: ☐
-- c) Bir şifre ve bir güvenlik sorusu birlikte kullanıldığında bu, iki farklı faktörlü kimlik doğrulamadır. — Evet: ☐ · Hayır: ☐
+NOTE: Each correct selection is worth one point.
+
+- a) Authentication is the process of verifying the identity of a user. — Yes: ☐ · No: ☐
+- b) Authorization determines which resources an authenticated user can access and at what level. — Yes: ☐ · No: ☐
+- c) Using a password together with a security question is an example of authentication that uses two different types of factors. — Yes: ☐ · No: ☐
 
 <details><summary>Cevap</summary>
 
-**a) Evet · b) Evet · c) Hayır.** Şifre ve güvenlik sorusu ikisi de **bildiğin** şeydir — aynı faktör türü. MFA farklı türlerden faktör ister (bildiğin + sahip olduğun + olduğun).
+**a) Yes · b) Yes · c) No.** Şifre ve güvenlik sorusu ikisi de **bildiğin** şeydir — aynı faktör türü. MFA farklı türlerden faktör ister (bildiğin + sahip olduğun + olduğun).
 </details>
 
 #### Soru 8: `[A · C1.2]` Tek seçim
-Bir video platformu, akşam saatlerinde artan izleyici sayısına göre sunucu sayısını **otomatik** artırıp gece **otomatik** azaltıyor. Bu, bulutun hangi faydasıdır?
+A video platform **automatically** increases the number of servers as the number of viewers grows in the evening, and **automatically** decreases it at night.
+
+Which cloud benefit does this demonstrate?
 
 - A) Elasticity
 - B) Reliability
@@ -113,10 +132,12 @@ Bir video platformu, akşam saatlerinde artan izleyici sayısına göre sunucu s
 </details>
 
 #### Soru 9: `[C · C1.11]` Tek seçim
-Bir yönetici, Azure aboneliğinde **şu ana kadar gerçekleşen** harcamayı resource group ve tag'e göre gruplayıp analiz etmek ve ay sonu için **tahmini harcamayı** görmek istiyor. Hangi araç bu amaçla kullanılır?
+An administrator wants to analyze the **actual spending to date** in an Azure subscription, grouped by resource group and tag, and view the **forecasted spending** for the end of the month.
 
-- A) Azure Pricing Calculator
-- B) Microsoft Cost Management (cost analysis)
+Which tool should the administrator use?
+
+- A) The Azure pricing calculator
+- B) Cost analysis in Microsoft Cost Management
 - C) Azure Advisor
 - D) Azure Monitor
 
@@ -126,11 +147,13 @@ Bir yönetici, Azure aboneliğinde **şu ana kadar gerçekleşen** harcamayı re
 </details>
 
 #### Soru 10: `[B · C1.5]` Tek seçim
-Azure'un **planlı bakım** sırasında tüm VM'leri aynı anda yeniden başlatmasını önlemek ve VM'leri ortak güç/ağ donanımını paylaşmayacak şekilde dağıtmak için ne kullanılır?
+You need to prevent Azure from restarting all your virtual machines at the same time during **planned maintenance**, and distribute the virtual machines so that they do not share common power and network hardware.
 
-- A) Availability set
-- B) Resource group
-- C) Azure Storage account
+What should you use?
+
+- A) An availability set
+- B) A resource group
+- C) An Azure Storage account
 - D) Azure Arc
 
 <details><summary>Cevap</summary>
@@ -139,11 +162,13 @@ Azure'un **planlı bakım** sırasında tüm VM'leri aynı anda yeniden başlatm
 </details>
 
 #### Soru 11: `[C · C1.13]` Tek seçim
-Bir şirket, kendi datacenter'ındaki ve başka bir bulut sağlayıcısındaki Linux sunucularını Azure portal'dan görmek ve onlara **Azure Policy** uygulamak istiyor. Ne kullanmalıdır?
+Your company wants to view its Linux servers that run in its own datacenter and in another cloud provider in the Azure portal, and to apply **Azure Policy** to them.
+
+What should the company use?
 
 - A) Azure Arc
 - B) Azure Virtual Desktop
-- C) VPN Gateway
+- C) Azure VPN Gateway
 - D) Azure Migrate
 
 <details><summary>Cevap</summary>
@@ -152,25 +177,28 @@ Bir şirket, kendi datacenter'ındaki ve başka bir bulut sağlayıcısındaki L
 </details>
 
 #### Soru 12: `[A · C1.1]` Evet / Hayır
+For each of the following statements, select **Yes** if the statement is true. Otherwise, select **No**.
 
-| İfade | Evet | Hayır |
-|---|---|---|
-| a) IaaS'ta işletim sistemi güncellemeleri müşterinin sorumluluğundadır. | ☐ | ☐ |
-| b) SaaS'ta cihazların (mobil ve PC) güvenliği Microsoft'un sorumluluğundadır. | ☐ | ☐ |
-| c) PaaS'ta fiziksel ağın güvenliği Microsoft'un sorumluluğundadır. | ☐ | ☐ |
+NOTE: Each correct selection is worth one point.
+
+- a) With IaaS, operating system updates are the responsibility of the customer. — Yes: ☐ · No: ☐
+- b) With SaaS, the security of devices (mobile devices and PCs) is the responsibility of Microsoft. — Yes: ☐ · No: ☐
+- c) With PaaS, the security of the physical network is the responsibility of Microsoft. — Yes: ☐ · No: ☐
 
 <details><summary>Cevap</summary>
 
-**a) Evet · b) Hayır · c) Evet.** Cihazlar, veri ve hesaplar her modelde müşteride; fiziksel katmanlar bulutun her modelinde Microsoft'ta; OS IaaS'ta müşteride.
+**a) Yes · b) No · c) Yes.** Cihazlar, veri ve hesaplar her modelde müşteride; fiziksel katmanlar bulutun her modelinde Microsoft'ta; OS IaaS'ta müşteride.
 </details>
 
 #### Soru 13: `[B · C1.7]` Tek seçim
-Bir banka, datacenter'ı ile Azure arasında **public internet üzerinden geçmeyen**, yüksek bant genişlikli ve öngörülebilir gecikmeli bir bağlantı istiyor. Ne kullanmalıdır?
+A bank wants a high-bandwidth connection with predictable latency between its datacenter and Azure. The connection must **not traverse the public internet**.
 
-- A) Site-to-site VPN Gateway
-- B) Point-to-site VPN
+What should the bank use?
+
+- A) A site-to-site VPN by using Azure VPN Gateway
+- B) A point-to-site VPN
 - C) Azure ExpressRoute
-- D) VNet peering
+- D) Virtual network peering
 
 <details><summary>Cevap</summary>
 
@@ -178,23 +206,28 @@ Bir banka, datacenter'ı ile Azure arasında **public internet üzerinden geçme
 </details>
 
 #### Soru 14: `[C · C1.12]` Evet / Hayır
+For each of the following statements, select **Yes** if the statement is true. Otherwise, select **No**.
 
-- a) CanNotDelete (Delete) lock bulunan bir kaynağın ayarları değiştirilebilir. — Evet: ☐ · Hayır: ☐
-- b) Bir resource group'a uygulanan lock, içindeki kaynaklara miras kalır. — Evet: ☐ · Hayır: ☐
-- c) Owner rolüne sahip bir kullanıcı, ReadOnly lock bulunan bir kaynağı lock'ı kaldırmadan silebilir. — Evet: ☐ · Hayır: ☐
+NOTE: Each correct selection is worth one point.
+
+- a) The settings of a resource that has a CanNotDelete (Delete) lock can be modified. — Yes: ☐ · No: ☐
+- b) A lock that is applied to a resource group is inherited by the resources in the resource group. — Yes: ☐ · No: ☐
+- c) A user who has the Owner role can delete a resource that has a ReadOnly lock without removing the lock. — Yes: ☐ · No: ☐
 
 <details><summary>Cevap</summary>
 
-**a) Evet · b) Evet · c) Hayır.** Delete lock yalnızca silmeyi engeller; lock'lar alt kapsamlara miras kalır ve rol yetkisinden bağımsızdır — Owner bile önce lock'ı kaldırmalıdır.
+**a) Yes · b) Yes · c) No.** Delete lock yalnızca silmeyi engeller; lock'lar alt kapsamlara miras kalır ve rol yetkisinden bağımsızdır — Owner bile önce lock'ı kaldırmalıdır.
 </details>
 
 #### Soru 15: `[B · C1.4]` Çoklu seçim (iki doğru cevap)
-Resource group'lar hakkında **hangi iki** ifade doğrudur?
+Which **two** statements about resource groups are true? Each correct answer presents a complete solution.
 
-- A) Bir kaynak aynı anda iki resource group'a ait olabilir.
-- B) Bir resource group silindiğinde içindeki tüm kaynaklar silinir.
-- C) Resource group'lar iç içe yerleştirilebilir.
-- D) Bir resource group'taki kaynaklar farklı region'larda olabilir.
+NOTE: Each correct selection is worth one point.
+
+- A) A resource can belong to two resource groups at the same time.
+- B) When a resource group is deleted, all the resources in it are deleted.
+- C) Resource groups can be nested.
+- D) The resources in a resource group can be in different regions.
 
 <details><summary>Cevap</summary>
 
@@ -202,7 +235,9 @@ Resource group'lar hakkında **hangi iki** ifade doğrudur?
 </details>
 
 #### Soru 16: `[A · C1.2]` Tek seçim
-Bir uygulama, **yük artınca kendiliğinden** VM sayısını artırıp yük azalınca azaltıyor. Bu yetenek, bulutun hangi faydasıyla **en iyi** açıklanır?
+An application **automatically** increases the number of virtual machines when the load increases, and decreases it when the load decreases.
+
+Which cloud benefit **best** describes this capability?
 
 - A) Elasticity
 - B) Governance
@@ -215,9 +250,11 @@ Bir uygulama, **yük artınca kendiliğinden** VM sayısını artırıp yük aza
 </details>
 
 #### Soru 17: `[B · C1.6]` Tek seçim
-Bir geliştirici tek bir container image'ını, VM veya orkestrasyon kurmadan, **en hızlı ve en basit** şekilde Azure'da çalıştırmak istiyor. Hangi servis **en uygundur**?
+A developer wants to run a single container image in Azure in the **fastest and simplest** way, without deploying virtual machines or an orchestrator.
 
-- A) Azure Kubernetes Service
+Which service should the developer use?
+
+- A) Azure Kubernetes Service (AKS)
 - B) Azure Container Instances
 - C) Azure Virtual Desktop
 - D) Azure Virtual Machines
@@ -228,33 +265,44 @@ Bir geliştirici tek bir container image'ını, VM veya orkestrasyon kurmadan, *
 </details>
 
 #### Soru 18: `[C · C1.11]` Tek seçim
-Finans ekibi, Azure maliyetlerini **departman ve maliyet merkezine** göre raporlamak istiyor. Kaynaklara ne eklenmelidir?
+The finance team wants to report Azure costs **by department and cost center**.
 
-- A) Resource lock
-- B) Tag
-- C) Availability zone
-- D) Management group
+What should you add to the resources?
+
+- A) Resource locks
+- B) Tags
+- C) Availability zones
+- D) Management groups
 
 <details><summary>Cevap</summary>
 
 **B.** `department`, `costCenter` gibi tag'ler Cost Management'ta maliyeti filtreleyip gruplamaya olanak tanır. (Tag'ler varsayılan olarak resource group'tan miras alınmaz; Policy ile zorunlu kılınabilir.)
 </details>
 
-#### Soru 19: `[B · C1.10]` Sıralama
-Defense in depth katmanlarını **dıştan içe** doğru sıralayın: Ağ · Veri · Fiziksel güvenlik · Uygulama · Kimlik ve erişim · Compute · Çevre (perimeter)
+#### Soru 19: `[B · C1.10]` Cümle tamamlama
+Select the answer that correctly completes the sentence.
+
+> In the defense-in-depth model, the **[answer choice]** layer is located between the identity and access layer and the network layer.
+
+- A) perimeter
+- B) compute
+- C) application
+- D) data
 
 <details><summary>Cevap</summary>
 
-**Fiziksel güvenlik → Kimlik ve erişim → Çevre (perimeter) → Ağ → Compute → Uygulama → Veri.** En içteki katman, saldırganın asıl hedefi olan veridir.
+**A.** Katmanlar dıştan içe: **Fiziksel güvenlik → Kimlik ve erişim → Çevre (perimeter) → Ağ → Compute → Uygulama → Veri.** En içteki katman, saldırganın asıl hedefi olan veridir.
 </details>
 
 #### Soru 20: `[C · C1.13]` Tek seçim
-Bir ekip, geliştirme, test ve üretim ortamlarını **her seferinde aynı ve tekrarlanabilir** biçimde kurmak, altyapı tanımını sürüm kontrolünde tutmak istiyor. Hangi yaklaşım **en uygundur**?
+A team wants to deploy its development, test, and production environments **identically and repeatably every time**, and keep the infrastructure definition in source control.
 
-- A) Kaynakları Azure portal'da elle oluşturmak
-- B) ARM template dosyalarıyla infrastructure as code
-- C) Azure Advisor önerilerini uygulamak
-- D) Resource lock kullanmak
+What should the team use?
+
+- A) Create the resources manually in the Azure portal.
+- B) Infrastructure as code by using ARM template files
+- C) Implement Azure Advisor recommendations.
+- D) Use resource locks.
 
 <details><summary>Cevap</summary>
 
@@ -262,12 +310,14 @@ Bir ekip, geliştirme, test ve üretim ortamlarını **her seferinde aynı ve te
 </details>
 
 #### Soru 21: `[A · C1.3]` Çoklu seçim (iki doğru cevap)
-Serverless bilgi işlem hakkında **hangi iki** ifade doğrudur?
+Which **two** statements about serverless computing are true? Each correct answer presents a complete solution.
 
-- A) Kod yalnızca bir olay tetiklediğinde çalışır.
-- B) Müşteri, kodun çalıştığı sunucuların işletim sistemini yamalar.
-- C) Ücret, genellikle çağrı sayısı ve çalışma süresine göre hesaplanır.
-- D) Sunucular fiziksel olarak hiç yoktur.
+NOTE: Each correct selection is worth one point.
+
+- A) Code runs only when an event triggers it.
+- B) The customer patches the operating system of the servers that run the code.
+- C) Charges are typically based on the number of executions and the execution time.
+- D) There are no physical servers at all.
 
 <details><summary>Cevap</summary>
 
@@ -275,7 +325,9 @@ Serverless bilgi işlem hakkında **hangi iki** ifade doğrudur?
 </details>
 
 #### Soru 22: `[B · C1.8]` Tek seçim
-Bir şirket, internet bağlantısının yavaş ve pahalı olduğu bir lokasyondan **80 TB** arşiv verisini Azure'a taşımak istiyor. Hangi seçenek **en uygundur**?
+Your company plans to migrate **80 TB** of archive data to Azure from a location where the internet connection is slow and expensive.
+
+What should you recommend?
 
 - A) AzCopy
 - B) Azure Storage Explorer
@@ -288,33 +340,43 @@ Bir şirket, internet bağlantısının yavaş ve pahalı olduğu bir lokasyonda
 </details>
 
 #### Soru 23: `[C · C1.14]` Eşleştirme
-Her ihtiyacı doğru araçla eşleştirin: **Azure Advisor · Application Insights · Log Analytics · Resource Health**
+Match the Azure tools to the correct requirements.
 
-1. Bir web uygulamasındaki yavaş isteklerin ve exception'ların izlenmesi
-2. Tek bir VM'in geçmiş erişilebilirlik durumunun ve platform kaynaklı bir sorun olup olmadığının görülmesi
-3. Birden çok kaynaktan toplanan log'ların KQL ile sorgulanması
-4. Güvenilirlik ve maliyet için kişiselleştirilmiş önerilerin alınması
+To answer, drag the appropriate tool from the column on the left to its requirement on the right. Each tool may be used once, more than once, or not at all.
+
+NOTE: Each correct match is worth one point.
+
+**Tools:** Azure Advisor · Application Insights · Log Analytics · Resource Health
+
+1. Monitor slow requests and exceptions in a web app — ☐
+2. View the past availability of a single virtual machine and whether an issue was caused by the platform — ☐
+3. Query logs that are collected from multiple resources by using KQL — ☐
+4. Get personalized recommendations for reliability and cost — ☐
 
 <details><summary>Cevap</summary>
 
 **1 → Application Insights · 2 → Resource Health · 3 → Log Analytics · 4 → Azure Advisor.**
 </details>
 
-#### Soru 24: `[A · C1.3]` Senaryo
-Bir şirketin muhasebe yazılımı, belirli bir işletim sistemi sürümü ve özel bir donanım sürücüsü gerektiriyor; yazılımın kodu değiştirilemiyor. Şirket bu yazılımı buluta taşımak istiyor. Hangi hizmet türü **en uygundur**?
+#### Soru 24: `[A · C1.3]` Tek seçim
+Your company's accounting software requires a specific operating system version and a custom hardware driver. The code of the software cannot be changed. The company wants to migrate the software to the cloud.
 
-- A) SaaS
-- B) PaaS
-- C) Serverless
-- D) IaaS
+Which cloud service type should the company use?
+
+- A) Software as a service (SaaS)
+- B) Platform as a service (PaaS)
+- C) Serverless computing
+- D) Infrastructure as a service (IaaS)
 
 <details><summary>Cevap</summary>
 
 **D.** OS ve sürücü üzerinde tam kontrol ve kod değişikliği olmadan taşıma (lift-and-shift) IaaS'tır (Azure Virtual Machines).
 </details>
 
-#### Soru 25: `[A · C1.1]` Senaryo
-Bir hastane, hasta kayıtlarını yasal zorunluluk nedeniyle kendi datacenter'ında tutmaya devam edecek; randevu web sitesini ise talebe göre ölçeklenebilmesi için Azure'da çalıştıracak. Bu hangi cloud modelidir?
+#### Soru 25: `[A · C1.1]` Tek seçim
+A hospital will continue to keep patient records in its own datacenter due to legal requirements. The hospital will run its appointment website in Azure so that the website can scale based on demand.
+
+Which cloud model is this?
 
 - A) Public cloud
 - B) Private cloud
@@ -327,12 +389,14 @@ Bir hastane, hasta kayıtlarını yasal zorunluluk nedeniyle kendi datacenter'ı
 </details>
 
 #### Soru 26: `[B · C1.4]` Tek seçim
-Bir kuruluşun 40 subscription'ı var. Güvenlik ekibi bir Azure Policy atamasını ve bir RBAC rol atamasını **tüm subscription'lara tek seferde** uygulamak istiyor. Bu atamalar hangi kapsamda yapılmalıdır?
+An organization has 40 subscriptions. The security team wants to apply an Azure Policy assignment and an RBAC role assignment to **all the subscriptions at once**.
 
-- A) Her resource group'ta ayrı ayrı
-- B) Management group
-- C) Her kaynakta ayrı ayrı
-- D) Availability zone
+At which scope should the assignments be made?
+
+- A) Each resource group separately
+- B) A management group
+- C) Each resource separately
+- D) An availability zone
 
 <details><summary>Cevap</summary>
 
@@ -340,7 +404,9 @@ Bir kuruluşun 40 subscription'ı var. Güvenlik ekibi bir Azure Policy ataması
 </details>
 
 #### Soru 27: `[C · C1.12]` Tek seçim
-Bir şirket, on-prem veritabanlarında, Azure'daki veri depolarında ve SaaS uygulamalarında bulunan **hassas veriyi (ör. kredi kartı numaraları) otomatik keşfetmek, sınıflandırmak** ve verinin haritasını çıkarmak istiyor. Hangi çözüm **en uygundur**?
+Your company wants to **automatically discover and classify sensitive data**, such as credit card numbers, in on-premises databases, Azure data stores, and SaaS applications, and to build a map of the data.
+
+Which solution should you recommend?
 
 - A) Microsoft Purview
 - B) Azure Policy
@@ -353,12 +419,14 @@ Bir şirket, on-prem veritabanlarında, Azure'daki veri depolarında ve SaaS uyg
 </details>
 
 #### Soru 28: `[B · C1.7]` Tek seçim
-Aynı Azure aboneliğinde, farklı region'lardaki iki VNet'in kaynaklarının **Microsoft omurgası üzerinden, özel IP'lerle** birbiriyle iletişim kurması isteniyor. En basit çözüm nedir?
+Resources in two virtual networks that are in different regions of the same Azure subscription must communicate with each other by using **private IP addresses over the Microsoft backbone**.
+
+What is the simplest solution?
 
 - A) Azure DNS
-- B) Global VNet peering
-- C) ExpressRoute
-- D) Public endpoint
+- B) Global virtual network peering
+- C) Azure ExpressRoute
+- D) A public endpoint
 
 <details><summary>Cevap</summary>
 
@@ -366,12 +434,18 @@ Aynı Azure aboneliğinde, farklı region'lardaki iki VNet'in kaynaklarının **
 </details>
 
 #### Soru 29: `[A · C1.2]` Eşleştirme
-Her senaryoyu doğru faydayla eşleştirin: **Governance · Security · Manageability · Predictability**
+Match the cloud benefits to the correct scenarios.
 
-1. Önümüzdeki altı ayın bulut harcaması kullanım geçmişine göre tahmin edildi.
-2. Kaynaklar standart şablonlarla dağıtılıyor ve kurumsal kurallara uymayanlar raporlanıyor.
-3. Kaynaklar Azure CLI ve REST API ile yönetiliyor.
-4. Altyapı DDoS saldırılarına karşı sağlayıcı tarafından korunuyor.
+To answer, drag the appropriate benefit from the column on the left to its scenario on the right. Each benefit may be used once, more than once, or not at all.
+
+NOTE: Each correct match is worth one point.
+
+**Benefits:** Governance · Security · Manageability · Predictability
+
+1. Cloud spending for the next six months was forecast based on usage history. — ☐
+2. Resources are deployed by using standard templates, and resources that do not comply with corporate rules are reported. — ☐
+3. Resources are managed by using the Azure CLI and the REST API. — ☐
+4. The infrastructure is protected against DDoS attacks by the provider. — ☐
 
 <details><summary>Cevap</summary>
 
@@ -379,23 +453,28 @@ Her senaryoyu doğru faydayla eşleştirin: **Governance · Security · Manageab
 </details>
 
 #### Soru 30: `[C · C1.11]` Evet / Hayır
+For each of the following statements, select **Yes** if the statement is true. Otherwise, select **No**.
 
-- a) Aynı Azure servisi farklı region'larda farklı fiyatlara sahip olabilir. — Evet: ☐ · Hayır: ☐
-- **b) Azure'dan dışarı (egress) giden veri trafiği ücretlendirilebilir.** — Evet: ☐ · Hayır: ☐
-- c) Cost Management'ta tanımlanan bir budget aşıldığında kaynaklar otomatik olarak durdurulur. — Evet: ☐ · Hayır: ☐
+NOTE: Each correct selection is worth one point.
+
+- a) The same Azure service can have different prices in different regions. — Yes: ☐ · No: ☐
+- b) Outbound (egress) data transfer from Azure can be charged. — Yes: ☐ · No: ☐
+- c) When a budget that is defined in Microsoft Cost Management is exceeded, resources are stopped automatically. — Yes: ☐ · No: ☐
 
 <details><summary>Cevap</summary>
 
-**a) Evet · b) Evet · c) Hayır.** Budget yalnızca uyarı üretir (e-posta, action group); harcamayı kendiliğinden durdurmaz.
+**a) Yes · b) Yes · c) No.** Budget yalnızca uyarı üretir (e-posta, action group); harcamayı kendiliğinden durdurmaz.
 </details>
 
 #### Soru 31: `[B · C1.5]` Tek seçim
-Bir geliştirici, hafta sonu kullanmayacağı bir test VM'inin **compute ücretini durdurmak**, ama disklerini ve yapılandırmasını korumak istiyor. Ne yapmalıdır?
+A developer wants to **stop compute charges** for a test virtual machine that will not be used over the weekend, while keeping its disks and configuration.
 
-- A) VM'i işletim sisteminden kapatmak (shutdown)
-- B) VM'i Azure'dan durdurup **deallocate** etmek
-- C) VM'in resource group'unu silmek
-- D) VM'e bir ReadOnly lock eklemek
+What should the developer do?
+
+- A) Shut down the virtual machine from the operating system.
+- B) Stop the virtual machine from Azure so that it is **deallocated**.
+- C) Delete the resource group of the virtual machine.
+- D) Add a ReadOnly lock to the virtual machine.
 
 <details><summary>Cevap</summary>
 
@@ -403,7 +482,9 @@ Bir geliştirici, hafta sonu kullanmayacağı bir test VM'inin **compute ücreti
 </details>
 
 #### Soru 32: `[C · C1.13]` Tek seçim
-Bir yönetici, kendi bilgisayarına hiçbir araç kurmadan, tarayıcı üzerinden **kimliği hazır** bir komut satırında Azure CLI veya Azure PowerShell komutları çalıştırmak istiyor. Ne kullanmalıdır?
+An administrator wants to run Azure CLI or Azure PowerShell commands from a browser, in an **already authenticated** command line, without installing any tools on their computer.
+
+What should the administrator use?
 
 - A) Azure Cloud Shell
 - B) Azure Arc
@@ -415,12 +496,14 @@ Bir yönetici, kendi bilgisayarına hiçbir araç kurmadan, tarayıcı üzerinde
 **A.** Cloud Shell portal'dan veya `shell.azure.com`'dan erişilen, Bash (Azure CLI) ve PowerShell seçenekli, kurulum gerektirmeyen etkileşimli kabuktur.
 </details>
 
-#### Soru 33: `[A · C1.3]` Senaryo
-Bir yazılım ekibi kendi geliştirdiği web uygulamasını yayınlayacak; işletim sistemi yaması, sunucu kurulumu ve runtime yönetimiyle uğraşmak istemiyor. Hangi hizmet türü **en az yönetim yüküyle** bu ihtiyacı karşılar?
+#### Soru 33: `[A · C1.3]` Tek seçim
+A software team will publish a web app that it developed. The team does not want to deal with operating system patches, server setup, or runtime management.
 
-- A) IaaS
-- B) PaaS
-- C) SaaS
+Which cloud service type meets this requirement with the **least administrative effort**?
+
+- A) Infrastructure as a service (IaaS)
+- B) Platform as a service (PaaS)
+- C) Software as a service (SaaS)
 - D) On-premises
 
 <details><summary>Cevap</summary>
@@ -429,7 +512,9 @@ Bir yazılım ekibi kendi geliştirdiği web uygulamasını yayınlayacak; işle
 </details>
 
 #### Soru 34: `[B · C1.9]` Tek seçim
-Bir kullanıcının bir resource group'taki **tüm kaynakları oluşturup yönetebilmesi**, ancak **başkalarına erişim verememesi** gerekiyor. Hangi built-in rol **en uygundur**?
+A user must be able to **create and manage all the resources** in a resource group but must **not be able to grant access to others**.
+
+Which built-in role should you assign?
 
 - A) Owner
 - B) Contributor
@@ -442,7 +527,9 @@ Bir kullanıcının bir resource group'taki **tüm kaynakları oluşturup yönet
 </details>
 
 #### Soru 35: `[B · C1.6]` Tek seçim
-Bir şirket, çalışanlarının kişisel dizüstü bilgisayarlarından ve tabletlerinden, verinin cihazda değil bulutta kaldığı **Windows masaüstlerine** erişmesini istiyor. Hangi servis **en uygundur**?
+Your company wants employees to access **Windows desktops** from their personal laptops and tablets. Company data must remain in the cloud, not on the devices.
+
+Which service should you recommend?
 
 - A) Azure App Service
 - B) Azure Virtual Desktop
@@ -455,12 +542,14 @@ Bir şirket, çalışanlarının kişisel dizüstü bilgisayarlarından ve table
 </details>
 
 #### Soru 36: `[C · C1.14]` Tek seçim
-Bir geliştirme ekibi, Azure'da ve kendi datacenter'ında çalışan web uygulamalarının **istek süreleri, hata oranları ve dış servis bağımlılıkları** hakkında telemetri toplamak istiyor. Ne kullanmalıdır?
+A development team wants to collect telemetry about the **request durations, failure rates, and external service dependencies** of web apps that run in Azure and in its own datacenter.
+
+What should the team use?
 
 - A) Azure Service Health
 - B) Application Insights
 - C) Azure Advisor
-- D) Azure Status
+- D) The Azure status page
 
 <details><summary>Cevap</summary>
 
@@ -468,12 +557,14 @@ Bir geliştirme ekibi, Azure'da ve kendi datacenter'ında çalışan web uygulam
 </details>
 
 #### Soru 37: `[A · C1.1]` Tek seçim
-Bir araştırma ekibi, kesintiye uğrarsa kaldığı yerden devam edebilen ve zaman açısından esnek olan büyük bir hesaplama işini **en düşük maliyetle** çalıştırmak istiyor. Hangi seçenek **en uygundur**?
+A research team wants to run a large, time-flexible compute job **at the lowest cost**. If the job is interrupted, it can resume from where it stopped.
 
-- A) Spot VM'ler
-- B) 3 yıllık reserved instance
-- C) Pay-as-you-go standart VM'ler
-- D) Dedicated host
+Which option should the team use?
+
+- A) Azure Spot Virtual Machines
+- B) Three-year Azure reservations
+- C) Standard pay-as-you-go virtual machines
+- D) Azure Dedicated Host
 
 <details><summary>Cevap</summary>
 
@@ -481,12 +572,12 @@ Bir araştırma ekibi, kesintiye uğrarsa kaldığı yerden devam edebilen ve za
 </details>
 
 #### Soru 38: `[B · C1.4]` Tek seçim
-ABD federal kurumlarının özel uyumluluk gereksinimleri için ana Azure'dan **fiziksel ve mantıksal olarak ayrılmış** bulut örneği hangisidir?
+Which Azure cloud instance is **physically and logically isolated** from the global Azure cloud to meet the specific compliance requirements of US federal agencies?
 
-- A) Bir availability zone
-- B) Azure Government (sovereign region)
-- C) Bir region pair
-- D) Bir management group
+- A) An availability zone
+- B) Azure Government (a sovereign region)
+- C) A region pair
+- D) A management group
 
 <details><summary>Cevap</summary>
 
@@ -494,12 +585,14 @@ ABD federal kurumlarının özel uyumluluk gereksinimleri için ana Azure'dan **
 </details>
 
 #### Soru 39: `[C · C1.12]` Tek seçim
-Bir subscription'da **Owner** rolüne sahip bir kullanıcı, subscription'a atanmış bir Azure Policy'nin **Deny** etkisiyle yasakladığı bir VM boyutunu oluşturmaya çalışıyor. Ne olur?
+A user who has the **Owner** role on a subscription attempts to create a virtual machine of a size that is prohibited by an Azure Policy with the **Deny** effect, assigned to the subscription.
 
-- A) Owner rolü Policy'yi geçersiz kıldığı için VM oluşturulur.
-- B) İstek reddedilir; Policy, kullanıcının rolünden bağımsız olarak uygulanır.
-- C) VM oluşturulur ama Advisor uyarı verir.
-- D) VM oluşturulur ve otomatik olarak silinir.
+What is the result?
+
+- A) The virtual machine is created because the Owner role overrides the policy.
+- B) The request is denied, because the policy is enforced regardless of the user's role.
+- C) The virtual machine is created, but Azure Advisor generates a warning.
+- D) The virtual machine is created and then deleted automatically.
 
 <details><summary>Cevap</summary>
 
@@ -507,12 +600,14 @@ Bir subscription'da **Owner** rolüne sahip bir kullanıcı, subscription'a atan
 </details>
 
 #### Soru 40: `[B · C1.8]` Tek seçim
-**Archive** access tier'daki bir blob'a hemen erişmeye çalışan bir kullanıcıyla ilgili hangisi doğrudur?
+A user tries to access a blob in the **Archive** access tier immediately.
 
-- A) Blob, Hot tier'daki gibi anında okunur.
-- B) Blob önce daha sıcak bir tier'a **rehydrate** edilmelidir; bu işlem saatler sürebilir.
-- C) Archive tier'daki blob'lar okunamaz, yalnızca silinebilir.
-- D) Archive tier yalnızca Azure Files için geçerlidir.
+Which statement is true?
+
+- A) The blob is read immediately, the same as in the Hot tier.
+- B) The blob must first be **rehydrated** to a warmer tier, which can take hours.
+- C) Blobs in the Archive tier cannot be read; they can only be deleted.
+- D) The Archive tier applies only to Azure Files.
 
 <details><summary>Cevap</summary>
 
@@ -520,7 +615,9 @@ Bir subscription'da **Owner** rolüne sahip bir kullanıcı, subscription'a atan
 </details>
 
 #### Soru 41: `[A · C1.2]` Tek seçim
-Bir uygulama, bulunduğu region'ın tamamını etkileyen bir felaketten sonra başka bir region'da **yeniden ayağa kaldırıldı** ve hizmet vermeye devam etti. Bu en iyi hangi faydayla açıklanır?
+After a disaster affects the entire region in which an application runs, the application is **brought back online** in another region and continues to serve users.
+
+Which cloud benefit **best** describes this?
 
 - A) Scalability
 - B) Reliability
@@ -533,48 +630,59 @@ Bir uygulama, bulunduğu region'ın tamamını etkileyen bir felaketten sonra ba
 </details>
 
 #### Soru 42: `[C · C1.13]` Evet / Hayır
+For each of the following statements, select **Yes** if the statement is true. Otherwise, select **No**.
 
-- a) Azure portal, Azure CLI ve Azure PowerShell'den gelen istekler Azure Resource Manager üzerinden işlenir. — Evet: ☐ · Hayır: ☐
-- **b) ARM template'leri JSON biçiminde, deklaratif şablonlardır.** — Evet: ☐ · Hayır: ☐
-- **c) ARM template'inde kaynaklar arası bağımlılıklar `dependsOn` ile belirtilebilir.** — Evet: ☐ · Hayır: ☐
+NOTE: Each correct selection is worth one point.
+
+- a) Requests from the Azure portal, the Azure CLI, and Azure PowerShell are processed by Azure Resource Manager. — Yes: ☐ · No: ☐
+- b) ARM templates are declarative templates in JSON format. — Yes: ☐ · No: ☐
+- c) Azure Resource Manager orchestrates the deployment of interdependent resources so that they are created in the correct order. — Yes: ☐ · No: ☐
 
 <details><summary>Cevap</summary>
 
-**a) Evet · b) Evet · c) Evet.** Tüm yönetim istekleri ARM'dan geçer (RBAC, Policy, lock, tag burada uygulanır); ARM template JSON ve deklaratiftir; kaynak bağımlılıkları `dependsOn` ile belirtilir ve ARM doğru sırada dağıtır.
+**a) Yes · b) Yes · c) Yes.** Tüm yönetim istekleri ARM'dan geçer (RBAC, Policy, lock, tag burada uygulanır); ARM template JSON ve deklaratiftir; kaynak bağımlılıkları `dependsOn` ile belirtilir ve ARM doğru sırada dağıtır (*orchestration*).
 </details>
 
 #### Soru 43: `[B · C1.7]` Tek seçim
-Bir şirket, VNet'indeki uygulamaların bir storage account'a **özel bir IP adresiyle** erişmesini ve storage account'un **internetten erişimini kapatmayı** istiyor. Ne kullanmalıdır?
+Your company wants the applications in its virtual network to access a storage account by using a **private IP address**, and wants to **disable internet access** to the storage account.
 
-- A) Public endpoint
-- B) Private endpoint (Azure Private Link)
-- C) Azure DNS public zone
-- D) Point-to-site VPN
+What should the company use?
+
+- A) A public endpoint
+- B) A private endpoint (Azure Private Link)
+- C) An Azure DNS public zone
+- D) A point-to-site VPN
 
 <details><summary>Cevap</summary>
 
 **B.** Private endpoint, PaaS servisine VNet içinden özel IP ile erişim sağlar; trafik Microsoft ağında kalır ve public erişim kapatılabilir.
 </details>
 
-#### Soru 44: `[C · C1.11]` Tek seçim
-Bir proje yöneticisi, aylık Azure harcaması belirlenen limitin **%80'ine ulaştığında e-posta** almak istiyor. Ne yapılandırmalıdır?
+#### Soru 44: `[C · C1.11]` Senaryo serisi
+Note: This question is part of a series of questions that present the same scenario. Each question in the series contains a unique solution that might meet the stated goals. Some question sets might have more than one correct solution, while others might not have a correct solution.
 
-- A) Azure Advisor önerisi
-- B) Microsoft Cost Management'ta bir budget ve uyarı eşiği
-- C) Resource lock
-- D) Azure Service Health alert
+A project manager wants to receive an **email when the monthly Azure spending reaches 80 percent** of a defined limit.
+
+Solution: You configure an Azure Service Health alert.
+
+Does this meet the goal?
+
+- A) Yes
+- B) No
 
 <details><summary>Cevap</summary>
 
-**B.** Cost Management budget'ları tanımlanan eşiklerde (ör. %80, %100) bildirim gönderir.
+**B (No).** Service Health alert'leri Azure platform olaylarını (hizmet sorunu, planlı bakım) bildirir; harcamayı izlemez. Doğru çözüm **Microsoft Cost Management'ta bir budget ve %80 uyarı eşiği** tanımlamaktır; budget tanımlanan eşiklerde (ör. %80, %100) bildirim gönderir.
 </details>
 
 #### Soru 45: `[B · C1.9]` Tek seçim
-Bir şirket, kullanıcıların **yalnızca şirket ağı dışından** oturum açtıklarında MFA ile doğrulanmasını, şirket ağından girişte ise MFA istenmemesini istiyor. Hangi özellik kullanılmalıdır?
+Your company wants users to be verified by MFA **only when they sign in from outside the corporate network**. MFA must not be required when users sign in from the corporate network.
 
-- A) Azure RBAC
+Which feature should you use?
+
+- A) Azure role-based access control (Azure RBAC)
 - B) Microsoft Entra Conditional Access
-- C) Resource lock
+- C) Resource locks
 - D) Azure Policy
 
 <details><summary>Cevap</summary>
@@ -583,12 +691,14 @@ Bir şirket, kullanıcıların **yalnızca şirket ağı dışından** oturum a�
 </details>
 
 #### Soru 46: `[C · C1.14]` Tek seçim
-Bir yönetici, tek bir Azure SQL veritabanının dün gece 40 dakika erişilemez olmasının **Azure platformundaki bir sorundan** kaynaklanıp kaynaklanmadığını öğrenmek istiyor. Nereye bakmalıdır?
+An administrator wants to find out whether a single Azure SQL database that was unavailable for 40 minutes last night was affected by **an issue in the Azure platform**.
+
+Where should the administrator look?
 
 - A) Resource Health
-- B) Azure Pricing Calculator
-- C) Azure Advisor score
-- D) Azure Policy compliance panosu
+- B) The Azure pricing calculator
+- C) The Azure Advisor score
+- D) The Azure Policy compliance dashboard
 
 <details><summary>Cevap</summary>
 
@@ -596,12 +706,12 @@ Bir yönetici, tek bir Azure SQL veritabanının dün gece 40 dakika erişilemez
 </details>
 
 #### Soru 47: `[A · C1.1]` Tek seçim
-Aşağıdakilerden hangisi **private cloud**'u en iyi tanımlar?
+Which statement **best** describes a **private cloud**?
 
-- A) Birden çok kuruluşun paylaştığı, sağlayıcıya ait altyapı
-- B) Yalnızca tek bir kuruluşun kullanımına ayrılmış bulut altyapısı
-- C) Birden çok public cloud sağlayıcısının birlikte kullanılması
-- D) Yalnızca SaaS uygulamalarından oluşan bir ortam
+- A) Infrastructure that is owned by a provider and shared by multiple organizations
+- B) Cloud infrastructure that is dedicated to a single organization
+- C) The combined use of multiple public cloud providers
+- D) An environment that consists only of SaaS applications
 
 <details><summary>Cevap</summary>
 
@@ -609,12 +719,14 @@ Aşağıdakilerden hangisi **private cloud**'u en iyi tanımlar?
 </details>
 
 #### Soru 48: `[B · C1.5]` Tek seçim
-Bir web katmanının, CPU kullanımına göre **otomatik olarak** 2 ile 20 arasında **aynı yapılandırmada** VM çalıştırması ve yükün bu VM'lere dağıtılması gerekiyor. Ne kullanılmalıdır?
+A web tier must **automatically** run between 2 and 20 **identically configured** virtual machines based on CPU usage, and the load must be distributed across the virtual machines.
 
-- A) Availability set
-- B) Virtual Machine Scale Sets
-- C) Azure Storage account
-- D) Tek bir büyük VM
+What should you use?
+
+- A) An availability set
+- B) Azure Virtual Machine Scale Sets
+- C) An Azure Storage account
+- D) A single large virtual machine
 
 <details><summary>Cevap</summary>
 
@@ -622,12 +734,14 @@ Bir web katmanının, CPU kullanımına göre **otomatik olarak** 2 ile 20 aras�
 </details>
 
 #### Soru 49: `[C · C1.12]` Tek seçim
-Bir güvenlik ekibi, birlikte uygulanması gereken **30 farklı policy tanımını** tek bir paket halinde bir management group'a atamak istiyor. Bu paketin adı nedir?
+A security team wants to assign **30 different policy definitions** that must be applied together to a management group as a single package.
 
-- A) Resource lock
-- B) Policy initiative
-- C) Role assignment
-- D) Blueprint lock
+What is this package called?
+
+- A) A resource lock
+- B) A policy initiative
+- C) A role assignment
+- D) A blueprint lock
 
 <details><summary>Cevap</summary>
 
@@ -635,21 +749,24 @@ Bir güvenlik ekibi, birlikte uygulanması gereken **30 farklı policy tanımın
 </details>
 
 #### Soru 50: `[A · C1.2]` Evet / Hayır
+For each of the following statements, select **Yes** if the statement is true. Otherwise, select **No**.
 
-- a) Bir VM'e daha fazla CPU ve bellek eklemek scale up (vertical scaling) örneğidir. — Evet: ☐ · Hayır: ☐
-- b) VM sayısını artırmak (2 → 6) scale out (horizontal scaling) örneğidir. — Evet: ☐ · Hayır: ☐
-- c) Scalability ve elasticity aynı şeydir; ikisi de her zaman otomatik gerçekleşir. — Evet: ☐ · Hayır: ☐
+NOTE: Each correct selection is worth one point.
+
+- a) Adding more CPU and memory to a virtual machine is an example of scaling up (vertical scaling). — Yes: ☐ · No: ☐
+- b) Increasing the number of virtual machines from 2 to 6 is an example of scaling out (horizontal scaling). — Yes: ☐ · No: ☐
+- c) Scalability and elasticity are the same thing, and both always occur automatically. — Yes: ☐ · No: ☐
 
 <details><summary>Cevap</summary>
 
-**a) Evet · b) Evet · c) Hayır.** Aynı kaynağı güçlendirmek scale up, kaynak sayısını artırmak scale out'tur. Scalability **yetenektir** (elle de olabilir); elasticity ise ölçeklemenin yüke göre **otomatik** yapılmasıdır.
+**a) Yes · b) Yes · c) No.** Aynı kaynağı güçlendirmek scale up, kaynak sayısını artırmak scale out'tur. Scalability **yetenektir** (elle de olabilir); elasticity ise ölçeklemenin yüke göre **otomatik** yapılmasıdır.
 </details>
 
 ---
 
 ## Puan tablosu
 
-Her doğru cevabı ilgili satıra işaretle (çoklu seçim, evet/hayır, eşleştirme ve sıralamada **tümü** doğruysa 1 puan say).
+Her doğru cevabı ilgili satıra işaretle (çoklu seçim, Yes/No ve eşleştirmede **tümü** doğruysa 1 puan say; gerçek sınavda bu tiplerde her doğru seçim ayrı puan getirir, bu yüzden buradaki sayım daha katıdır).
 
 - **A** — Describe cloud concepts
   - Ağırlık: %25-30
@@ -713,10 +830,6 @@ Her doğru cevabı ilgili satıra işaretle (çoklu seçim, evet/hayır, eşleş
   - Tekrar edilecek: [README](../3.4-monitoring-tools/README.md) · [quiz](../3.4-monitoring-tools/quiz.md)
 
 **Tekrar planı:** Her yanlış için *bilgi eksiği* mi *dikkat hatası* mı olduğunu not et. Bir konuda **2 veya daha fazla** bilgi eksiği varsa o konunun README'sini ve laboratuvarını baştan yap, ardından konu quiz'ini ≥ %80 olana kadar çöz. Dikkat hataları için [5.1 Sınav Stratejisi](README.md#32-soru-çözme-teknikleri)'deki teknikleri tekrar oku.
-
----
-
-**Tekrar planı:** Her yanlış için *bilgi eksiği* mi *dikkat hatası* mı olduğunu not et. Bir konuda **2 veya daha fazla** bilgi eksiği varsa o konunun README'sini ve laboratuvarını baştan yap, ardından konu quiz'ini ≥ %80 olana kadar çöz. Dikkat hataları için [README 3.2](README.md#32-soru-çözme-teknikleri)'deki teknikleri tekrar oku.
 
 ---
 

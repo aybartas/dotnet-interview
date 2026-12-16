@@ -4,14 +4,14 @@
 
 > Teori: [README.md](README.md) · Sınav alanı: *Describe Azure management and governance* (%30-35) · 21 soru
 >
-> Sorular **özgündür** ve sınav formatındadır (tek seçim, çoklu seçim, evet/hayır, eşleştirme, senaryo); gerçek sınav soruları gizlilik sözleşmesi (NDA) kapsamındadır ve burada kullanılmaz. Hedef: **≥ 17/21**.
-
-> 💡 Soruları çözdükten sonra alttaki **Cevap** butonuna tıklayarak gerekçeli çözümü inceleyebilirsiniz. Hedef: ≥ %80 başarı.
+> Sorular gerçek sınavdaki gibi **İngilizce**dir ve Microsoft'un resmî soru tiplerini kullanır: multiple choice, multiple answer, Yes/No, drag and drop (eşleştirme), scenario series ("Does this meet the goal?"). Gerçek sınav soruları NDA kapsamında olduğu için kullanılmadı; sorular özgündür, kalıp ve ifadeler resmî Practice Assessment'la aynı tarzdadır. Önce cevabını ver, sonra `<details>` içindeki Türkçe gerekçeyi oku. Hedef: **≥ 17/21**.
 
 ---
 
 #### Soru 1: Tek seçim
-Bir şirket, düşük kullanımlı sanal makinelerini tespit edip maliyetini düşürmek için **kişiselleştirilmiş öneriler** almak istiyor. Hangi servisi kullanmalıdır?
+Your company wants to receive **personalized recommendations** to identify underutilized virtual machines and reduce costs.
+
+Which service should the company use?
 
 - A) Azure Service Health
 - B) Azure Advisor
@@ -24,11 +24,13 @@ Bir şirket, düşük kullanımlı sanal makinelerini tespit edip maliyetini dü
 </details>
 
 #### Soru 2: Çoklu seçim (üç doğru cevap)
-Aşağıdakilerden **hangi üçü** Azure Advisor öneri kategorisidir?
+Which **three** are recommendation categories in Azure Advisor? Each correct answer presents a complete solution.
+
+NOTE: Each correct selection is worth one point.
 
 - A) Reliability
 - B) Compliance
-- C) Operational Excellence
+- C) Operational excellence
 - D) Cost
 - E) Networking
 
@@ -38,25 +40,28 @@ Aşağıdakilerden **hangi üçü** Azure Advisor öneri kategorisidir?
 </details>
 
 #### Soru 3: Evet / Hayır
+For each of the following statements, select **Yes** if the statement is true. Otherwise, select **No**.
 
-| İfade | Evet | Hayır |
-|---|---|---|
-| a) Azure Advisor, önerilerini kaynaklara otomatik olarak uygular. | ☐ | ☐ |
-| b) Azure Advisor önerileri ertelenebilir veya kapatılabilir. | ☐ | ☐ |
-| c) Azure Advisor güvenlik önerileri de sunar. | ☐ | ☐ |
+NOTE: Each correct selection is worth one point.
+
+- a) Azure Advisor automatically applies its recommendations to resources. — Yes: ☐ · No: ☐
+- b) Azure Advisor recommendations can be postponed or dismissed. — Yes: ☐ · No: ☐
+- c) Azure Advisor also provides security recommendations. — Yes: ☐ · No: ☐
 
 <details><summary>Cevap</summary>
 
-**a) Hayır · b) Evet · c) Evet.** Advisor yalnızca önerir; uygulama kararı kullanıcınındır. Öneriler ertelenebilir/kapatılabilir. Security kategorisi vardır (öneriler Defender for Cloud ile entegredir).
+**a) No · b) Yes · c) Yes.** Advisor yalnızca önerir; uygulama kararı kullanıcınındır. Öneriler ertelenebilir/kapatılabilir. Security kategorisi vardır (öneriler Defender for Cloud ile entegredir).
 </details>
 
 #### Soru 4: Tek seçim
-Bir yönetici, Microsoft'un önümüzdeki hafta **kendi aboneliğindeki** VM'leri etkileyecek planlı bakımından önceden e-postayla haberdar olmak istiyor. Ne yapmalıdır?
+An administrator wants to be notified by email in advance about planned Microsoft maintenance that will affect the virtual machines **in their subscription** next week.
 
-- A) Azure Status sayfasını her gün kontrol etmek
-- B) Azure Service Health'te bir Service Health alert oluşturmak
-- C) Azure Advisor önerilerini izlemek
-- D) Bir resource lock oluşturmak
+What should the administrator do?
+
+- A) Check the Azure status page every day.
+- B) Create a Service Health alert in Azure Service Health.
+- C) Monitor Azure Advisor recommendations.
+- D) Create a resource lock.
 
 <details><summary>Cevap</summary>
 
@@ -64,19 +69,27 @@ Bir yönetici, Microsoft'un önümüzdeki hafta **kendi aboneliğindeki** VM'ler
 </details>
 
 #### Soru 5: Eşleştirme
-Her ihtiyacı doğru bileşenle eşleştirin: **Azure Status · Service Health · Resource Health**
+Match the Azure Service Health components to the correct requirements.
 
-1. Tek bir SQL veritabanının dün gece neden erişilemez olduğunu ve sorunun platformdan mı kaynaklandığını görmek
-2. Giriş yapmadan, Azure'un genelinde geniş çaplı bir kesinti olup olmadığını görmek
-3. Kullandığım region'larda ve servislerde aktif bir hizmet sorunu ve geçmiş olayların kök neden raporlarını görmek
+To answer, drag the appropriate component from the column on the left to its requirement on the right. Each component may be used once, more than once, or not at all.
+
+NOTE: Each correct match is worth one point.
+
+**Components:** Azure status · Service Health · Resource Health
+
+1. Determine why a single SQL database was unavailable last night, and whether the issue was caused by the platform — ☐
+2. Check, without signing in, whether there is a widespread outage across Azure — ☐
+3. View active service issues in the regions and services that you use, and the root cause analysis (RCA) reports of past incidents — ☐
 
 <details><summary>Cevap</summary>
 
-**1 → Resource Health** (tek kaynak) · **2 → Azure Status** (genel, herkese açık) · **3 → Service Health** (abonelik/bölge kapsamı, RCA raporları).
+**1 → Resource Health** (tek kaynak) · **2 → Azure status** (genel, herkese açık) · **3 → Service Health** (abonelik/bölge kapsamı, RCA raporları).
 </details>
 
 #### Soru 6: Tek seçim
-Bir geliştirici, web uygulamasının **istek yanıt sürelerini, hata oranını ve veritabanı bağımlılık çağrılarını** izlemek istiyor. Hangi servis **en uygundur**?
+A developer wants to monitor the **request response times, failure rates, and database dependency calls** of a web app.
+
+Which service should the developer use?
 
 - A) Application Insights
 - B) Azure Advisor
@@ -89,11 +102,11 @@ Bir geliştirici, web uygulamasının **istek yanıt sürelerini, hata oranını
 </details>
 
 #### Soru 7: Tek seçim
-Birden çok kaynaktan toplanan log verisini **sorgulayıp analiz etmek** için Azure Monitor'un hangi aracı kullanılır?
+Which Azure Monitor tool is used to **query and analyze** log data that is collected from multiple sources?
 
 - A) Metrics explorer
 - B) Log Analytics
-- C) Azure Status
+- C) Azure status
 - D) Azure Policy
 
 <details><summary>Cevap</summary>
@@ -101,36 +114,45 @@ Birden çok kaynaktan toplanan log verisini **sorgulayıp analiz etmek** için A
 **B.** Log Analytics, log'ları bir workspace'te toplar ve KQL (Kusto Query Language) ile sorgulatır. Metrics explorer sayısal metriklerin grafiği içindir.
 </details>
 
-#### Soru 8: Senaryo
-Bir VM'in CPU kullanımı 10 dakika boyunca %85'in üzerinde kalırsa operasyon ekibine **SMS** gönderilmesi gerekiyor. Hangi iki bileşen birlikte kullanılmalıdır?
+#### Soru 8: Senaryo serisi
+Note: This question is part of a series of questions that present the same scenario. Each question in the series contains a unique solution that might meet the stated goals. Some question sets might have more than one correct solution, while others might not have a correct solution.
 
-- A) Azure Advisor ve Azure Policy
-- B) Azure Monitor metric alert ve action group
-- C) Service Health ve Azure Status
-- D) Log Analytics ve resource lock
+You need to send an **SMS** to the operations team if the CPU usage of a virtual machine stays above 85 percent for 10 minutes.
+
+Solution: You create an Azure Monitor metric alert rule and connect it to an action group that sends an SMS.
+
+Does this meet the goal?
+
+- A) Yes
+- B) No
 
 <details><summary>Cevap</summary>
 
-**B.** Uyarı kuralı (metric alert) koşulu izler; bildirimi (SMS, e-posta, webhook…) **action group** gönderir.
+**A (Yes).** Uyarı kuralı (metric alert) koşulu izler; bildirimi (SMS, e-posta, webhook…) **action group** gönderir. Advisor + Policy, Service Health + Azure Status veya Log Analytics + resource lock gibi kombinasyonlar bu hedefi karşılamazdı.
 </details>
 
 #### Soru 9: Evet / Hayır
+For each of the following statements, select **Yes** if the statement is true. Otherwise, select **No**.
 
-- a) Azure Monitor, Azure dışındaki (on-prem, diğer bulutlar) kaynaklardan da veri toplayabilir. — Evet: ☐ · Hayır: ☐
-- **b) Application Insights, Azure Monitor'un bir özelliğidir.** — Evet: ☐ · Hayır: ☐
-- **c) Azure Monitor alerts yalnızca e-posta gönderebilir.** — Evet: ☐ · Hayır: ☐
+NOTE: Each correct selection is worth one point.
+
+- a) Azure Monitor can also collect data from resources outside Azure, such as on-premises resources and other clouds. — Yes: ☐ · No: ☐
+- b) Application Insights is a feature of Azure Monitor. — Yes: ☐ · No: ☐
+- c) Azure Monitor alerts can send notifications only by email. — Yes: ☐ · No: ☐
 
 <details><summary>Cevap</summary>
 
-**a) Evet · b) Evet · c) Hayır.** Action group'lar e-posta, SMS, push, sesli arama, webhook gibi birçok bildirim ve eylem türünü tetikleyebilir.
+**a) Yes · b) Yes · c) No.** Action group'lar e-posta, SMS, push, sesli arama, webhook gibi birçok bildirim ve eylem türünü tetikleyebilir.
 </details>
 
 #### Soru 10: Tek seçim
-Bir denetçi, geçen hafta bir resource group'taki bir storage account'u **kimin sildiğini** öğrenmek istiyor. Nereye bakmalıdır?
+An auditor wants to find out **who deleted** a storage account in a resource group last week.
+
+Where should the auditor look?
 
 - A) Azure Advisor
-- B) Azure Activity Log
-- C) Azure Status
+- B) The Azure activity log
+- C) The Azure status page
 - D) Application Insights
 
 <details><summary>Cevap</summary>
@@ -139,12 +161,14 @@ Bir denetçi, geçen hafta bir resource group'taki bir storage account'u **kimin
 </details>
 
 #### Soru 11: Tek seçim
-Bir ekip, bir log sorgusunun sonucu "son 5 dakikada 50'den fazla hata kaydı" koşulunu sağladığında uyarı almak istiyor. Hangi uyarı türü uygundur?
+A team wants to receive an alert when the result of a log query meets the condition "more than 50 error records in the last five minutes."
 
-- A) Metric alert
-- B) Log alert (log search alert)
-- C) Azure Status
-- D) Resource lock
+Which type of alert should the team use?
+
+- A) A metric alert
+- B) A log search alert
+- C) The Azure status page
+- D) A resource lock
 
 <details><summary>Cevap</summary>
 
@@ -152,24 +176,32 @@ Bir ekip, bir log sorgusunun sonucu "son 5 dakikada 50'den fazla hata kaydı" ko
 </details>
 
 #### Soru 12: Eşleştirme
-Her ifadeyi Application Insights özelliğiyle eşleştirin: **Request tracking · Dependency tracking · Exception tracking · Distributed tracing**
+Match the Application Insights features to the correct descriptions.
 
-1. Uygulamanın çağırdığı veritabanı ve dış HTTP servislerinin süre ve hata verileri
-2. Uygulamada oluşan işlenmeyen hataların ayrıntıları
-3. Bir kullanıcı isteğinin birden çok servis arasındaki yolculuğunu tek bir izde görmek
-4. Uygulamaya gelen isteklerin sayısı ve yanıt süreleri
+To answer, drag the appropriate feature from the column on the left to its description on the right. Each feature may be used once, more than once, or not at all.
+
+NOTE: Each correct match is worth one point.
+
+**Features:** Request tracking · Dependency tracking · Exception tracking · Distributed tracing
+
+1. Duration and failure data for the databases and external HTTP services that the app calls — ☐
+2. Details of unhandled errors that occur in the app — ☐
+3. Viewing the journey of a single user request across multiple services in a single trace — ☐
+4. The number and response times of the requests that the app receives — ☐
 
 <details><summary>Cevap</summary>
 
 **1 → Dependency tracking · 2 → Exception tracking · 3 → Distributed tracing · 4 → Request tracking.**
 </details>
 
-#### Soru 13: Senaryo
-Kullanıcılar uygulamanın yavaşladığını bildiriyor. Ekip önce **sorunun Azure platformundan mı yoksa kendi uygulamalarından mı** kaynaklandığını hızla ayırt etmek istiyor. İlk hangi araca bakmalıdır?
+#### Soru 13: Tek seçim
+Users report that an application has become slow. The team first wants to quickly determine **whether the issue is caused by the Azure platform or by its own application**.
+
+Which tool should the team check first?
 
 - A) Azure Service Health
 - B) Azure Advisor
-- C) Azure Pricing Calculator
+- C) The Azure pricing calculator
 - D) Azure Policy
 
 <details><summary>Cevap</summary>
@@ -178,22 +210,27 @@ Kullanıcılar uygulamanın yavaşladığını bildiriyor. Ekip önce **sorunun 
 </details>
 
 #### Soru 14: Evet / Hayır
+For each of the following statements, select **Yes** if the statement is true. Otherwise, select **No**.
 
-- a) Azure Status sayfası, yalnızca oturum açmış kullanıcıların kendi kaynaklarını gösterir. — Evet: ☐ · Hayır: ☐
-- b) Resource Health, tek bir kaynağın geçmiş sağlık durumunu da gösterir. — Evet: ☐ · Hayır: ☐
-- **c) Service Health, planlı bakım bildirimlerini içerir.** — Evet: ☐ · Hayır: ☐
+NOTE: Each correct selection is worth one point.
+
+- a) The Azure status page shows only the resources of the signed-in user. — Yes: ☐ · No: ☐
+- b) Resource Health also shows the past health status of a single resource. — Yes: ☐ · No: ☐
+- c) Azure Service Health includes planned maintenance notifications. — Yes: ☐ · No: ☐
 
 <details><summary>Cevap</summary>
 
-**a) Hayır · b) Evet · c) Evet.** Azure Status herkese açık ve geneldir; kişisel görünüm Service Health'tir.
+**a) No · b) Yes · c) Yes.** Azure Status herkese açık ve geneldir; kişisel görünüm Service Health'tir.
 </details>
 
 #### Soru 15: Tek seçim
-Bir web sitesinin dünyanın farklı noktalarından **düzenli olarak erişilebilir olup olmadığını** test etmek ve erişilemezse uyarı almak isteniyor. Hangi özellik **en uygundur**?
+You need to test **regularly** whether a website is reachable from different locations around the world, and receive an alert if it is not reachable.
 
-- A) Application Insights availability test'leri
+Which feature should you use?
+
+- A) Application Insights availability tests
 - B) Azure Advisor
-- C) Resource lock
+- C) A resource lock
 - D) Azure DNS
 
 <details><summary>Cevap</summary>
@@ -202,12 +239,12 @@ Bir web sitesinin dünyanın farklı noktalarından **düzenli olarak erişilebi
 </details>
 
 #### Soru 16: Tek seçim
-Azure Advisor ile Azure Policy arasındaki temel fark nedir?
+What is the main difference between Azure Advisor and Azure Policy?
 
-- A) Advisor kuralları zorlar, Policy öneri verir
-- B) Advisor öneri verir, Policy kuralları değerlendirip zorlar
-- C) İkisi de yalnızca maliyet içindir
-- D) İkisi de yalnızca güvenlik içindir
+- A) Azure Advisor enforces rules, and Azure Policy provides recommendations.
+- B) Azure Advisor provides recommendations, and Azure Policy evaluates and enforces rules.
+- C) Both are used only for cost.
+- D) Both are used only for security.
 
 <details><summary>Cevap</summary>
 
@@ -215,20 +252,28 @@ Azure Advisor ile Azure Policy arasındaki temel fark nedir?
 </details>
 
 #### Soru 17: Eşleştirme
-Her ihtiyacı doğru araçla eşleştirin: **Advisor · Application Insights · Log Analytics · Service Health**
+Match the Azure tools to the correct requirements.
 
-1. "Tek instance VM'lerimi availability zone'lara yaymam önerilsin."
-2. "Uygulamamdaki exception'ları ve yavaş sayfaları göreyim."
-3. "Bölgemdeki Azure kesintisinin kök neden raporunu okuyayım."
-4. "Son 24 saatteki hata log'larını KQL ile süzeyim."
+To answer, drag the appropriate tool from the column on the left to its requirement on the right. Each tool may be used once, more than once, or not at all.
+
+NOTE: Each correct match is worth one point.
+
+**Tools:** Azure Advisor · Application Insights · Log Analytics · Azure Service Health
+
+1. Get a recommendation to spread single-instance virtual machines across availability zones — ☐
+2. View the exceptions and slow pages in an application — ☐
+3. Read the root cause analysis report of an Azure outage in your region — ☐
+4. Filter the error logs of the last 24 hours by using KQL — ☐
 
 <details><summary>Cevap</summary>
 
-**1 → Advisor** (Reliability önerisi) · **2 → Application Insights** · **3 → Service Health** (RCA) · **4 → Log Analytics**.
+**1 → Azure Advisor** (Reliability önerisi) · **2 → Application Insights** · **3 → Azure Service Health** (RCA) · **4 → Log Analytics**.
 </details>
 
 #### Soru 18: Çoklu seçim (iki doğru cevap)
-Azure Monitor'un topladığı **iki temel veri türü** hangileridir?
+Which **two** fundamental types of data does Azure Monitor collect? Each correct answer presents a complete solution.
+
+NOTE: Each correct selection is worth one point.
 
 - A) Metrics
 - B) Invoices
@@ -241,11 +286,17 @@ Azure Monitor'un topladığı **iki temel veri türü** hangileridir?
 </details>
 
 #### Soru 19: Eşleştirme
-Her bildirimi Service Health olay türüyle eşleştirin: **Service issue · Planned maintenance · Health advisory**
+Match the Azure Service Health event types to the correct notifications.
 
-1. "Kullandığınız bir API sürümü altı ay sonra destekten kaldırılacak; yükseltme yapın."
-2. "Şu anda West Europe'ta Azure Storage'a erişimde hatalar yaşanıyor."
-3. "Gelecek salı VM host'larında güncelleme yapılacak; VM'leriniz yeniden başlatılabilir."
+To answer, drag the appropriate event type from the column on the left to its notification on the right. Each event type may be used once, more than once, or not at all.
+
+NOTE: Each correct match is worth one point.
+
+**Event types:** Service issue · Planned maintenance · Health advisory
+
+1. "An API version that you use will be retired in six months. Upgrade to a newer version." — ☐
+2. "Errors are currently occurring when accessing Azure Storage in West Europe." — ☐
+3. "Updates will be applied to virtual machine hosts next Tuesday. Your virtual machines might be restarted." — ☐
 
 <details><summary>Cevap</summary>
 
@@ -253,23 +304,28 @@ Her bildirimi Service Health olay türüyle eşleştirin: **Service issue · Pla
 </details>
 
 #### Soru 20: Evet / Hayır
+For each of the following statements, select **Yes** if the statement is true. Otherwise, select **No**.
 
-- a) Azure Service Health, yalnızca kullandığın servisleri ve region'ları etkileyen olayları gösterir. — Evet: ☐ · Hayır: ☐
-- b) Azure Advisor'ın Operational Excellence kategorisi, süreç ve dağıtım iyi uygulamalarına yönelik öneriler sunar. — Evet: ☐ · Hayır: ☐
-- c) Bir metric alert kuralı, bildirim göndermek için bir action group'a ihtiyaç duymaz. — Evet: ☐ · Hayır: ☐
+NOTE: Each correct selection is worth one point.
+
+- a) Azure Service Health shows only events that affect the services and regions that you use. — Yes: ☐ · No: ☐
+- b) The Operational Excellence category of Azure Advisor provides recommendations for process and deployment best practices. — Yes: ☐ · No: ☐
+- c) A metric alert rule does not need an action group to send notifications. — Yes: ☐ · No: ☐
 
 <details><summary>Cevap</summary>
 
-**a) Evet · b) Evet · c) Hayır.** Service Health kişiselleştirilmiştir (genel durum Azure Status'tadır). Uyarı kuralı koşulu izler; e-posta/SMS gibi bildirimleri **action group** gönderir.
+**a) Yes · b) Yes · c) No.** Service Health kişiselleştirilmiştir (genel durum Azure Status'tadır). Uyarı kuralı koşulu izler; e-posta/SMS gibi bildirimleri **action group** gönderir.
 </details>
 
-#### Soru 21: Senaryo
-Bir sipariş isteği sırasıyla web uygulaması → ödeme servisi → stok servisi → veritabanı üzerinden geçiyor ve bazı istekler yavaş. Ekip, **tek bir isteğin** bu bileşenlerin her birinde ne kadar zaman harcadığını **tek bir görünümde** görmek istiyor. Application Insights'ın hangi yeteneği kullanılır?
+#### Soru 21: Tek seçim
+An order request passes through a web app, a payment service, an inventory service, and a database, in that order. Some requests are slow. The team wants to see how much time **a single request** spends in each of these components **in a single view**.
 
-- A) Availability test
-- B) Distributed tracing (dağıtık izleme)
-- C) Azure Status
-- D) Metric alert
+Which Application Insights capability should the team use?
+
+- A) Availability tests
+- B) Distributed tracing
+- C) The Azure status page
+- D) Metric alerts
 
 <details><summary>Cevap</summary>
 

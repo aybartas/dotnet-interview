@@ -4,14 +4,14 @@
 
 > Teori: [README.md](README.md) · Sınav alanı: *Describe Azure architecture and services* (%35-40) · 21 soru
 >
-> Sorular **özgündür** ve sınav formatındadır; gerçek sınav soruları gizlilik sözleşmesi (NDA) kapsamındadır ve burada kullanılmaz. Hedef: **≥ 17/21**.
-
-> 💡 Soruları çözdükten sonra alttaki **Cevap** butonuna tıklayarak gerekçeli çözümü inceleyebilirsiniz. Hedef: ≥ %80 başarı.
+> Sorular gerçek sınavdaki gibi **İngilizce**dir ve Microsoft'un resmî soru tiplerini kullanır: multiple choice, multiple answer, Yes/No, hot area (cümle tamamlama), drag and drop (eşleştirme). Gerçek sınav soruları NDA kapsamında olduğu için kullanılmadı; sorular özgündür, kalıp ve ifadeler resmî Practice Assessment'la aynı tarzdadır. Önce cevabını ver, sonra `<details>` içindeki Türkçe gerekçeyi oku. Hedef: **≥ 17/21**.
 
 ---
 
 #### Soru 1: Tek seçim
-Bir ekip ASP.NET Core web uygulamasını yayınlamak istiyor. İşletim sistemi yaması yapmak istemiyor; otomatik ölçekleme ve yerleşik yama yönetimi istiyor. Hangi servis **en uygundur**?
+A team plans to publish an ASP.NET Core web app. The team does not want to patch operating systems. The team wants built-in autoscaling and patch management.
+
+Which Azure service should the team use?
 
 - A) Azure Virtual Machines
 - B) Azure App Service
@@ -24,12 +24,12 @@ Bir ekip ASP.NET Core web uygulamasını yayınlamak istiyor. İşletim sistemi 
 </details>
 
 #### Soru 2: Tek seçim
-App Service'te uygulamanın çalıştığı compute kaynağını tanımlayan ve **ücretlendirilen birim** olan nedir?
+In Azure App Service, what defines the compute resources that run the app and is the **unit of billing**?
 
-- A) Storage account
-- B) Resource group
-- C) App Service plan
-- D) WebJob
+- A) A storage account
+- B) A resource group
+- C) An App Service plan
+- D) A WebJob
 
 <details><summary>Cevap</summary>
 
@@ -37,35 +37,38 @@ App Service'te uygulamanın çalıştığı compute kaynağını tanımlayan ve 
 </details>
 
 #### Soru 3: Evet / Hayır
+For each of the following statements, select **Yes** if the statement is true. Otherwise, select **No**.
 
-| İfade | Evet | Hayır |
-|---|---|---|
-| a) App Service hem Windows hem Linux üzerinde uygulama çalıştırabilir. | ☐ | ☐ |
-| b) App Service'te uygulamanın işletim sistemi yamalarını müşteri uygular. | ☐ | ☐ |
-| c) WebJobs, App Service içinde arka plan işi çalıştırmaya olanak tanır. | ☐ | ☐ |
+NOTE: Each correct selection is worth one point.
+
+- a) Azure App Service can run apps on both Windows and Linux. — Yes: ☐ · No: ☐
+- b) In Azure App Service, the customer applies the operating system patches. — Yes: ☐ · No: ☐
+- c) WebJobs lets you run background tasks in Azure App Service. — Yes: ☐ · No: ☐
 
 <details><summary>Cevap</summary>
 
-**a) Evet · b) Hayır · c) Evet.** App Service PaaS'tır; OS yamaları Microsoft'tadır.
+**a) Yes · b) No · c) Yes.** App Service PaaS'tır; OS yamaları Microsoft'tadır.
 </details>
 
 #### Soru 4: Tek seçim
-Container'ları sanal makinelerden ayıran temel özellik hangisidir?
+Which characteristic distinguishes containers from virtual machines?
 
-- A) Container'lar donanımı sanallaştırır, her biri kendi çekirdeğini çalıştırır
-- B) Container'lar işletim sistemini sanallaştırır, host'un çekirdeğini paylaşır ve saniyeler içinde başlar
-- C) Container'lar yalnızca Windows üzerinde çalışır
-- D) Container'lar her zaman VM'lerden daha güçlü izolasyon sağlar
+- A) Containers virtualize the hardware, and each container runs its own kernel.
+- B) Containers virtualize the operating system, share the kernel of the host, and start in seconds.
+- C) Containers run only on Windows.
+- D) Containers always provide stronger isolation than virtual machines.
 
 <details><summary>Cevap</summary>
 
 **B.** VM donanımı sanallaştırır (tam OS); container OS'u sanallaştırır — hafif, taşınabilir, hızlı başlar. İzolasyon VM'de daha güçlüdür (D yanlış).
 </details>
 
-#### Soru 5: Senaryo
-Bir veri ekibi ayda bir kez çalışan, yaklaşık 10 dakika süren tek bir container'ı **en basit** yoldan çalıştırmak istiyor. VM veya orkestratör yönetmek istemiyor. Hangi servisi seçmeliler?
+#### Soru 5: Tek seçim
+A data team needs to run a single container once a month. The container runs for about 10 minutes. The team wants the **simplest** solution and does not want to manage virtual machines or an orchestrator.
 
-- A) Azure Kubernetes Service
+Which service should the team use?
+
+- A) Azure Kubernetes Service (AKS)
 - B) Azure Container Instances
 - C) Azure Virtual Machine Scale Sets
 - D) Azure Virtual Desktop
@@ -75,8 +78,10 @@ Bir veri ekibi ayda bir kez çalışan, yaklaşık 10 dakika süren tek bir cont
 **B.** Tek container, kısa süre, orkestrasyon gerekmiyor → ACI; saniye bazında ücretlenir. AKS orkestrasyon için ağır bir seçimdir.
 </details>
 
-#### Soru 6: Senaryo
-Bir şirket yüzlerce container'dan oluşan bir mikroservis platformu çalıştıracak; rolling update, servis keşfi ve Kubernetes API'sine tam erişim istiyor. Hangi servis **en uygundur**?
+#### Soru 6: Tek seçim
+Your company will run a microservices platform that consists of hundreds of containers. The company requires rolling updates, service discovery, and full access to the Kubernetes API.
+
+Which service should you recommend?
 
 - A) Azure Container Instances
 - B) Azure Functions
@@ -89,11 +94,13 @@ Bir şirket yüzlerce container'dan oluşan bir mikroservis platformu çalışt�
 </details>
 
 #### Soru 7: Tek seçim
-Bir ekip container tabanlı API'lerini çalıştırmak istiyor; Kubernetes yönetmek istemiyor, trafik yokken uygulamanın **sıfıra ölçeklenmesini** ve kullanım kadar ödemeyi istiyor. Hangisi **en uygundur**?
+A team wants to run container-based APIs. The team does not want to manage Kubernetes. The apps must **scale to zero** when there is no traffic, and the team wants to pay only for usage.
+
+Which service should the team use?
 
 - A) Azure Container Apps
 - B) Azure Virtual Machines
-- C) Azure Kubernetes Service
+- C) Azure Kubernetes Service (AKS)
 - D) Azure Virtual Desktop
 
 <details><summary>Cevap</summary>
@@ -102,12 +109,18 @@ Bir ekip container tabanlı API'lerini çalıştırmak istiyor; Kubernetes yöne
 </details>
 
 #### Soru 8: Eşleştirme
-Her ihtiyacı servisle eşleştirin: **App Service · Container Instances · AKS · Azure Functions**
+Match the Azure services to the correct requirements.
 
-1. Her gece 02:00'de 3 dakika çalışan temizlik kodu
-2. Sürekli çalışan kurumsal web sitesi, OS yönetimi yok
-3. Tek bir test container'ını hızlıca ayağa kaldırmak
-4. Büyük ölçekli container orkestrasyonu
+To answer, drag the appropriate service from the column on the left to its requirement on the right. Each service may be used once, more than once, or not at all.
+
+NOTE: Each correct match is worth one point.
+
+**Services:** Azure App Service · Azure Container Instances · Azure Kubernetes Service (AKS) · Azure Functions
+
+1. Cleanup code that runs for three minutes every night at 02:00 — ☐
+2. A corporate website that runs continuously, without operating system management — ☐
+3. Quickly starting a single test container — ☐
+4. Large-scale container orchestration — ☐
 
 <details><summary>Cevap</summary>
 
@@ -115,12 +128,14 @@ Her ihtiyacı servisle eşleştirin: **App Service · Container Instances · AKS
 </details>
 
 #### Soru 9: Çoklu seçim (iki doğru cevap)
-Aşağıdakilerden **hangi ikisi** Azure Functions'ı tetikleyebilir?
+Which **two** events can trigger an Azure function? Each correct answer presents a complete solution.
 
-- A) Bir Blob Storage container'ına dosya yüklenmesi
-- B) Bir VM'in boyutunun değiştirilmesi için portalda menü açılması
-- C) Bir zamanlayıcı (cron ifadesi)
-- D) Kullanıcının ofis bilgisayarını kapatması
+NOTE: Each correct selection is worth one point.
+
+- A) A file is uploaded to an Azure Blob Storage container.
+- B) A user opens the menu in the Azure portal to resize a virtual machine.
+- C) A timer (a CRON expression) fires.
+- D) A user shuts down their office computer.
 
 <details><summary>Cevap</summary>
 
@@ -128,18 +143,23 @@ Aşağıdakilerden **hangi ikisi** Azure Functions'ı tetikleyebilir?
 </details>
 
 #### Soru 10: Evet / Hayır
+For each of the following statements, select **Yes** if the statement is true. Otherwise, select **No**.
 
-- **a) Azure Functions yalnızca HTTP istekleriyle tetiklenebilir.** — Evet: ☐ · Hayır: ☐
-- b) Azure Functions kullanırken müşteri sunucu veya işletim sistemi yönetmez. — Evet: ☐ · Hayır: ☐
-- c) Serverless planlarda Functions, çalışmadığı sürede de compute ücreti doğurur. — Evet: ☐ · Hayır: ☐
+NOTE: Each correct selection is worth one point.
+
+- a) Azure Functions can be triggered only by HTTP requests. — Yes: ☐ · No: ☐
+- b) When you use Azure Functions, the customer does not manage servers or operating systems. — Yes: ☐ · No: ☐
+- c) In serverless plans, Azure Functions incurs compute charges even when no code is running. — Yes: ☐ · No: ☐
 
 <details><summary>Cevap</summary>
 
-**a) Hayır · b) Evet · c) Hayır.** Birçok tetikleyici vardır; Functions serverless olduğundan sunucu/OS yönetimi yoktur; serverless planlarda boşta compute ücreti yoktur.
+**a) No · b) Yes · c) No.** Birçok tetikleyici vardır; Functions serverless olduğundan sunucu/OS yönetimi yoktur; serverless planlarda boşta compute ücreti yoktur.
 </details>
 
 #### Soru 11: Tek seçim
-Bir platform ekibi, **çok sayıda** container'ı orkestre etmek ve Kubernetes API'sine tam erişimle yönetmek istiyor. Hangi servis **en uygundur**?
+A platform team wants to orchestrate **a large number of** containers and manage them with full access to the Kubernetes API.
+
+Which service should the team use?
 
 - A) Azure Container Instances
 - B) Azure Kubernetes Service (AKS)
@@ -151,8 +171,10 @@ Bir platform ekibi, **çok sayıda** container'ı orkestre etmek ve Kubernetes A
 **B.** Çok sayıda container'ın orkestrasyonu ve Kubernetes'e tam erişim = AKS. ACI tek/basit container içindir ve orkestrasyon sunmaz; Functions olay tetiklemeli koddur; App Service web/API barındırır.
 </details>
 
-#### Soru 12: Senaryo
-Bir şirket, sözleşmeli çalışanlarının kendi cihazlarından şirket uygulamalarına erişmesini; ancak **verinin bu cihazlara inmemesini** istiyor. Kimlik doğrulamada MFA zorunlu olacak. Hangi servis **en uygundur**?
+#### Soru 12: Tek seçim
+Your company wants contractors to access company applications from their personal devices. Company data must **not be stored on the devices**, and MFA must be required for authentication.
+
+Which Azure service should you recommend?
 
 - A) Azure Virtual Desktop
 - B) Azure Container Instances
@@ -165,12 +187,12 @@ Bir şirket, sözleşmeli çalışanlarının kendi cihazlarından şirket uygul
 </details>
 
 #### Soru 13: Tek seçim
-Azure Virtual Desktop'ta birden çok kullanıcının **aynı VM üzerinde** eşzamanlı olarak tam Windows 11 masaüstü deneyimi almasını sağlayan özellik hangisidir?
+Which Azure Virtual Desktop capability allows multiple users to get a full Windows 11 desktop experience **on the same virtual machine** at the same time?
 
-- A) Availability set
+- A) Availability sets
 - B) Windows 11 Enterprise multi-session
 - C) Azure Blob Storage
-- D) VM Scale Sets
+- D) Virtual Machine Scale Sets
 
 <details><summary>Cevap</summary>
 
@@ -178,41 +200,51 @@ Azure Virtual Desktop'ta birden çok kullanıcının **aynı VM üzerinde** eşz
 </details>
 
 #### Soru 14: Evet / Hayır
+For each of the following statements, select **Yes** if the statement is true. Otherwise, select **No**.
 
-| İfade | Evet | Hayır |
-|---|---|---|
-| a) Azure Virtual Desktop'ta kullanıcı masaüstleri Azure'daki VM'lerde çalışır. | ☐ | ☐ |
-| b) Azure Virtual Desktop, Microsoft Entra ID ile kimlik doğrulamayı ve MFA'yı destekler. | ☐ | ☐ |
-| c) Azure Virtual Desktop'a yalnızca Windows cihazlardan bağlanılabilir. | ☐ | ☐ |
+NOTE: Each correct selection is worth one point.
+
+- a) In Azure Virtual Desktop, user desktops run on virtual machines in Azure. — Yes: ☐ · No: ☐
+- b) Azure Virtual Desktop supports authentication by using Microsoft Entra ID and MFA. — Yes: ☐ · No: ☐
+- c) You can connect to Azure Virtual Desktop only from Windows devices. — Yes: ☐ · No: ☐
 
 <details><summary>Cevap</summary>
 
-**a) Evet · b) Evet · c) Hayır.** Windows, macOS, iOS, Android istemcileri ve web tarayıcısı desteklenir.
+**a) Yes · b) Yes · c) No.** Windows, macOS, iOS, Android istemcileri ve web tarayıcısı desteklenir.
 </details>
 
 #### Soru 15: Tek seçim
-Container'lar ile sanal makineler (VM) arasındaki temel fark aşağıdakilerden hangisidir?
+What is the main difference between containers and virtual machines?
 
-- A) Container'lar donanımı, VM'ler işletim sistemini sanallaştırır
-- B) Container'lar host işletim sisteminin çekirdeğini paylaşır; her VM'in kendi tam işletim sistemi vardır
-- C) Container'lar yalnızca Windows'ta çalışır
-- D) VM'ler container'lardan daha hızlı başlar
+- A) Containers virtualize the hardware, and virtual machines virtualize the operating system.
+- B) Containers share the kernel of the host operating system, and each virtual machine has its own full operating system.
+- C) Containers run only on Windows.
+- D) Virtual machines start faster than containers.
 
 <details><summary>Cevap</summary>
 
 **B.** Container işletim sistemini sanallaştırır ve çekirdeği paylaşır; bu yüzden küçük (MB) ve hızlı başlar (saniyeler). VM donanımı sanallaştırır ve her VM tam bir işletim sistemi taşır (GB, dakikalar).
 </details>
 
-#### Soru 16: Sıralama
-Aşağıdaki barındırma seçeneklerini **müşterinin yönetim yükü en fazladan en aza** doğru sıralayın: Azure Functions · Virtual Machines · Azure App Service
+#### Soru 16: Cümle tamamlama
+Select the answer that correctly completes the sentence.
+
+> When compared to Azure App Service and Azure Functions, Azure Virtual Machines **[answer choice]**.
+
+- A) requires the most management effort from the customer
+- B) requires the least management effort from the customer
+- C) cannot run Linux workloads
+- D) cannot be scaled
 
 <details><summary>Cevap</summary>
 
-**Virtual Machines → App Service → Azure Functions.** VM'de OS sende; App Service'te platform Microsoft'ta ama planı sen boyutlandırırsın; serverless Functions'ta kapasite yönetimi de yoktur.
+**A.** Yönetim yükü en fazladan en aza: **Virtual Machines → App Service → Azure Functions.** VM'de OS sende; App Service'te platform Microsoft'ta ama planı sen boyutlandırırsın; serverless Functions'ta kapasite yönetimi de yoktur. VM'ler Linux çalıştırır ve scale set ile ölçeklenir (C, D yanlış).
 </details>
 
-#### Soru 17: Senaryo
-Bir uygulama, belirli bir OS sürümüne ve özel bir sürücüye bağımlı; kod değiştirilemiyor. Hangi barındırma seçeneği **zorunlu** hale gelir?
+#### Soru 17: Tek seçim
+An application depends on a specific operating system version and a custom driver. The code cannot be changed.
+
+Which hosting option **must** you use?
 
 - A) Azure Virtual Machines
 - B) Azure App Service
@@ -225,12 +257,14 @@ Bir uygulama, belirli bir OS sürümüne ve özel bir sürücüye bağımlı; ko
 </details>
 
 #### Soru 18: Tek seçim
-Bir ekip, tek bir container'ı **VM veya orkestratör yönetmeden**, saniye bazında ücretle ve mümkün olan en basit biçimde çalıştırmak istiyor. Hangi servis **en uygundur**?
+A team wants to run a single container in the simplest possible way, **without managing virtual machines or an orchestrator**, and with per-second billing.
 
-- A) Azure Kubernetes Service
+Which service should the team use?
+
+- A) Azure Kubernetes Service (AKS)
 - B) Azure Container Instances
 - C) Azure Virtual Desktop
-- D) VM Scale Sets
+- D) Virtual Machine Scale Sets
 
 <details><summary>Cevap</summary>
 
@@ -238,9 +272,11 @@ Bir ekip, tek bir container'ı **VM veya orkestratör yönetmeden**, saniye baz�
 </details>
 
 #### Soru 19: Tek seçim
-Bir şirket, kurumsal web sitesini ve mobil uygulamasının **REST API**'sini aynı platformda, işletim sistemi yönetmeden barındırmak istiyor. Windows veya Linux seçebilmeli ve .NET, Java, Node.js veya Python kullanabilmeli. Hangisi **en uygundur**?
+Your company wants to host its corporate website and the **REST API** of its mobile app on the same platform, without managing operating systems. The company must be able to choose Windows or Linux and use .NET, Java, Node.js, or Python.
 
-- A) Azure App Service (Web Apps ve API Apps)
+Which Azure service should you recommend?
+
+- A) Azure App Service
 - B) Azure Virtual Desktop
 - C) Azure Container Instances
 - D) Azure Virtual Machines
@@ -250,13 +286,18 @@ Bir şirket, kurumsal web sitesini ve mobil uygulamasının **REST API**'sini ay
 **A.** App Service, **web uygulamalarını** (Web Apps), **REST API**'leri ve mobil backend'leri OS yönetmeden barındıran PaaS'tır; Windows/Linux ve birçok dili destekler. VM OS yönetimi ister; ACI tek container içindir; AVD masaüstü sanallaştırmadır.
 </details>
 
-#### Soru 20: Senaryo
-Bir görev günde bir kez, yaklaşık 30 saniye çalışıyor. Ekip iki seçeneği karşılaştırıyor: (1) 7/24 açık küçük bir VM, (2) zamanlayıcı tetiklemeli bir Azure Function. Aşağıdakilerden hangisi **doğrudur**?
+#### Soru 20: Tek seçim
+A task runs once a day for about 30 seconds. A team compares two options:
 
-- A) VM her zaman daha ucuzdur çünkü sabit fiyatlıdır
-- B) Function yalnızca çalıştığı süre için ücretlenir ve sunucu yönetimi gerektirmez; VM boşta beklerken de ücretlenir ve OS yönetimi gerektirir
-- C) Function'ı kullanmak için önce bir VM oluşturmak gerekir
-- D) İkisi de aynı yönetim yükünü getirir
+- A small virtual machine that runs 24/7
+- An Azure function that has a timer trigger
+
+Which statement is **true**?
+
+- A) The virtual machine is always cheaper because it has a fixed price.
+- B) The function is billed only for the time that it runs and requires no server management, whereas the virtual machine is billed while it is idle and requires operating system management.
+- C) You must create a virtual machine before you can use the function.
+- D) Both options require the same management effort.
 
 <details><summary>Cevap</summary>
 
@@ -264,12 +305,14 @@ Bir görev günde bir kez, yaklaşık 30 saniye çalışıyor. Ekip iki seçene�
 </details>
 
 #### Soru 21: Tek seçim
-Bir ekip, uzun süre **sürekli çalışan**, kendi bağımlılıklarını paketlemiş taşınabilir bir uygulamayı her ortamda (geliştirici makinesi, test, bulut) **aynı şekilde** çalıştırmak istiyor. Container ve Azure Functions arasında hangisi bu ihtiyaca daha uygundur ve neden?
+A team wants to run a portable application that **runs continuously** for long periods and packages its own dependencies. The application must run **the same way** in every environment: developer machines, test, and the cloud.
 
-- A) Functions; çünkü uzun süre sürekli çalışan işler için tasarlanmıştır
-- B) Container; çünkü uygulama ve bağımlılıkları tek bir image olarak paketlenir, her ortamda aynı çalışır ve süre sınırı yoktur
-- C) İkisi de aynıdır
-- D) Hiçbiri; yalnızca VM kullanılabilir
+Which option is more suitable, and why?
+
+- A) Azure Functions, because it is designed for long-running, continuous workloads
+- B) Containers, because the application and its dependencies are packaged as a single image that runs the same way in every environment and has no execution time limit
+- C) Both options are the same.
+- D) Neither option; only virtual machines can be used.
 
 <details><summary>Cevap</summary>
 

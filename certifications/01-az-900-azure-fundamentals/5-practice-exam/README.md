@@ -79,7 +79,10 @@ AZ-900 bir **genişlik** sınavıdır: derin yapılandırma değil, kavramların
   - Örnek: VM de web uygulaması çalıştırır ama "OS yönetmeden" denmişse App Service
 - **Çoklu seçim**
   - Nasıl?: Kaç cevap istendiğini oku ("iki doğru cevap"); kısmi puan olabilir ama varsayma
-  - Örnek: —
+  - Örnek: "Each correct answer presents **a complete solution**" → her şık tek başına çözümdür; "**part of the solution**" → seçtiklerin birlikte çözümü oluşturur
+- **Senaryo serisi ("Does this meet the goal?")**
+  - Nasıl?: Aynı senaryo farklı "Solution:" satırlarıyla tekrar gelir; her birini yalnızca hedefe göre Yes/No değerlendir. Cevapladıktan sonra geri dönülemeyebilir
+  - Örnek: "Solution: You assign the Owner role." → lock'ı aşmaz → No
 - **Tahmin**
   - Nasıl?: Boş bırakılan soru puan getirmez; yanlış cevap için ek ceza yoktur — her soruyu cevapla
   - Örnek: —

@@ -4,41 +4,80 @@
 
 > 14 konunun özü tek sayfada. Her konu aynı sırayla ilerler: **kavram → kural → karşılaştırma → sınav tetikleyicisi**. Sınavdan önceki gün baştan sona oku; emin olmadığın satırda başlığın altındaki **📖 Konu** linkine dön.
 >
-> **Okuma anahtarı:** ⭐ en sık sorulan · → C1.x ilgili konu · ✅ doğru / ❌ yanlış · ⚠️ tuzak · 🔑 tablolarında sol sütun senaryoda göreceğin **ifade**, sağ sütun **cevap**.
+> **Okuma anahtarı:** ⭐ en sık sorulan · 🔥🔥🔥 / 🔥🔥 / 🔥 konunun çalışma önceliği ([nasıl hesaplandı?](#hangi-konudan-kaç-soru-çıkar)) · 🎯 o konunun en sık soru kalıpları · → C1.x ilgili konu · ✅ doğru / ❌ yanlış · ⚠️ tuzak · 🔑 tablolarında sol sütun senaryoda göreceğin **ifade**, sağ sütun **cevap**.
 >
-> **Sınav:** 40-60 soru · 45-60 dk · geçme puanı **700 / 1000** · tek/çoklu seçim, evet/hayır, eşleştirme, sıralama, cümle tamamlama · yanlış cevaba ceza yok · müfredat: *skills measured as of July 20, 2026*.
+> **Sınav:** 40-60 soru, **İngilizce** · 45-60 dk · geçme puanı **700 / 1000** · multiple choice, multiple answer, Yes/No, hot area (cümle tamamlama), drag and drop (eşleştirme), senaryo serisi ("Does this meet the goal?") · yanlış cevaba ceza yok · müfredat: *skills measured as of July 20, 2026*.
 
-**Hızlı geçiş:** [🗺️ Harita](#sınav-haritası) · **Alan 1:** [C1.1](#c11-bulut-modelleri-ve-fiyatlandırma) · [C1.2](#c12-bulutun-faydaları) · [C1.3](#c13-iaas-paas-saas-serverless) · **Alan 2:** [C1.4](#c14-temel-mimari) · [C1.5](#c15-compute-ve-vm) · [C1.6](#c16-uygulama-barındırma) · [C1.7](#c17-ağ) · [C1.8](#c18-storage) · [C1.9](#c19-kimlik-ve-erişim) · [C1.10](#c110-güvenlik) · **Alan 3:** [C1.11](#c111-maliyet-yönetimi) · [C1.12](#c112-yönetişim-ve-uyumluluk) · [C1.13](#c113-yönetim-ve-dağıtım-araçları) · [C1.14](#c114-monitoring-araçları) · **Son tekrar:** [Sayılar](#ezberlenecek-sayılar) · [Karışan çiftler](#karıştırılan-çiftler) · [Doğru/yanlış](#doğru-mu-yanlış-mı) · [Taktik](#sınav-taktiği)
+**Hızlı geçiş:** [🗺️ Harita](#sınav-haritası) · [🎯 Öncelik](#hangi-konudan-kaç-soru-çıkar) · **Alan 1:** [C1.1](#c11-bulut-modelleri-ve-fiyatlandırma) · [C1.2](#c12-bulutun-faydaları) · [C1.3](#c13-iaas-paas-saas-serverless) · **Alan 2:** [C1.4](#c14-temel-mimari) · [C1.5](#c15-compute-ve-vm) · [C1.6](#c16-uygulama-barındırma) · [C1.7](#c17-ağ) · [C1.8](#c18-storage) · [C1.9](#c19-kimlik-ve-erişim) · [C1.10](#c110-güvenlik) · **Alan 3:** [C1.11](#c111-maliyet-yönetimi) · [C1.12](#c112-yönetişim-ve-uyumluluk) · [C1.13](#c113-yönetim-ve-dağıtım-araçları) · [C1.14](#c114-monitoring-araçları) · **Son tekrar:** [Sayılar](#ezberlenecek-sayılar) · [Karışan çiftler](#karıştırılan-çiftler) · [Doğru/yanlış](#doğru-mu-yanlış-mı) · [🇬🇧 İngilizce ifadeler](#sınavın-diliyle-tetikleyiciler) · [Taktik](#sınav-taktiği)
 
 ---
 
 ### Sınav haritası
 
 ```text
-AZ-900  (geçme 700/1000)
+AZ-900  (geçme 700/1000)                        tahmini soru (45 soruluk sınavda)
 │
-├─ ALAN 1  BULUT KAVRAMLARI ............................ %25-30
-│   ├─ C1.1  shared responsibility · public/private/hybrid
+├─ ALAN 1  BULUT KAVRAMLARI .................... %25-30 · ~12
+│   ├─ C1.1  shared responsibility · public/private/hybrid       ~6  🔥🔥🔥
 │   │        CapEx → OpEx · pay-as-you-go / reservation / spot
-│   ├─ C1.2  HA · scalability/elasticity · reliability
+│   ├─ C1.2  HA · scalability/elasticity · reliability            ~3  🔥🔥
 │   │        predictability · security/governance · manageability
-│   └─ C1.3  IaaS → PaaS → SaaS · serverless
+│   └─ C1.3  IaaS → PaaS → SaaS · serverless                      ~3  🔥🔥🔥
 │
-├─ ALAN 2  MİMARİ VE SERVİSLER ......................... %35-40  ← en ağır
-│   ├─ C1.4  region · zone · pair · sovereign · MG → sub → RG → kaynak
-│   ├─ C1.5  VM + gerekli kaynaklar · deallocate · avset · VMSS
-│   ├─ C1.6  App Service · ACI / Container Apps / AKS · Functions · AVD
-│   ├─ C1.7  VNet · peering · DNS · VPN / ExpressRoute · endpoint'ler
-│   ├─ C1.8  Blob/Files/Queue/Table/Disk · LRS…RA-GZRS · tier · taşıma
-│   ├─ C1.9  Entra ID/DS · SSO/MFA/passwordless · B2B · CA · RBAC
-│   └─ C1.10 Zero Trust · defense in depth · Defender for Cloud
+├─ ALAN 2  MİMARİ VE SERVİSLER ................. %35-40 · ~17  ← en ağır alan
+│   ├─ C1.4  region · zone · pair · sovereign · MG → sub → RG     ~4-5 🔥🔥🔥
+│   ├─ C1.5  VM + gerekli kaynaklar · deallocate · avset · VMSS   ~1-2 🔥
+│   ├─ C1.6  App Service · ACI / Container Apps / AKS · Functions ~1-2 🔥
+│   │        · AVD
+│   ├─ C1.7  VNet · peering · DNS · VPN / ExpressRoute · endpoint ~2  🔥🔥
+│   ├─ C1.8  Blob/Files/Queue/Table/Disk · LRS…RA-GZRS · tier     ~4  🔥🔥🔥
+│   ├─ C1.9  Entra ID/DS · SSO/MFA/passwordless · B2B · CA · RBAC ~3  🔥🔥
+│   └─ C1.10 Zero Trust · defense in depth · Defender for Cloud   ~2  🔥🔥
 │
-└─ ALAN 3  YÖNETİM VE YÖNETİŞİM ........................ %30-35
-    ├─ C1.11 maliyet faktörleri · Calculator ↔ Cost Management · tag
-    ├─ C1.12 Policy · lock · Purview
-    ├─ C1.13 portal · Cloud Shell · CLI/PowerShell · Arc · ARM · IaC
-    └─ C1.14 Advisor · Service Health · Monitor (Logs, Alerts, App Insights)
+└─ ALAN 3  YÖNETİM VE YÖNETİŞİM ................ %30-35 · ~15  ← hedef başına en yoğun
+    ├─ C1.11 maliyet faktörleri · Calculator ↔ Cost Mgmt · tag    ~4  🔥🔥🔥
+    ├─ C1.12 Policy · lock · Purview                              ~3  🔥🔥🔥
+    ├─ C1.13 portal · Cloud Shell · CLI/PowerShell · Arc · ARM    ~5  🔥🔥🔥
+    └─ C1.14 Advisor · Service Health · Monitor                   ~3  🔥🔥
 ```
+
+---
+
+### Hangi konudan kaç soru çıkar?
+
+Microsoft yalnızca **alan** ağırlıklarını yayımlıyor; konu bazında oran vermiyor. Haritadaki soru sayıları bir **tahmindir**: her alanın ağırlık ortası, o alandaki resmî hedef (bullet) sayısına bölündü ve ~45 soruluk bir sınava uygulandı. Gerçek sınavda her konudan ±1-2 sapma normaldir. 🔥 sayısı bu tahmine ek olarak konunun **başka konuların sorularına ne sıklıkla karıştığını** da hesaba katar. C1.3 ve C1.12 bu yüzden ~3 soruya rağmen 🔥🔥🔥 aldı. Deneme sınavı kaynakları da aynı konuları öne çıkarıyor.
+
+**Tahminden çıkan 4 ders**
+
+1. **Alan 3 en yoğun alan.** Alan 3'te resmî hedef başına **~1 soru** düşüyor, Alan 1'de ~0,8, Alan 2'de yalnızca **~0,6**. Yönetim araçlarının her maddesi (Policy, lock, Arc, ARM, Advisor, Service Health…) neredeyse kesin bir soru demek.
+2. **Alan 2 geniş ama sığ.** Compute, uygulama barındırma ve ağ konularının her birinden 1-2 soru çıkar. Bu konularda derin yapılandırma değil, **"bu senaryoya hangi servis?"** eşleştirmesi yeter.
+3. **Tek başına en çok soru getiren kavram: shared responsibility.** Deneme sınavı kaynakları 3-5 soru bekliyor; üstelik IaaS/PaaS/SaaS ve güvenlik sorularının içine de gömülür.
+4. **Soruların çoğu "hangi servis/araç?" ayrımıdır.** Aşağıdaki yedi "süper konu" birden çok konuda tekrar tekrar sorulur. Sınavdan önceki son saatini bunlara ayır.
+
+**Süper konular** (birden çok konuda soru getirenler)
+
+1. **Shared responsibility** → C1.1, C1.3, C1.10
+   - Veri, cihaz, hesap/kimlik **her zaman sende**; fiziksel katman **her zaman Microsoft'ta**; OS IaaS'ta sende.
+2. **"Hangi araç?" üçlüleri** → C1.9, C1.11, C1.12, C1.14
+   - **RBAC ↔ Policy ↔ Lock**: kim ↔ nasıl ↔ silinsin mi
+   - **Pricing Calculator ↔ Cost Management**: tahmin ↔ gerçekleşen
+   - **Advisor ↔ Service Health ↔ Monitor**: öneri ↔ Azure'un sağlığı ↔ kendi telemetrin
+3. **Dayanıklılık merdiveni** → C1.4, C1.5, C1.8
+   - Raf → availability set · datacenter → zone / ZRS · bütün region → region pair / GRS · felakette okuma → RA-
+4. **Kapsam ve miras** → C1.4, C1.9, C1.12
+   - MG → subscription → RG → resource; RBAC, Policy ve lock miras kalır, **tag kalmaz**; "birçok subscription" → management group.
+5. **"En az yönetim yükü"** → C1.3, C1.6
+   - Hazır uygulama → SaaS · kendi kodun → PaaS/serverless · OS kontrolü → IaaS.
+6. **Kimlik üçlüsü** → C1.9, C1.10
+   - SSO (giriş sayısı) ↔ MFA (kimliğin gücü) ↔ Conditional Access (koşula göre karar).
+7. **Faydayı senaryodan bulma** → C1.2
+   - "Otomatik" → elasticity · "kesintisiz" → HA · "toparlandı" → reliability · "uyum" → governance.
+
+**Çalışma önceliği** (zamanın kısıtlıysa bu sırayla)
+
+- **🔥🔥🔥 Mutlaka:** C1.1 · C1.3 · C1.4 · C1.8 · C1.11 · C1.12 · C1.13. Bunlar sınavın kabaca **üçte ikisi**.
+- **🔥🔥 Önemli:** C1.2 · C1.7 · C1.9 · C1.10 · C1.14.
+- **🔥 Senaryo eşleştirmesi yeter:** C1.5 · C1.6. Her servisin "ne zaman?" cümlesini bil, ayrıntıya girme.
 
 ---
 
@@ -47,6 +86,14 @@ AZ-900  (geçme 700/1000)
 #### C1.1 Bulut modelleri ve fiyatlandırma
 
 📖 [Konu](1.1-cloud-computing-models-pricing/README.md) · 📝 [Quiz](1.1-cloud-computing-models-pricing/quiz.md)
+
+> **🔥🔥🔥 · ~6 soru · Alan 1'in en ağır konusu.** 🎯 Sık çıkan kalıplar:
+> - **Shared responsibility Yes/No tablosu** ("In SaaS, the customer is responsible for…"). Sınavın tek başına en çok soru getiren kavramı.
+> - **"Which cloud model should you use?"**: veri yerinde + bulut ölçeği → hybrid · birden çok sağlayıcı → multicloud · tek kuruma ayrılmış tam kontrol → private.
+> - **CapEx ↔ OpEx sınıflandırması** (cümle tamamlama): "Buying servers is an example of [answer choice]" → CapEx.
+> - **Consumption-based modelin faydaları** (çoklu seçim): no upfront cost · pay only for what you use · stop paying when you delete. Tuzak şık: "fixed monthly cost".
+> - **Fiyat modeli ↔ iş yükü:** değişken → pay-as-you-go · sabit 7/24 → reservation · kesilebilir toplu iş → spot.
+> - **Serverless tanımı** resmî müfredatta bu başlığın altındadır; ayrıntısı C1.3'te.
 
 **Cloud computing** = sunucu, depolama, ağ, veritabanı ve yazılım hizmetlerinin **internet üzerinden, ihtiyaç anında, kullandığın kadar ödeyerek** alınması. Donanımı sen almaz, kurmaz, bakımını yapmazsın.
 **NIST'in 5 niteliği:** on-demand self-service · broad network access · resource pooling (multi-tenant) · rapid elasticity · measured service.
@@ -115,6 +162,12 @@ Bulut harcamayı **CapEx'ten OpEx'e** kaydırır. **Consumption-based model:** �
 
 📖 [Konu](1.2-cloud-benefits/README.md) · 📝 [Quiz](1.2-cloud-benefits/quiz.md)
 
+> **🔥🔥 · ~3 soru.** 🎯 Sık çıkan kalıplar:
+> - **Senaryodan fayda bulma** (cümle tamamlama veya eşleştirme): "The ability to automatically add resources when demand increases is [answer choice]" → elasticity.
+> - **HA ↔ scalability ↔ elasticity ↔ reliability** ayrımı. Anahtar kelimeler: "kesintisiz", "otomatik", "toparlandı".
+> - **Predictability'nin iki yüzü:** maliyet (bütçe, tahmin) ve performans (autoscale).
+> - **Security ↔ governance:** "uyum / standart / denetim" geçiyorsa cevap governance.
+
 Resmî hedef faydaları dört çift halinde sayar: HA & scalability · reliability & predictability · security & governance · manageability. Sınav tanım sormaz, **senaryodan faydayı** buldurur.
 
 **🔑 Senaryo → fayda**
@@ -149,6 +202,12 @@ Elasticity = bunların yüke göre OTOMATİK yapılması (autoscale)
 #### C1.3 IaaS, PaaS, SaaS, serverless
 
 📖 [Konu](1.3-service-types-iaas-paas-saas/README.md) · 📝 [Quiz](1.3-service-types-iaas-paas-saas/quiz.md)
+
+> **🔥🔥🔥 · ~3 soru + shared responsibility sorularının içinde.** 🎯 Sık çıkan kalıplar:
+> - **"Which cloud service type…?"**: "minimize administrative effort" (en az yönetim) ↔ "full control over the OS" (tam kontrol).
+> - **Servis → tür eşleştirmesi** (sürükle-bırak): VM → IaaS · App Service, Azure SQL Database → PaaS · Microsoft 365 → SaaS.
+> - **Sorumluluk sorusu:** "In PaaS, who is responsible for patching the OS?" → Microsoft.
+> - **Serverless:** "pay only when the code runs" · "event-driven" → Azure Functions.
 
 | | IaaS | PaaS | SaaS |
 |---|---|---|---|
@@ -189,6 +248,13 @@ Karar sırası (ilk "evet"te dur):
 #### C1.4 Temel mimari
 
 📖 [Konu](2.1-core-architecture/README.md) · 📝 [Quiz](2.1-core-architecture/quiz.md)
+
+> **🔥🔥🔥 · ~4-5 soru · Alan 2'nin en ağır konusu.** 🎯 Sık çıkan kalıplar:
+> - **"Hangi arızaya karşı?"**: datacenter → availability zone · bütün region → region pair · raf/bakım → availability set.
+> - **Hiyerarşi ve kapsam:** "assign a policy to multiple subscriptions" → management group.
+> - **Resource group Yes/No tablosu:** RG'ler iç içe olamaz · bir kaynak tek RG'dedir · RG'deki kaynaklar farklı region'larda olabilir · RG silinince içindekiler de silinir.
+> - **Subscription = faturalama + erişim sınırı.** "Why create multiple subscriptions?" → ortam, faturalama, kota.
+> - **Region pair ve sovereign region gerçekleri:** aynı coğrafya, sıralı güncelleme, öncelikli kurtarma · Azure Government, Azure China (21Vianet).
 
 ```text
 FİZİKSEL                               MANTIKSAL (yönetim hiyerarşisi)
@@ -247,6 +313,11 @@ Bütün region felakete uğradı   → REGION PAIR / ikinci region
 
 📖 [Konu](2.2-compute-virtual-machines/README.md) · 📝 [Quiz](2.2-compute-virtual-machines/quiz.md)
 
+> **🔥 · ~1-2 soru.** 🎯 Sık çıkan kalıplar:
+> - **Availability set ↔ zone ↔ VMSS:** "planned maintenance" → update domain · "automatically scale" → VMSS.
+> - **VM için gerekli olan / olmayan kaynak** ("Which resource is NOT required…?").
+> - **Deallocate ve ücret:** "stop paying for compute" → stopped (deallocated).
+
 **Azure VM** (IaaS): donanım almadan kiralanan sanal sunucu. OS'tan yukarısı (yama, yazılım, yedek) senin sorumluluğunda. Ne zaman: OS'a tam kontrol gerektiğinde, lift-and-shift'te, test/dev ortamında, datacenter'ı buluta genişletirken.
 
 **Bir VM için gereken kaynaklar** ⭐
@@ -301,6 +372,11 @@ Bütün region felakete uğradı   → REGION PAIR / ikinci region
 
 📖 [Konu](2.3-app-hosting-containers-functions-avd/README.md) · 📝 [Quiz](2.3-app-hosting-containers-functions-avd/quiz.md)
 
+> **🔥 · ~1-2 soru.** Derinlik değil, senaryo eşleştirmesi sorulur. 🎯 Sık çıkan kalıplar:
+> - **Senaryoya servis:** web app, OS yönetimi yok → App Service · olay tetiklemeli kısa kod → Functions · tek container → ACI · orkestrasyon → AKS · uzaktan masaüstü → AVD.
+> - **Container ↔ VM:** "OS'u sanallaştırır, saniyede açılır" → container.
+> - **AVD multi-session:** birden çok kullanıcı aynı Windows VM'i paylaşır.
+
 ```text
 OS tam kontrol / özel yazılım / lift-and-shift        → Virtual Machines (C1.5)
 Uzaktan Windows masaüstü veya uygulama                 → Azure Virtual Desktop
@@ -345,6 +421,12 @@ Container:
 #### C1.7 Ağ
 
 📖 [Konu](2.4-networking/README.md) · 📝 [Quiz](2.4-networking/quiz.md)
+
+> **🔥🔥 · ~2 soru.** 🎯 Sık çıkan kalıplar:
+> - **VPN Gateway ↔ ExpressRoute** (konunun en klasik sorusu): "does not traverse the public internet" → ExpressRoute · "encrypted over the internet" → VPN.
+> - **Peering Yes/No:** Microsoft omurgasından geçer ✅ · geçişlidir ❌ · gateway gerekir ❌.
+> - **Private endpoint:** "access a PaaS service by using a private IP address" · "disable public access".
+> - **Azure DNS:** kayıtları barındırır, domain **satmaz**.
 
 ```text
 Laptop  ── Point-to-site VPN ──┐
@@ -405,6 +487,13 @@ DC      ━━ ExpressRoute ━━━━━━━┥  ÖZEL hat, internete çık
 #### C1.8 Storage
 
 📖 [Konu](2.5-storage/README.md) · 📝 [Quiz](2.5-storage/quiz.md)
+
+> **🔥🔥🔥 · ~4 soru.** 🎯 Sık çıkan kalıplar:
+> - **Redundancy merdiveni** (en çok sorulan): datacenter arızası → ZRS · bölgesel felaket → GRS · ikisi birden → GZRS · "felakette de okuyabilmeliyim" → RA-.
+> - **Access tier seçimi:** "infrequently accessed, kept for 30 days" → Cool · "rarely accessed, can tolerate hours of latency" → Archive · ⚠️ Archive'dan hemen okunmaz.
+> - **Servis eşleştirmesi:** dosya paylaşımı (SMB) → Files · görsel/video/yedek → Blob · mesaj → Queue · NoSQL → Table · VM diski → Disks.
+> - **Taşıma aracı:** komut satırı → AzCopy · grafik → Storage Explorer · sürekli senkron → File Sync · değerlendir + taşı → Migrate · offline / TB'larca → Data Box.
+> - **Hesap türü Yes/No:** Premium yalnızca LRS/ZRS · varsayılan seçim Standard GPv2.
 
 **Storage account:** adı **3–24 karakter**, yalnızca küçük harf ve rakam, Azure genelinde benzersiz. Her servis bu adla bir endpoint alır: `https://<ad>.blob.core.windows.net`. Veri varsayılan olarak şifrelidir.
 
@@ -482,6 +571,13 @@ Depolama ucuzladıkça erişim pahalılaşır: Hot'ta depolama pahalı, erişim 
 #### C1.9 Kimlik ve erişim
 
 📖 [Konu](2.6-identity-access-rbac/README.md) · 📝 [Quiz](2.6-identity-access-rbac/quiz.md)
+
+> **🔥🔥 · ~3 soru.** 🎯 Sık çıkan kalıplar:
+> - **SSO ↔ MFA ↔ passwordless ↔ Conditional Access:** "sign in once" → SSO · "second verification method" → MFA · "require MFA only from untrusted locations" → Conditional Access.
+> - **Entra ID ↔ Entra Domain Services:** "LDAP / Kerberos / domain join, DC yönetmeden" → Domain Services.
+> - **RBAC:** rol seçimi (Owner / Contributor / Reader), kapsam ve miras · "least privilege".
+> - **External identities:** "partner kendi kimliğiyle" → B2B guest.
+> - **AuthN ↔ AuthZ** tanım sorusu.
 
 Bulutta güvenliğin sınırı ağ değil **kimliktir** ("identity is the new perimeter").
 
@@ -570,6 +666,11 @@ Role assignment = Security principal (KİM?) + Role definition (NE?) + Scope (NE
 
 📖 [Konu](2.7-security-zero-trust-defender/README.md) · 📝 [Quiz](2.7-security-zero-trust-defender/quiz.md)
 
+> **🔥🔥 · ~2 soru.** 🎯 Sık çıkan kalıplar:
+> - **Zero Trust'ın 3 ilkesi:** hangi uygulama hangi ilkeye ait? (just-in-time → least privilege · segmentasyon → assume breach).
+> - **Defense in depth katmanı:** "DDoS → perimeter" · "segmentasyon → network" · "en içteki katman → data".
+> - **Defender for Cloud:** Azure + on-prem + AWS/GCP · secure score · Advisor ve Policy ile karışan şıklar.
+
 **Zero Trust** nasıl **düşündüğünü** anlatır · **Defense in depth** kontrolleri **nereye** koyduğunu anlatır · **Defender for Cloud** bunların ne kadar iyi **uygulandığını** ölçer.
 
 **Zero Trust** ⭐: "**never trust, always verify**". Bir model ve felsefedir, satın alınacak bir ürün değildir. Ağın içi de güvenli sayılmaz.
@@ -629,6 +730,13 @@ Hatırlatma (dıştan içe): **F**iziksel → **K**imlik → **Ç**evre → **A*
 #### C1.11 Maliyet yönetimi
 
 📖 [Konu](3.1-cost-management/README.md) · 📝 [Quiz](3.1-cost-management/quiz.md)
+
+> **🔥🔥🔥 · ~4 soru · hedef başına en yoğun alanın parçası.** 🎯 Sık çıkan kalıplar:
+> - **Pricing Calculator ↔ Cost Management** (konunun en klasik sorusu): "estimate before deploying" ↔ "analyze current spending".
+> - **Maliyeti etkileyen faktörler Yes/No:** region fiyatı değiştirir ✅ · ingress ücretlidir ❌ · egress ücretlidir ✅ · Marketplace'te satıcı ücreti ✅.
+> - **Tag:** "identify costs by department/project" → tag · ⚠️ tag'ler miras alınmaz.
+> - **Budget:** "notify when spending reaches 80%" → budget alert · ⚠️ budget kaynakları durdurmaz.
+> - **Tasarruf yolu:** mevcut lisans → Azure Hybrid Benefit · sabit yük → reservation.
 
 ```text
 ÖNCE (tahmin)          → Pricing Calculator      "Bu mimari ayda kaça mal olur?"
@@ -700,6 +808,12 @@ Hepsini bağlayan       → TAG                     "Kim/hangi proje ne harcıyo
 #### C1.12 Yönetişim ve uyumluluk
 
 📖 [Konu](3.2-governance-compliance/README.md) · 📝 [Quiz](3.2-governance-compliance/quiz.md)
+
+> **🔥🔥🔥 · ~3 soru + RBAC ve maliyet sorularının içinde.** 🎯 Sık çıkan kalıplar:
+> - **RBAC ↔ Policy ↔ Lock** (sınavın en klasik "hangi araç?" sorusu): "only in specific regions" → Policy · "prevent accidental deletion" → lock · "who can create" → RBAC.
+> - **Policy effect'leri:** Audit (raporla) ↔ Deny (engelle) · Deny mevcut kaynakları silmez.
+> - **Lock Yes/No:** Owner'ı da durdurur ✅ · ReadOnly değiştirmeyi de engeller ✅ · miras kalır ✅.
+> - **Purview:** "discover, classify and map data across on-prem, multicloud and SaaS".
 
 ```text
 NEREYE uygulanır?        → Management group / subscription / RG  (kapsam + miras)
@@ -773,6 +887,13 @@ VERİ nerede, ne içeriyor → Microsoft Purview
 
 📖 [Konu](3.3-management-deployment-tools/README.md) · 📝 [Quiz](3.3-management-deployment-tools/quiz.md)
 
+> **🔥🔥🔥 · ~5 soru · Alan 3'ün en çok hedef içeren konusu.** 🎯 Sık çıkan kalıplar:
+> - **Cloud Shell:** "from a browser, without installing anything" · Bash **ve** PowerShell.
+> - **Azure Arc:** "manage on-premises / AWS servers from Azure, apply Policy" · ⚠️ taşımaz.
+> - **ARM template / IaC faydaları** (çoklu seçim): tekrarlanabilir, tutarlı, deklaratif, idempotent.
+> - **ARM ↔ ARM template:** servis ↔ JSON dosya · "every request goes through ARM".
+> - **Araç seçimi:** portal (grafik) ↔ CLI (`az`) ↔ PowerShell (`Verb-AzNoun`); hepsi aynı işi yapar.
+
 ```text
 Azure portal ──┐
 Azure CLI ─────┤
@@ -829,6 +950,12 @@ Hangi araçla yapılırsa yapılsın, tüm istekler ARM'dan geçer; bu yüzden s
 #### C1.14 Monitoring araçları
 
 📖 [Konu](3.4-monitoring-tools/README.md) · 📝 [Quiz](3.4-monitoring-tools/quiz.md)
+
+> **🔥🔥 · ~3 soru.** 🎯 Sık çıkan kalıplar:
+> - **Advisor ↔ Service Health ↔ Monitor** (konunun en klasik sorusu): öneri ↔ Azure'un sağlığı ↔ kendi telemetrin.
+> - **Azure Status ↔ Service Health ↔ Resource Health:** tüm Azure ↔ senin aboneliğin ↔ tek kaynak.
+> - **Monitor bileşeni seçimi:** log sorgusu → Log Analytics · uygulama performansı → Application Insights · bildirim → alert + action group.
+> - **Advisor'ın 5 kategorisi** (eşleştirme): Reliability, Security, Performance, Cost, Operational Excellence.
 
 ```text
 Azure Advisor   "Kaynaklarımı nasıl DAHA İYİ yapılandırırım?"     → ÖNERİ
@@ -981,11 +1108,15 @@ Evet/hayır tablolarında en sık çıkan ifadeler:
 - ❌ Serverless'te sunucu yoktur. → Sunucu vardır, yönetimi sağlayıcıdadır.
 - ❌ PaaS'ta müşteri işletim sistemini yamar.
 - ❌ Microsoft 365 bir Azure servisidir. → Microsoft'un SaaS ürünüdür.
+- ❌ Hybrid cloud, iki public cloud sağlayıcısını birlikte kullanmaktır. → O **multicloud**'dur.
+- ❌ Elasticity, kapasitenin elle artırılmasıdır. → Elle olan scalability; **otomatik** olan elasticity.
+- ✅ Spot VM, Azure kapasiteye ihtiyaç duyunca kesilebilir.
 
 **Mimari ve servisler**
 
 - ❌ Her region'ın üç availability zone'u vardır. → Yalnızca zone destekleyen region'larda en az üç.
 - ❌ Her region'ın bir eşi vardır. → Bazı yeni region'ların eşi yok, bazı eşleşmeler tek yönlü.
+- ❌ Bir region pair'in iki region'ı farklı coğrafyalarda olabilir. → **Aynı** coğrafyadadır.
 - ✅ Bir RG'deki kaynaklar farklı region'larda olabilir.
 - ❌ Bir kaynak iki RG'ye ait olabilir. · ❌ RG'ler iç içe olabilir.
 - ✅ RG silinince içindeki tüm kaynaklar silinir.
@@ -1001,6 +1132,7 @@ Evet/hayır tablolarında en sık çıkan ifadeler:
 - ❌ Azure DNS ile domain satın alınır. → Yalnızca barındırır.
 - ❌ ExpressRoute trafiği internet üzerinden şifreli taşır. → O tanım VPN'indir.
 - ❌ GRS'te ikincil bölgeden her zaman okunur. → Yalnızca **RA-**GRS'te.
+- ❌ ZRS bölgesel felakete dayanır. → Üç zone da aynı region'dadır; bölgesel felaket için GRS/GZRS.
 - ❌ LRS'in 3 kopyası datacenter felaketine dayanır. → 3 kopyanın üçü de aynı datacenter'da.
 - ❌ Redundancy bir yedektir. → Bir kopyadan silinen veri tüm kopyalardan silinir.
 - ❌ Archive'daki blob hemen okunur. → Önce rehydrate.
@@ -1021,6 +1153,8 @@ Evet/hayır tablolarında en sık çıkan ifadeler:
 - ❌ Budget aşılınca kaynaklar durur. → Budget yalnızca uyarır.
 - ❌ Gelen (ingress) trafik ücretlidir. → Genellikle ücretsizdir; giden (egress) ücretlidir.
 - ❌ Pricing Calculator'ı kullanmak için Azure aboneliği gerekir.
+- ❌ Pricing Calculator mevcut harcamanı gösterir. → Gerçekleşen harcama Cost Management'tadır.
+- ❌ Azure Policy, kullanıcının kaynak üzerinde ne yapabileceğini belirler. → O RBAC'ın işi.
 - ❌ Deny politikası mevcut uyumsuz kaynakları siler. → Yalnızca raporlar.
 - ❌ Owner, Deny politikasına veya lock'a takılmaz. → İkisi de Owner'ı durdurur.
 - ❌ ReadOnly lock yalnızca silmeyi engeller. → Değiştirmeyi de engeller.
@@ -1028,13 +1162,75 @@ Evet/hayır tablolarında en sık çıkan ifadeler:
 - ❌ Purview kullanıcı kimliklerini veya maliyetleri yönetir. → Konusu **veridir**.
 - ❌ ARM ve ARM template aynı şeydir. · ❌ ARM template imperatiftir. → Deklaratif JSON'dır.
 - ❌ Azure CLI yalnızca Linux'ta çalışır.
+- ❌ Cloud Shell'i kullanmak için bilgisayara Azure CLI kurmak gerekir. → Tarayıcıda çalışır, kurulum yok.
 - ❌ Portal, CLI ve PowerShell farklı kurallarla çalışır. → Hepsi ARM'dan geçer.
 - ❌ Azure Arc on-prem sunucuları Azure'a taşır. → Yerinde bırakır, yalnızca yönetir.
 - ❌ Advisor önerileri otomatik uygular.
 - ❌ Azure Status benim kaynaklarımı gösterir. → Kişisel görünüm Service Health'tedir.
+- ❌ Resource Health tüm Azure region'larının durumunu gösterir. → **Tek bir** kaynağın durumunu gösterir.
 - ❌ Service Health uygulamamın hatalarını gösterir. → Onlar için Application Insights/Monitor.
 - ❌ Uyarı kuralı kendi başına bildirim gönderir. → Action group gönderir.
 - ❌ Application Insights yalnızca Azure'daki uygulamaları izler.
+
+#### Sınavın diliyle tetikleyiciler
+
+Sınav İngilizcedir. Soru kökündeki şu kalıpları görünce cevap neredeyse kesinleşir:
+
+**Alan 1: Bulut kavramları**
+
+| Soruda geçen ifade | Cevap |
+|---|---|
+| "minimize administrative effort" + hazır uygulama | **SaaS** |
+| "full control over the operating system" · "lift-and-shift" · "without modifying the application" | **IaaS (VM)** |
+| "developers focus only on code" | **PaaS** |
+| "pay only for the compute time used" · "event-driven" | **Serverless (Azure Functions)** |
+| "no upfront costs" · "pay for what you use" | **Consumption-based model / OpEx** |
+| "purchase servers / datacenter" | **CapEx** |
+| "automatically add or remove resources based on demand" | **Elasticity** |
+| "remain available if a component fails" | **High availability** |
+| "keep data on-premises and use the cloud for extra capacity" | **Hybrid cloud** |
+
+**Alan 2: Mimari ve servisler**
+
+| Soruda geçen ifade | Cevap |
+|---|---|
+| "protect against a datacenter failure" | **Availability zone** / **ZRS** |
+| "protect against a regional outage" | **Region pair** / **GRS** |
+| "read data from the secondary region" | **RA-GRS / RA-GZRS** |
+| "apply governance to multiple subscriptions" | **Management group** |
+| "infrequently accessed and stored for at least 30 days" | **Cool tier** |
+| "rarely accessed and can tolerate several hours of latency" | **Archive tier** |
+| "private connection that does not traverse the public internet" | **ExpressRoute** |
+| "encrypted connection over the internet" | **VPN Gateway** |
+| "connect two virtual networks" | **VNet peering** |
+| "access a PaaS service by using a private IP address" | **Private endpoint** |
+| "transfer terabytes of data offline" | **Azure Data Box** |
+| "discover and assess on-premises servers before migration" | **Azure Migrate** |
+| "sign in once to access multiple applications" | **SSO** |
+| "verify identity by using a second method" | **MFA** |
+| "require MFA only when users sign in from untrusted locations" | **Conditional Access** |
+| "partner users sign in with their own credentials" | **External ID (B2B guest)** |
+| "grant the least privilege required" | **RBAC**, en dar kapsamda |
+| "never trust, always verify" | **Zero Trust** |
+| "security posture across Azure, on-premises and AWS" | **Defender for Cloud** |
+
+**Alan 3: Yönetim ve yönetişim**
+
+| Soruda geçen ifade | Cevap |
+|---|---|
+| "estimate the monthly cost before deploying" | **Pricing Calculator** |
+| "analyze current spending" · "create a budget" | **Cost Management** |
+| "identify costs by department or project" | **Tags** |
+| "ensure resources are created only in specific regions" | **Azure Policy** |
+| "prevent accidental deletion" | **Resource lock (CanNotDelete)** |
+| "discover and classify sensitive data" | **Microsoft Purview** |
+| "manage on-premises servers from the Azure portal" | **Azure Arc** |
+| "deploy resources consistently and repeatedly" | **ARM templates (IaC)** |
+| "run commands from a browser without installing tools" | **Cloud Shell** |
+| "recommendations to reduce costs or improve reliability" | **Azure Advisor** |
+| "notified about planned maintenance affecting your resources" | **Service Health** |
+| "query logs from multiple resources" | **Log Analytics** |
+| "monitor the performance of a web application" | **Application Insights** |
 
 #### Sınav taktiği
 
@@ -1043,7 +1239,10 @@ Evet/hayır tablolarında en sık çıkan ifadeler:
 - **Mutlak ifadelere dikkat:** "her zaman", "hiçbir zaman", "yalnızca", "tüm" geçen bir ifade tek bir istisnayla çöker mi?
 - **Evet/hayır tablosunda her satır bağımsızdır;** "hepsi evet olamaz" gibi bir kural yoktur.
 - **"En iyi" cevabı seç.** Birden çok şık çalışabilir; kısıtı en iyi karşılayanı al. Örneğin VM de web uygulaması çalıştırır, ama soru "OS yönetmeden" diyorsa cevap App Service.
-- **Çoklu seçimde kaç cevap istendiğini oku** ("iki doğru cevap seçin").
+- **Çoklu seçimde kaç cevap istendiğini oku** ("Which two…?"). "Each correct answer presents a complete solution" her şıkkın tek başına yeterli olduğunu, "part of the solution" şıkların birlikte çözüm olduğunu söyler.
+- **Yes/No ve sürükle-bırakta her satır ayrı puandır** ("Each correct selection is worth one point"). Emin olmadığın tek satır yüzünden soruyu bırakma, kısmi puan al.
+- **Senaryo serisinde ("Does this meet the goal?") geri dönülmez.** Her "Solution" bağımsız değerlendirilir; aynı hedefe birden çok doğru çözüm olabilir, hiç olmayabilir de.
+- **Zamanını konu ağırlığına göre böl:** [öncelik haritasındaki](#hangi-konudan-kaç-soru-çıkar) 🔥🔥🔥 konular sınavın kabaca üçte ikisidir.
 - **Hiçbir soruyu boş bırakma;** yanlış cevaba ceza yok. 60 saniyeyi aşan soruyu işaretle ve geç; ikinci geçişe sürenin en az %15'ini bırak.
 - **Sınavda sorulmayanlar:** komut sözdizimi ezberi, fiyat rakamları, hesaplama ağırlıklı sorular, portal ekranlarının yeri.
 

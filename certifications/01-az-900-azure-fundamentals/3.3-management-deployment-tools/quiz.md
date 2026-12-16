@@ -4,17 +4,17 @@
 
 > Teori: [README.md](README.md) · Sınav alanı: *Describe Azure management and governance* (%30-35) · 21 soru
 >
-> Sorular **özgündür** ve sınav formatındadır (tek seçim, çoklu seçim, evet/hayır, eşleştirme, senaryo); gerçek sınav soruları gizlilik sözleşmesi (NDA) kapsamındadır ve burada kullanılmaz. Hedef: **≥ 17/21**.
-
-> 💡 Soruları çözdükten sonra alttaki **Cevap** butonuna tıklayarak gerekçeli çözümü inceleyebilirsiniz. Hedef: ≥ %80 başarı.
+> Sorular gerçek sınavdaki gibi **İngilizce**dir ve Microsoft'un resmî soru tiplerini kullanır: multiple choice, multiple answer, Yes/No, hot area (cümle tamamlama), drag and drop (eşleştirme). Gerçek sınav soruları NDA kapsamında olduğu için kullanılmadı; sorular özgündür, kalıp ve ifadeler resmî Practice Assessment'la aynı tarzdadır. Önce cevabını ver, sonra `<details>` içindeki Türkçe gerekçeyi oku. Hedef: **≥ 17/21**.
 
 ---
 
 #### Soru 1: Tek seçim
-Bir şirket, geliştirme, test ve üretim ortamlarının **aynı şekilde ve tekrar tekrar tutarlı** kurulmasını, altyapı tanımlarının da git'te sürümlenmesini istiyor. Hangisini kullanmalıdır?
+Your company wants its development, test, and production environments to be deployed **identically and consistently every time**, and wants the infrastructure definitions to be versioned in Git.
 
-- A) Azure portal
-- B) ARM template'leri (infrastructure as code)
+What should the company use?
+
+- A) The Azure portal
+- B) Azure Resource Manager (ARM) templates (infrastructure as code)
 - C) Azure Advisor
 - D) Azure Service Health
 
@@ -24,12 +24,14 @@ Bir şirket, geliştirme, test ve üretim ortamlarının **aynı şekilde ve tek
 </details>
 
 #### Soru 2: Tek seçim
-Bir yönetici, kendi bilgisayarına hiçbir araç kuramıyor ve **tarayıcıdan**, kimliği zaten doğrulanmış bir komut satırıyla Azure kaynaklarını yönetmek istiyor. Hangisini kullanmalıdır?
+An administrator cannot install any tools on their computer. The administrator wants to manage Azure resources **from a browser** by using a command line that is already authenticated.
+
+What should the administrator use?
 
 - A) Azure Cloud Shell
 - B) Azure Arc
-- C) Azure Resource Manager template
-- D) Azure mobile app
+- C) An Azure Resource Manager template
+- D) The Azure mobile app
 
 <details><summary>Cevap</summary>
 
@@ -37,20 +39,23 @@ Bir yönetici, kendi bilgisayarına hiçbir araç kuramıyor ve **tarayıcıdan*
 </details>
 
 #### Soru 3: Evet / Hayır
+For each of the following statements, select **Yes** if the statement is true. Otherwise, select **No**.
 
-| İfade | Evet | Hayır |
-|---|---|---|
-| a) Azure Cloud Shell hem Bash hem de PowerShell deneyimi sunar. | ☐ | ☐ |
-| b) Azure CLI yalnızca Linux işletim sisteminde çalışır. | ☐ | ☐ |
-| c) Azure CLI ve Azure PowerShell ile büyük ölçüde aynı yönetim işleri yapılabilir. | ☐ | ☐ |
+NOTE: Each correct selection is worth one point.
+
+- a) Azure Cloud Shell provides both a Bash experience and a PowerShell experience. — Yes: ☐ · No: ☐
+- b) The Azure CLI runs only on the Linux operating system. — Yes: ☐ · No: ☐
+- c) You can perform largely the same management tasks by using the Azure CLI and Azure PowerShell. — Yes: ☐ · No: ☐
 
 <details><summary>Cevap</summary>
 
-**a) Evet · b) Hayır · c) Evet.** Azure CLI Windows, macOS ve Linux'ta çalışır; iki araç aynı yetenekleri farklı sözdizimiyle sunar.
+**a) Yes · b) No · c) Yes.** Azure CLI Windows, macOS ve Linux'ta çalışır; iki araç aynı yetenekleri farklı sözdizimiyle sunar.
 </details>
 
 #### Soru 4: Tek seçim
-Bir şirketin kendi datacenter'ında ve başka bir bulut sağlayıcısında çalışan sunucuları var. Şirket bu sunuculara **Azure Policy** uygulamak ve onları Azure portalında envanter olarak görmek istiyor. Hangi hizmeti kullanmalıdır?
+Your company has servers that run in its own datacenter and in another cloud provider. The company wants to apply **Azure Policy** to these servers and view them as inventory in the Azure portal.
+
+Which service should the company use?
 
 - A) Azure Migrate
 - B) Azure Arc
@@ -63,10 +68,10 @@ Bir şirketin kendi datacenter'ında ve başka bir bulut sağlayıcısında çal
 </details>
 
 #### Soru 5: Tek seçim
-Azure portal, Azure CLI, Azure PowerShell ve REST API'den gelen tüm kaynak yönetimi isteklerinin geçtiği, kimlik doğrulama ve yetkilendirmeyi uygulayan katman hangisidir?
+Which component receives all the resource management requests from the Azure portal, the Azure CLI, Azure PowerShell, and the REST API, and applies authentication and authorization?
 
 - A) Microsoft Entra ID
-- B) Azure Resource Manager
+- B) Azure Resource Manager (ARM)
 - C) Azure Monitor
 - D) Azure Policy
 
@@ -76,12 +81,12 @@ Azure portal, Azure CLI, Azure PowerShell ve REST API'den gelen tüm kaynak yön
 </details>
 
 #### Soru 6: Tek seçim
-ARM template'leri hangi biçimde yazılır?
+In which format are Azure Resource Manager (ARM) templates written?
 
 - A) YAML
 - B) XML
 - C) JSON
-- D) PowerShell betiği
+- D) A PowerShell script
 
 <details><summary>Cevap</summary>
 
@@ -89,12 +94,14 @@ ARM template'leri hangi biçimde yazılır?
 </details>
 
 #### Soru 7: Çoklu seçim (iki doğru cevap)
-Infrastructure as code (IaC) yaklaşımının **hangi ikisi** faydasıdır?
+Which **two** are benefits of infrastructure as code (IaC)? Each correct answer presents a complete solution.
 
-- A) Altyapı tanımları sürüm kontrolünde tutulup gözden geçirilebilir
-- B) Kaynakların hiçbir zaman ücretlendirilmemesini sağlar
-- C) Aynı ortam tekrar tekrar tutarlı biçimde kurulabilir
-- D) Azure portal kullanımını zorunlu hale getirir
+NOTE: Each correct selection is worth one point.
+
+- A) Infrastructure definitions can be stored in source control and reviewed.
+- B) Resources are never charged.
+- C) The same environment can be deployed repeatedly and consistently.
+- D) Using the Azure portal becomes mandatory.
 
 <details><summary>Cevap</summary>
 
@@ -102,62 +109,77 @@ Infrastructure as code (IaC) yaklaşımının **hangi ikisi** faydasıdır?
 </details>
 
 #### Soru 8: Evet / Hayır
+For each of the following statements, select **Yes** if the statement is true. Otherwise, select **No**.
 
-- a) ARM template'leri deklaratiftir: kurulacak son durumu tanımlarsınız. — Evet: ☐ · Hayır: ☐
-- b) Aynı ARM template'i aynı resource group'a ikinci kez dağıtmak, kaynakların kopyalarını oluşturur. — Evet: ☐ · Hayır: ☐
-- c) Resource Manager, şablondaki bağımsız kaynakları paralel olarak dağıtabilir. — Evet: ☐ · Hayır: ☐
+NOTE: Each correct selection is worth one point.
+
+- a) ARM templates are declarative: you define the final state that you want to deploy. — Yes: ☐ · No: ☐
+- b) Deploying the same ARM template to the same resource group a second time creates copies of the resources. — Yes: ☐ · No: ☐
+- c) Azure Resource Manager can deploy independent resources in a template in parallel. — Yes: ☐ · No: ☐
 
 <details><summary>Cevap</summary>
 
-**a) Evet · b) Hayır · c) Evet.** Şablon dağıtımı **idempotenttir**: aynı ad ve ayarlarla tekrar uygulandığında kopya oluşmaz, değişiklik yoksa hiçbir şey değişmez. ARM bağımlılıkları çözer, bağımsız kaynakları paralel dağıtır.
+**a) Yes · b) No · c) Yes.** Şablon dağıtımı **idempotenttir**: aynı ad ve ayarlarla tekrar uygulandığında kopya oluşmaz, değişiklik yoksa hiçbir şey değişmez. ARM bağımlılıkları çözer, bağımsız kaynakları paralel dağıtır.
 </details>
 
-#### Soru 9: Tek seçim
-Bir ARM template'inde web uygulaması kaynağının, App Service plan'ı oluşturulmadan **önce** kurulmaması gerekiyor. Bu sıralama şablonda nasıl sağlanır?
+#### Soru 9: Cümle tamamlama
+Select the answer that correctly completes the sentence.
 
-- A) Kaynaklar arasındaki bağımlılığı (`dependsOn`) belirterek
-- B) Kaynakları alfabetik sıraya dizerek
-- C) Her kaynağı ayrı bir subscription'a dağıtarak
-- D) Önce Azure Policy atayarak
+> **[answer choice]** is the ARM template benefit that means you do not have to worry about the order in which interdependent resources are deployed, because Azure Resource Manager deploys them in the correct order.
+
+- A) Orchestration
+- B) Modular files
+- C) Extensibility
+- D) Repeatable results
 
 <details><summary>Cevap</summary>
 
-**A.** Şablonda kaynak bağımlılıkları `dependsOn` (veya kaynağa referans) ile belirtilir; ARM bağımlılıkları doğru sırada kurar, bağımsız kaynakları ise paralel dağıtır.
+**A.** ARM template faydaları: **declarative syntax, repeatable results, orchestration, modular files, extensibility.** *Orchestration*: ARM birbirine bağımlı kaynakları doğru sırada kurar (şablonda `dependsOn` ile belirtilir), bağımsızları paralel dağıtır. Modular files şablonları küçük parçalara bölmek, extensibility dağıtıma betik eklemek, repeatable results aynı şablonun her seferinde aynı sonucu vermesidir.
 </details>
 
 #### Soru 10: Eşleştirme
-Her ihtiyacı en uygun araçla eşleştirin: **Azure portal · Cloud Shell · ARM template · Azure Arc**
+Match the Azure tools to the correct requirements.
 
-1. Grafik arayüzle kaynakları keşfetmek ve kişisel bir dashboard oluşturmak.
-2. AWS'deki VM'lere Azure tag'leri ve politikaları uygulamak.
-3. Kurulumsuz, tarayıcıdan `az` komutları çalıştırmak.
-4. 50 müşteri ortamını aynı tanımdan kurmak.
+To answer, drag the appropriate tool from the column on the left to its requirement on the right. Each tool may be used once, more than once, or not at all.
+
+NOTE: Each correct match is worth one point.
+
+**Tools:** Azure portal · Azure Cloud Shell · ARM template · Azure Arc
+
+1. Explore resources in a graphical interface and create a personal dashboard — ☐
+2. Apply Azure tags and policies to virtual machines in AWS — ☐
+3. Run `az` commands from a browser without installing anything — ☐
+4. Deploy 50 customer environments from the same definition — ☐
 
 <details><summary>Cevap</summary>
 
-**1 → Azure portal · 2 → Azure Arc · 3 → Cloud Shell · 4 → ARM template**.
+**1 → Azure portal · 2 → Azure Arc · 3 → Azure Cloud Shell · 4 → ARM template**.
 </details>
 
 #### Soru 11: Tek seçim
-Bir mühendis, bir ARM şablonunu dağıtmadan **önce**, mevcut ortamda hangi kaynakların oluşturulacağını, değiştirileceğini veya silineceğini görmek istiyor. Ne kullanmalıdır?
+Before deploying an ARM template, an engineer wants to see which resources in the existing environment will be created, modified, or deleted.
+
+What should the engineer use?
 
 - A) Export template
-- B) What-if işlemi
+- B) The what-if operation
 - C) Azure Advisor
-- D) Resource lock
+- D) A resource lock
 
 <details><summary>Cevap</summary>
 
 **B.** `az deployment group what-if`, dağıtımın etkisini (Create / Modify / NoChange / Delete) önceden gösterir. Export template (A) mevcut durumun şablonunu verir.
 </details>
 
-#### Soru 12: Senaryo
-Bir yönetici portalda bir web uygulamasını elle oluşturdu ve aynı yapılandırmayı otomasyona dönüştürmek için bir **başlangıç şablonu** istiyor. En hızlı yol hangisidir?
+#### Soru 12: Tek seçim
+An administrator created a web app manually in the Azure portal and wants a **starting template** to turn the same configuration into automation.
 
-- A) Kaynağı silip yeniden oluşturmak
-- B) Resource group'un veya kaynağın **Export template** seçeneğiyle mevcut durumun ARM şablonunu almak
-- C) Azure Service Health'ten rapor indirmek
-- D) Azure Arc'a bağlamak
+What is the fastest way to achieve this?
+
+- A) Delete the resource and re-create it.
+- B) Use the **Export template** option of the resource group or resource to get an ARM template of the current state.
+- C) Download a report from Azure Service Health.
+- D) Connect the resource to Azure Arc.
 
 <details><summary>Cevap</summary>
 
@@ -165,25 +187,28 @@ Bir yönetici portalda bir web uygulamasını elle oluşturdu ve aynı yapıland
 </details>
 
 #### Soru 13: Evet / Hayır
+For each of the following statements, select **Yes** if the statement is true. Otherwise, select **No**.
 
-| İfade | Evet | Hayır |
-|---|---|---|
-| a) Azure Arc, on-prem sunucuları Azure datacenter'larına taşır. | ☐ | ☐ |
-| b) Azure Arc ile Azure dışındaki Kubernetes kümeleri de yönetilebilir. | ☐ | ☐ |
-| c) Azure Arc ile bağlanan sunuculara Microsoft Defender for Cloud uygulanabilir. | ☐ | ☐ |
+NOTE: Each correct selection is worth one point.
+
+- a) Azure Arc moves on-premises servers to Azure datacenters. — Yes: ☐ · No: ☐
+- b) Azure Arc can also manage Kubernetes clusters that run outside Azure. — Yes: ☐ · No: ☐
+- c) Microsoft Defender for Cloud can be applied to servers that are connected by using Azure Arc. — Yes: ☐ · No: ☐
 
 <details><summary>Cevap</summary>
 
-**a) Hayır · b) Evet · c) Evet.** Arc kaynağı yerinde bırakır ve Azure'dan yönetilebilir kılar; taşıma Azure Migrate'in işidir (→ C1.8).
+**a) No · b) Yes · c) Yes.** Arc kaynağı yerinde bırakır ve Azure'dan yönetilebilir kılar; taşıma Azure Migrate'in işidir (→ C1.8).
 </details>
 
 #### Soru 14: Tek seçim
-Bir kullanıcı Azure CLI ile bir kaynak silmeye çalışıyor, ancak kaynakta CanNotDelete lock var. Aynı kullanıcı aynı işlemi portaldan denerse ne olur?
+A user tries to delete a resource by using the Azure CLI, but the resource has a CanNotDelete lock.
 
-- A) Portal lock'ları yok saydığı için silme başarılı olur
-- B) Silme yine reddedilir; çünkü portal da CLI da istekleri Azure Resource Manager üzerinden gönderir
-- C) Portal lock'ı otomatik olarak kaldırır
-- D) Kaynak başka bir resource group'a taşınır
+What happens if the same user tries the same operation from the Azure portal?
+
+- A) The deletion succeeds because the portal ignores locks.
+- B) The deletion is still denied, because both the portal and the CLI send requests through Azure Resource Manager.
+- C) The portal removes the lock automatically.
+- D) The resource is moved to another resource group.
 
 <details><summary>Cevap</summary>
 
@@ -191,25 +216,29 @@ Bir kullanıcı Azure CLI ile bir kaynak silmeye çalışıyor, ancak kaynakta C
 </details>
 
 #### Soru 15: Tek seçim
-Cloud Shell'i **storage account bağlamadan** (ephemeral session) kullanan bir kullanıcı için hangisi doğrudur?
+A user runs Azure Cloud Shell **without mounting a storage account** (an ephemeral session).
 
-- A) Oturumda oluşturulan dosyalar oturum kapandığında silinir
-- B) Cloud Shell hiç açılmaz
-- C) Azure CLI kullanılamaz, yalnızca PowerShell çalışır
-- D) Dosyalar otomatik olarak OneDrive'a yedeklenir
+Which statement is true?
+
+- A) Files created during the session are deleted when the session ends.
+- B) Cloud Shell does not open at all.
+- C) The Azure CLI cannot be used; only PowerShell works.
+- D) Files are automatically backed up to OneDrive.
 
 <details><summary>Cevap</summary>
 
 **A.** Ephemeral oturumda dosyalar kalıcı değildir; kalıcılık için bir storage account (Azure Files paylaşımı) bağlanmalıdır. Her iki kabuk da çalışır.
 </details>
 
-#### Soru 16: Senaryo
-Bir şirketin mevcut süreci: bir mühendis her yeni ortam için 40 adımlık bir belgeyi takip ederek portalda tıklıyor; ortamlar arasında farklar ve hatalar oluşuyor. Hangi değişiklik bu sorunu **en iyi** çözer?
+#### Soru 16: Tek seçim
+Your company's current process requires an engineer to follow a 40-step document and click through the Azure portal for each new environment. This causes differences and errors between environments.
 
-- A) Daha deneyimli bir mühendis görevlendirmek
-- B) Ortamı ARM template ile tanımlayıp her ortamı aynı şablondan dağıtmak
-- C) Her ortama ReadOnly lock uygulamak
-- D) Azure Advisor önerilerini haftalık incelemek
+Which change will **best** solve this problem?
+
+- A) Assign a more experienced engineer.
+- B) Define the environment by using an ARM template and deploy every environment from the same template.
+- C) Apply a ReadOnly lock to each environment.
+- D) Review Azure Advisor recommendations weekly.
 
 <details><summary>Cevap</summary>
 
@@ -217,12 +246,12 @@ Bir şirketin mevcut süreci: bir mühendis her yeni ortam için 40 adımlık bi
 </details>
 
 #### Soru 17: Tek seçim
-Aşağıdakilerden hangisi **Azure Resource Manager (ARM)** ile **ARM template** arasındaki farkı doğru anlatır?
+Which statement correctly describes the difference between **Azure Resource Manager (ARM)** and an **ARM template**?
 
-- A) ARM bir JSON dosyasıdır; ARM template ise bir servistir
-- B) ARM, portal/CLI/PowerShell/API'den gelen tüm istekleri işleyen yönetim ve dağıtım servisidir; ARM template ise ARM'a verilen, kaynakları tanımlayan JSON dosyasıdır
-- C) İkisi de aynı şeyin farklı adlarıdır
-- D) ARM yalnızca portalda, ARM template yalnızca CLI'da kullanılır
+- A) ARM is a JSON file, and an ARM template is a service.
+- B) ARM is the deployment and management service that processes all requests from the portal, CLI, PowerShell, and APIs, and an ARM template is a JSON file, passed to ARM, that defines resources.
+- C) They are different names for the same thing.
+- D) ARM is used only in the portal, and ARM templates are used only in the CLI.
 
 <details><summary>Cevap</summary>
 
@@ -230,12 +259,17 @@ Aşağıdakilerden hangisi **Azure Resource Manager (ARM)** ile **ARM template**
 </details>
 
 #### Soru 18: Tek seçim
-Bir yönetici şu iki komutu karşılaştırıyor: `az group create --name rg-demo --location westeurope` ve `New-AzResourceGroup -Name rg-demo -Location westeurope`. Hangi ifade doğrudur?
+An administrator compares the following two commands:
 
-- A) İlki Azure PowerShell cmdlet'i, ikincisi Azure CLI komutudur
-- B) İlki Azure CLI (`az`) komutu, ikincisi Azure PowerShell **cmdlet**'idir; ikisi de aynı işi yapar ve Azure Resource Manager'dan geçer
-- C) İkisi yalnızca Windows'ta çalışır
-- D) İkincisi yalnızca portaldan çalıştırılabilir
+- `az group create --name rg-demo --location westeurope`
+- `New-AzResourceGroup -Name rg-demo -Location westeurope`
+
+Which statement is true?
+
+- A) The first is an Azure PowerShell cmdlet, and the second is an Azure CLI command.
+- B) The first is an Azure CLI (`az`) command, and the second is an Azure PowerShell **cmdlet**; both perform the same task through Azure Resource Manager.
+- C) Both commands run only on Windows.
+- D) The second command can be run only from the portal.
 
 <details><summary>Cevap</summary>
 
@@ -243,36 +277,45 @@ Bir yönetici şu iki komutu karşılaştırıyor: `az group create --name rg-de
 </details>
 
 #### Soru 19: Eşleştirme
-Her yaklaşımı tanımıyla eşleştirin: **İmperatif · Deklaratif**
+Match the approaches to the correct descriptions.
 
-1. "Önce resource group'u oluştur, sonra storage account'u, sonra web app'i" diye adım adım komut yazmak
-2. "Bu resource group'ta şu storage account ve şu web app bulunsun" diye son durumu tanımlamak
-3. Aynı tanım ikinci kez uygulandığında, değişiklik yoksa hiçbir şeyin değişmemesi (idempotent)
-4. `az` komutlarından oluşan bir Bash betiği
+To answer, drag the appropriate approach from the column on the left to its description on the right. Each approach may be used once, more than once, or not at all.
+
+NOTE: Each correct match is worth one point.
+
+**Approaches:** Imperative · Declarative
+
+1. Writing step-by-step commands: "First create the resource group, then the storage account, and then the web app." — ☐
+2. Defining the final state: "This resource group must contain this storage account and this web app." — ☐
+3. When the same definition is applied a second time and nothing has changed, nothing is modified (idempotent). — ☐
+4. A Bash script that consists of `az` commands — ☐
 
 <details><summary>Cevap</summary>
 
-**1 → İmperatif · 2 → Deklaratif · 3 → Deklaratif** (ARM template) · **4 → İmperatif.**
+**1 → Imperative · 2 → Declarative · 3 → Declarative** (ARM template) · **4 → Imperative.**
 </details>
 
 #### Soru 20: Evet / Hayır
+For each of the following statements, select **Yes** if the statement is true. Otherwise, select **No**.
 
-- a) Azure Cloud Shell hem Bash hem PowerShell deneyimi sunar. — Evet: ☐ · Hayır: ☐
-- b) Azure Arc, Kubernetes kümelerini ve başka bulut sağlayıcılarındaki sunucuları Azure'dan yönetmeyi sağlar. — Evet: ☐ · Hayır: ☐
-- c) Bir ARM template yalnızca resource group kapsamına dağıtılabilir; subscription veya management group kapsamına dağıtılamaz. — Evet: ☐ · Hayır: ☐
+NOTE: Each correct selection is worth one point.
+
+- a) Azure Cloud Shell provides both a Bash experience and a PowerShell experience. — Yes: ☐ · No: ☐
+- b) Azure Arc lets you manage Kubernetes clusters and servers in other cloud providers from Azure. — Yes: ☐ · No: ☐
+- c) An ARM template can be deployed only at the resource group scope, not at the subscription or management group scope. — Yes: ☐ · No: ☐
 
 <details><summary>Cevap</summary>
 
-**a) Evet · b) Evet · c) Hayır.** Şablonlar resource group, **subscription**, **management group** veya tenant kapsamına dağıtılabilir (deployment scopes); resource group en yaygın olanıdır.
+**a) Yes · b) Yes · c) No.** Şablonlar resource group, **subscription**, **management group** veya tenant kapsamına dağıtılabilir (deployment scopes); resource group en yaygın olanıdır.
 </details>
 
 #### Soru 21: Tek seçim
-Azure portal'ın **en uygun** olduğu iş aşağıdakilerden hangisidir?
+For which task is the Azure portal the **most** appropriate tool?
 
-- A) Aynı 50 ortamı her seferinde birebir aynı ve sürüm kontrollü şekilde kurmak
-- B) Kaynakları web tabanlı grafik arayüzle keşfetmek, yapılandırmak, dağıtmak ve izlemek
-- C) Kurum içi sunuculara Azure Policy uygulamak
-- D) Kaynak bağımlılıklarını şablonla tanımlamak
+- A) Deploying the same 50 environments identically every time, with version control
+- B) Exploring, configuring, deploying, and monitoring resources by using a web-based graphical interface
+- C) Applying Azure Policy to on-premises servers
+- D) Defining resource dependencies by using a template
 
 <details><summary>Cevap</summary>
 

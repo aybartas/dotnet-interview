@@ -4,19 +4,19 @@
 
 > Teori: [README.md](README.md) · Sınav alanı: *Describe cloud concepts* (%25-30) · 20 soru
 >
-> Sorular **özgündür** ve sınav formatındadır; gerçek sınav soruları gizlilik sözleşmesi (NDA) kapsamındadır ve burada kullanılmaz. Hedef: **≥ 16/20**.
-
-> 💡 Soruları çözdükten sonra alttaki **Cevap** butonuna tıklayarak gerekçeli çözümü inceleyebilirsiniz. Hedef: ≥ %80 başarı.
+> Sorular gerçek sınavdaki gibi **İngilizce**dir ve Microsoft'un resmî soru tiplerini kullanır: multiple choice, multiple answer, Yes/No, hot area (cümle tamamlama), drag and drop (eşleştirme). Gerçek sınav soruları NDA kapsamında olduğu için kullanılmadı; sorular özgündür, kalıp ve ifadeler resmî Practice Assessment'la aynı tarzdadır. Önce cevabını ver, sonra `<details>` içindeki Türkçe gerekçeyi oku. Hedef: **≥ 16/20**.
 
 ---
 
 #### Soru 1: Tek seçim
-Bir şirket, kurum içindeki bir uygulamayı **hiçbir kod değişikliği yapmadan** ve işletim sistemi üzerinde tam kontrolü koruyarak buluta taşımak istiyor. Hangi hizmet türü **en uygundur**?
+Your company plans to migrate an on-premises application to the cloud **without making any code changes**. The company must retain full control of the operating system.
 
-- A) SaaS
-- B) PaaS
-- C) IaaS
-- D) Serverless
+Which cloud service type should you recommend?
+
+- A) Software as a service (SaaS)
+- B) Platform as a service (PaaS)
+- C) Infrastructure as a service (IaaS)
+- D) Serverless computing
 
 <details><summary>Cevap</summary>
 
@@ -24,13 +24,19 @@ Bir şirket, kurum içindeki bir uygulamayı **hiçbir kod değişikliği yapmad
 </details>
 
 #### Soru 2: Eşleştirme
-Her ürünü hizmet türüyle eşleştirin: **IaaS · PaaS · SaaS**
+Match the products to the correct cloud service types.
 
-1. Azure Virtual Machines
-2. Azure SQL Database
-3. Microsoft 365
-4. Azure App Service
-5. Dynamics 365
+To answer, drag the appropriate cloud service type from the column on the left to its product on the right. Each cloud service type may be used once, more than once, or not at all.
+
+NOTE: Each correct match is worth one point.
+
+**Cloud service types:** IaaS · PaaS · SaaS
+
+1. Azure Virtual Machines — ☐
+2. Azure SQL Database — ☐
+3. Microsoft 365 — ☐
+4. Azure App Service — ☐
+5. Dynamics 365 — ☐
 
 <details><summary>Cevap</summary>
 
@@ -38,11 +44,13 @@ Her ürünü hizmet türüyle eşleştirin: **IaaS · PaaS · SaaS**
 </details>
 
 #### Soru 3: Tek seçim
-Bir geliştirme ekibi web API'sini yayınlamak istiyor. Ekip işletim sistemi yaması, sunucu yapılandırması veya runtime kurulumu ile uğraşmak istemiyor; yalnızca kodlarına odaklanmak istiyor. Hangi hizmet türü **en uygundur**?
+A development team plans to publish a web API. The team does not want to patch operating systems, configure servers, or install runtimes. The team wants to focus only on its code.
 
-- A) IaaS
-- B) PaaS
-- C) SaaS
+Which cloud service type should the team use?
+
+- A) Infrastructure as a service (IaaS)
+- B) Platform as a service (PaaS)
+- C) Software as a service (SaaS)
 - D) On-premises
 
 <details><summary>Cevap</summary>
@@ -51,25 +59,28 @@ Bir geliştirme ekibi web API'sini yayınlamak istiyor. Ekip işletim sistemi ya
 </details>
 
 #### Soru 4: Evet / Hayır
+For each of the following statements, select **Yes** if the statement is true. Otherwise, select **No**.
 
-| İfade | Evet | Hayır |
-|---|---|---|
-| a) PaaS'ta işletim sistemi güncellemeleri müşterinin sorumluluğundadır. | ☐ | ☐ |
-| b) IaaS, üç hizmet türü arasında müşteriye en fazla kontrolü verir. | ☐ | ☐ |
-| c) SaaS'ta müşteri, uygulamanın yeni sürümlerini kendisi kurmak zorundadır. | ☐ | ☐ |
+NOTE: Each correct selection is worth one point.
+
+- a) With PaaS, operating system updates are the responsibility of the customer. — Yes: ☐ · No: ☐
+- b) Of the three cloud service types, IaaS gives the customer the most control. — Yes: ☐ · No: ☐
+- c) With SaaS, the customer must install new versions of the application. — Yes: ☐ · No: ☐
 
 <details><summary>Cevap</summary>
 
-**a) Hayır · b) Evet · c) Hayır.** PaaS'ta OS Microsoft'ta; IaaS en fazla kontrolü verir; SaaS'ta uygulama güncellemeleri sağlayıcıdadır.
+**a) No · b) Yes · c) No.** PaaS'ta OS Microsoft'ta; IaaS en fazla kontrolü verir; SaaS'ta uygulama güncellemeleri sağlayıcıdadır.
 </details>
 
 #### Soru 5: Tek seçim
-Bir şirket SQL Server'ı bir Azure sanal makinesine kurup çalıştırıyor. Bu dağıtım hangi hizmet türüdür?
+A company installs and runs SQL Server on an Azure virtual machine.
 
-- A) IaaS
-- B) PaaS
-- C) SaaS
-- D) Serverless
+Which cloud service type is this deployment?
+
+- A) Infrastructure as a service (IaaS)
+- B) Platform as a service (PaaS)
+- C) Software as a service (SaaS)
+- D) Serverless computing
 
 <details><summary>Cevap</summary>
 
@@ -77,11 +88,13 @@ Bir şirket SQL Server'ı bir Azure sanal makinesine kurup çalıştırıyor. Bu
 </details>
 
 #### Soru 6: Tek seçim
-Bir kuruluş, 300 çalışanının **hemen** e-posta, takvim ve ofis uygulamalarını kullanmasını istiyor; hiçbir sunucu veya uygulama yönetmek istemiyor. Hangi hizmet türü **en uygundur**?
+An organization wants its 300 employees to use email, calendar, and office applications **immediately**. The organization does not want to manage any servers or applications.
 
-- A) IaaS
-- B) PaaS
-- C) SaaS
+Which cloud service type should the organization use?
+
+- A) Infrastructure as a service (IaaS)
+- B) Platform as a service (PaaS)
+- C) Software as a service (SaaS)
 - D) Hybrid cloud
 
 <details><summary>Cevap</summary>
@@ -90,12 +103,14 @@ Bir kuruluş, 300 çalışanının **hemen** e-posta, takvim ve ofis uygulamalar
 </details>
 
 #### Soru 7: Çoklu seçim (iki doğru cevap)
-Aşağıdakilerden **hangi ikisi** serverless bilgi işlemin niteliğidir?
+Which **two** are characteristics of serverless computing? Each correct answer presents a complete solution.
 
-- A) Müşteri, kodun çalıştığı sanal makinelerin boyutunu seçer ve yamalar
-- B) Kod, bir olay (HTTP isteği, kuyruk mesajı, dosya yükleme) ile tetiklenir
-- C) Kaynaklar yüke göre otomatik ölçeklenir ve boşta kaldığında ücret oluşmaz
-- D) Kaynaklar 7/24 ayrılmış kapasiteyle sabit ücretle çalışır
+NOTE: Each correct selection is worth one point.
+
+- A) The customer selects the size of the virtual machines that run the code and patches them.
+- B) Code is triggered by an event, such as an HTTP request, a queue message, or a file upload.
+- C) Resources scale automatically based on load, and there is no charge when the code is idle.
+- D) Resources run 24/7 on dedicated capacity for a fixed price.
 
 <details><summary>Cevap</summary>
 
@@ -103,46 +118,56 @@ Aşağıdakilerden **hangi ikisi** serverless bilgi işlemin niteliğidir?
 </details>
 
 #### Soru 8: Evet / Hayır
+For each of the following statements, select **Yes** if the statement is true. Otherwise, select **No**.
 
-| İfade | Evet | Hayır |
-|---|---|---|
-| a) Serverless'te kodun çalıştığı fiziksel sunucular yoktur. | ☐ | ☐ |
-| b) Azure Functions bir serverless bilgi işlem hizmetidir. | ☐ | ☐ |
-| c) Serverless'te genellikle yalnızca kodun çalıştığı süre/çağrı kadar ücret ödenir. | ☐ | ☐ |
+NOTE: Each correct selection is worth one point.
+
+- a) With serverless computing, there are no physical servers that run the code. — Yes: ☐ · No: ☐
+- b) Azure Functions is a serverless compute service. — Yes: ☐ · No: ☐
+- c) With serverless computing, you typically pay only for the executions and the time that the code runs. — Yes: ☐ · No: ☐
 
 <details><summary>Cevap</summary>
 
-**a) Hayır · b) Evet · c) Evet.** Sunucular vardır; sağlanmaları ve yönetimleri sağlayıcıdadır. Functions Azure'un serverless bilgi işlem hizmetidir; serverless'te ücret genellikle çağrı ve çalışma süresine göre ölçülür, boşta ücret yoktur.
+**a) No · b) Yes · c) Yes.** Sunucular vardır; sağlanmaları ve yönetimleri sağlayıcıdadır. Functions Azure'un serverless bilgi işlem hizmetidir; serverless'te ücret genellikle çağrı ve çalışma süresine göre ölçülür, boşta ücret yoktur.
 </details>
 
-#### Soru 9: Senaryo
-Bir uygulama, kullanıcılar bir Blob Storage hesabına fotoğraf yüklediğinde her fotoğrafın küçük bir kopyasını oluşturmalı. Yüklemeler gün içinde düzensiz geliyor, gece neredeyse hiç yok. Şirket yalnızca işlem yapıldığında ödeme yapmak istiyor. Hangi çözüm **en uygundur**?
+#### Soru 9: Tek seçim
+An application must create a thumbnail of each photo that users upload to an Azure Blob Storage account. Uploads arrive irregularly during the day, and there are almost none at night. The company wants to pay only when processing occurs.
 
-- A) 7/24 çalışan bir sanal makine
+Which solution should you recommend?
+
+- A) A virtual machine that runs 24/7
 - B) Azure Functions
 - C) Microsoft 365
-- D) Kurum içi bir sunucu
+- D) An on-premises server
 
 <details><summary>Cevap</summary>
 
 **B.** Olay (blob yükleme) ile tetiklenen, düzensiz yük ve "yalnızca çalışırken ödeme" = serverless, Azure Functions. VM (A) boşta da ücretlidir.
 </details>
 
-#### Soru 10: Sıralama
-Aşağıdaki hizmet türlerini, **müşterinin yönetim yükü en fazladan en aza** doğru sıralayın: SaaS · IaaS · PaaS
+#### Soru 10: Cümle tamamlama
+Select the answer that correctly completes the sentence.
+
+> When compared to IaaS and PaaS, SaaS **[answer choice]**.
+
+- A) requires the least management effort from the customer
+- B) gives the customer the most control over the operating system
+- C) requires the customer to patch the application
+- D) requires the customer to manage the runtime
 
 <details><summary>Cevap</summary>
 
-**IaaS → PaaS → SaaS.** Kontrol de aynı sırayla azalır.
+**A.** Müşterinin yönetim yükü en fazladan en aza: **IaaS → PaaS → SaaS.** Kontrol de aynı sırayla azalır; OS üzerinde en fazla kontrol IaaS'tadır (B). SaaS'ta uygulama yamaları ve runtime sağlayıcıdadır (C, D).
 </details>
 
 #### Soru 11: Tek seçim
-Aşağıdaki senaryolardan hangisi **en tipik** IaaS kullanım senaryosudur?
+Which scenario is the **most** typical use case for IaaS?
 
-- A) Çalışanlara hazır bir CRM uygulaması sunmak
-- B) Geliştiricilerin, gerektiğinde dakikalar içinde açıp işi bitince silebilecekleri, özel yazılım kurulu test ortamları oluşturmak
-- C) Hazır bir e-posta ve ofis paketi kiralamak
-- D) Bir web API'sini OS yönetmeden yayınlamak
+- A) Providing employees with a ready-to-use CRM application
+- B) Creating test environments with custom software that developers can deploy in minutes and delete when they are finished
+- C) Subscribing to a ready-to-use email and office suite
+- D) Publishing a web API without managing an operating system
 
 <details><summary>Cevap</summary>
 
@@ -150,12 +175,14 @@ Aşağıdaki senaryolardan hangisi **en tipik** IaaS kullanım senaryosudur?
 </details>
 
 #### Soru 12: Tek seçim
-Bir şirket, olay olduğunda çalışan küçük bir kod parçasını **sunucu yönetmeden** ve yalnızca kod çalıştığı süre için ödeme yaparak çalıştırmak istiyor. Hangisini seçmelidir ve bu hangi hizmet türüdür?
+A company wants to run a small piece of code when an event occurs. The company does **not** want to manage servers and wants to pay only for the time that the code runs.
 
-- A) Azure Virtual Machines — IaaS
-- B) Azure Functions — serverless (PaaS)
-- C) Microsoft 365 — SaaS
-- D) Şirket içi sunucu — on-premises
+Which option meets these requirements?
+
+- A) Azure Virtual Machines (IaaS)
+- B) Azure Functions (serverless)
+- C) Microsoft 365 (SaaS)
+- D) An on-premises server
 
 <details><summary>Cevap</summary>
 
@@ -163,11 +190,13 @@ Bir şirket, olay olduğunda çalışan küçük bir kod parçasını **sunucu y
 </details>
 
 #### Soru 13: Cümle tamamlama
-"\_\_\_\_\_\_\_\_\_\_ modelinde bulut sağlayıcısı donanımı, işletim sistemini ve runtime'ı yönetir; müşteri ise uygulamasını ve verisini yönetir."
+Select the answer that correctly completes the sentence.
 
-- A) IaaS
-- B) PaaS
-- C) SaaS
+> With **[answer choice]**, the cloud provider manages the hardware, the operating system, and the runtime, and the customer manages the application and its data.
+
+- A) Infrastructure as a service (IaaS)
+- B) Platform as a service (PaaS)
+- C) Software as a service (SaaS)
 - D) On-premises
 
 <details><summary>Cevap</summary>
@@ -175,8 +204,15 @@ Bir şirket, olay olduğunda çalışan küçük bir kod parçasını **sunucu y
 **B.** PaaS'ın tanımı: platform (OS, runtime, ara katman) sağlayıcıda, uygulama ve veri müşteride.
 </details>
 
-#### Soru 14: Senaryo
-Bir yazılım ekibi kendi geliştirdiği uygulamayı çalıştıracak ve **en az yönetim yükünü** istiyor. Şıklarda şunlar var: (A) Azure Virtual Machines, (B) Azure App Service, (C) Microsoft 365, (D) kendi datacenter'ları. Hangisini seçmelidir?
+#### Soru 14: Tek seçim
+A software team will run an application that it developed. The team wants to **minimize administrative effort**.
+
+Which service should the team use?
+
+- A) Azure Virtual Machines
+- B) Azure App Service
+- C) Microsoft 365
+- D) Servers in the team's own datacenter
 
 <details><summary>Cevap</summary>
 
@@ -184,23 +220,32 @@ Bir yazılım ekibi kendi geliştirdiği uygulamayı çalıştıracak ve **en az
 </details>
 
 #### Soru 15: Evet / Hayır
+For each of the following statements, select **Yes** if the statement is true. Otherwise, select **No**.
 
-- a) Bir iş yükü önce lift-and-shift ile IaaS'a taşınıp sonra PaaS'a dönüştürülebilir. — Evet: ☐ · Hayır: ☐
-- b) SaaS'ta, kullanıcı hesaplarının ve erişim izinlerinin yönetimi sağlayıcının sorumluluğundadır. — Evet: ☐ · Hayır: ☐
-- c) Çok yüksek ve sürekli yükte, 7/24 açık bir kaynak serverless'ten daha ekonomik olabilir. — Evet: ☐ · Hayır: ☐
+NOTE: Each correct selection is worth one point.
+
+- a) A workload can first be migrated to IaaS by using lift-and-shift, and later be refactored to PaaS. — Yes: ☐ · No: ☐
+- b) With SaaS, managing user accounts and access permissions is the responsibility of the provider. — Yes: ☐ · No: ☐
+- c) For a very high and constant workload, a resource that runs 24/7 can be more cost-effective than serverless computing. — Yes: ☐ · No: ☐
 
 <details><summary>Cevap</summary>
 
-**a) Evet · b) Hayır · c) Evet.** Kademeli taşıma (önce rehost, sonra refactor) yaygın bir stratejidir. Hesaplar ve kimlikler her modelde müşteridedir (→ C1.1). Serverless düşük/düzensiz yükte ucuzdur; sürekli yüksek yükte çağrı + GB-saniye toplamı sabit bir plandan fazla olabilir.
+**a) Yes · b) No · c) Yes.** Kademeli taşıma (önce rehost, sonra refactor) yaygın bir stratejidir. Hesaplar ve kimlikler her modelde müşteridedir (→ C1.1). Serverless düşük/düzensiz yükte ucuzdur; sürekli yüksek yükte çağrı + GB-saniye toplamı sabit bir plandan fazla olabilir.
 </details>
 
 #### Soru 16: Eşleştirme
-Her senaryoyu en uygun hizmet türüyle eşleştirin: **IaaS · PaaS · SaaS**
+Match the cloud service types to the correct scenarios.
 
-1. Bir ekip, kendi yazdığı web API'sini işletim sistemi yönetmeden yayınlamak istiyor.
-2. Bir şirket, özel bir sürücü gerektiren eski bir uygulamayı değiştirmeden taşımak istiyor.
-3. Çalışanlara hazır bir e-posta ve takvim uygulaması sunulacak.
-4. Geliştiriciler dakikalar içinde açıp işi bitince silecekleri özel yapılandırmalı test sunucularına ihtiyaç duyuyor.
+To answer, drag the appropriate cloud service type from the column on the left to its scenario on the right. Each cloud service type may be used once, more than once, or not at all.
+
+NOTE: Each correct match is worth one point.
+
+**Cloud service types:** IaaS · PaaS · SaaS
+
+1. A team wants to publish its own web API without managing an operating system. — ☐
+2. A company wants to migrate a legacy application that requires a custom driver without changing it. — ☐
+3. Employees will be provided with a ready-to-use email and calendar application. — ☐
+4. Developers need custom-configured test servers that they can deploy in minutes and delete when they are finished. — ☐
 
 <details><summary>Cevap</summary>
 
@@ -208,12 +253,14 @@ Her senaryoyu en uygun hizmet türüyle eşleştirin: **IaaS · PaaS · SaaS**
 </details>
 
 #### Soru 17: Tek seçim
-Bir uygulama **Azure App Service** üzerinde çalışıyor. Aşağıdakilerden hangisi **müşterinin** sorumluluğunda kalır?
+An application runs in **Azure App Service**.
 
-- A) App Service'in çalıştığı sunucuların işletim sistemi yamaları
-- B) Uygulamanın kodu ve uygulamanın sakladığı veri
-- C) Fiziksel sunucuların donanım arızaları
-- D) Runtime'ın (ör. .NET) platform düzeyindeki kurulumu ve bakımı
+Which of the following remains the responsibility of the **customer**?
+
+- A) Patching the operating systems of the servers that run App Service
+- B) The application code and the data that the application stores
+- C) Hardware failures of the physical servers
+- D) Installing and maintaining the runtime (such as .NET) at the platform level
 
 <details><summary>Cevap</summary>
 
@@ -221,36 +268,41 @@ Bir uygulama **Azure App Service** üzerinde çalışıyor. Aşağıdakilerden h
 </details>
 
 #### Soru 18: Evet / Hayır
+For each of the following statements, select **Yes** if the statement is true. Otherwise, select **No**.
 
-- a) Azure Virtual Machines, müşteriye işletim sistemi üzerinde tam kontrol veren bir IaaS hizmetidir. — Evet: ☐ · Hayır: ☐
-- b) Microsoft 365 kullanan bir şirket, kullanıcı hesaplarının ve verinin güvenliğinden sorumlu değildir. — Evet: ☐ · Hayır: ☐
-- c) Serverless bir fonksiyon çalışmıyorken genellikle compute ücreti doğmaz. — Evet: ☐ · Hayır: ☐
+NOTE: Each correct selection is worth one point.
+
+- a) Azure Virtual Machines is an IaaS offering that gives the customer full control of the operating system. — Yes: ☐ · No: ☐
+- b) A company that uses Microsoft 365 is not responsible for the security of its user accounts and data. — Yes: ☐ · No: ☐
+- c) A serverless function typically incurs no compute charges when it is not running. — Yes: ☐ · No: ☐
 
 <details><summary>Cevap</summary>
 
-**a) Evet · b) Hayır · c) Evet.** SaaS'ta bile hesaplar, kimlikler ve veri müşteride kalır (→ C1.1). Serverless'te ücret çağrı ve çalışma süresine göredir; boşta ücret yoktur.
+**a) Yes · b) No · c) Yes.** SaaS'ta bile hesaplar, kimlikler ve veri müşteride kalır (→ C1.1). Serverless'te ücret çağrı ve çalışma süresine göredir; boşta ücret yoktur.
 </details>
 
 #### Soru 19: Tek seçim
-Aşağıdakilerden hangisi **PaaS**'ın IaaS'a göre bir **dezavantajıdır**?
+Which of the following is a **disadvantage** of PaaS when compared to IaaS?
 
-- A) İşletim sistemi yamalarının müşteri tarafından yapılması gerekir
-- B) Platformun desteklemediği özel bir bileşen veya işletim sistemi ayarı kurulamaz
-- C) Uygulama ölçeklenemez
-- D) Fiziksel sunucuları müşteri satın almak zorundadır
+- A) The customer must apply operating system patches.
+- B) You cannot install a custom component or change an operating system setting that the platform does not support.
+- C) The application cannot be scaled.
+- D) The customer must purchase the physical servers.
 
 <details><summary>Cevap</summary>
 
 **B.** PaaS daha az yönetim yükü getirir ama **daha az kontrol** demektir: OS'a erişim yoktur, platformun izin vermediği bileşen kurulamaz. A IaaS'ın yüküdür; PaaS yerleşik ölçekleme sunar (C yanlış); fiziksel sunucular hiçbir bulut modelinde müşteride değildir (D yanlış).
 </details>
 
-#### Soru 20: Senaryo
-Bir ekip; olay tetiklemeli kısa bir kodu **sunucu sağlamadan**, yük artınca **otomatik ölçeklenen** ve **yalnızca çalıştığı süre için ücretlenen** bir hizmette çalıştırmak istiyor. Bu nitelikler hangi modeli tanımlar ve Azure'daki örneği nedir?
+#### Soru 20: Tek seçim
+A team wants to run short, event-triggered code. The service must **not require provisioning servers**, must **scale automatically** when the load increases, and must **charge only for the time that the code runs**.
+
+Which model and Azure service meet these requirements?
 
 - A) IaaS — Azure Virtual Machines
 - B) Serverless — Azure Functions
 - C) SaaS — Microsoft 365
-- D) Private cloud — kurum içi sunucu
+- D) Private cloud — an on-premises server
 
 <details><summary>Cevap</summary>
 

@@ -4,19 +4,19 @@
 
 > Teori: [README.md](README.md) · Sınav alanı: *Describe Azure architecture and services* (%35-40) · 24 soru
 >
-> Sorular **özgündür** ve sınav formatındadır (tek seçim, çoklu seçim, evet/hayır, eşleştirme, senaryo); gerçek sınav soruları gizlilik sözleşmesi (NDA) kapsamındadır ve burada kullanılmaz. Hedef: **≥ 20/24**.
-
-> 💡 Soruları çözdükten sonra alttaki **Cevap** butonuna tıklayarak gerekçeli çözümü inceleyebilirsiniz. Hedef: ≥ %80 başarı.
+> Sorular gerçek sınavdaki gibi **İngilizce**dir ve Microsoft'un resmî soru tiplerini kullanır: multiple choice, multiple answer, Yes/No, hot area (cümle tamamlama), drag and drop (eşleştirme). Gerçek sınav soruları NDA kapsamında olduğu için kullanılmadı; sorular özgündür, kalıp ve ifadeler resmî Practice Assessment'la aynı tarzdadır. Önce cevabını ver, sonra `<details>` içindeki Türkçe gerekçeyi oku. Hedef: **≥ 20/24**.
 
 ---
 
 #### Soru 1: Tek seçim
-Bir uygulama kullanıcıların yüklediği fotoğraf ve videoları saklayacak. Hangi Azure Storage servisi **en uygundur**?
+An application will store photos and videos that users upload.
+
+Which Azure Storage service should you use?
 
 - A) Azure Files
-- B) Blob Storage
-- C) Queue Storage
-- D) Table Storage
+- B) Azure Blob Storage
+- C) Azure Queue Storage
+- D) Azure Table Storage
 
 <details><summary>Cevap</summary>
 
@@ -24,12 +24,14 @@ Bir uygulama kullanıcıların yüklediği fotoğraf ve videoları saklayacak. H
 </details>
 
 #### Soru 2: Tek seçim
-Bir şirket, birden çok Windows ve Linux VM'in **SMB protokolüyle aynı anda bağlanabileceği** yönetilen bir dosya paylaşımına ihtiyaç duyuyor. Hangi servisi kullanmalıdır?
+Your company needs a managed file share that multiple Windows and Linux virtual machines can **mount at the same time by using the SMB protocol**.
+
+Which service should the company use?
 
 - A) Azure Files
-- B) Blob Storage
-- C) Azure Managed Disks
-- D) Queue Storage
+- B) Azure Blob Storage
+- C) Azure managed disks
+- D) Azure Queue Storage
 
 <details><summary>Cevap</summary>
 
@@ -37,13 +39,19 @@ Bir şirket, birden çok Windows ve Linux VM'in **SMB protokolüyle aynı anda b
 </details>
 
 #### Soru 3: Eşleştirme
-Her ihtiyacı storage servisiyle eşleştirin: **Blob · Files · Queue · Table · Disks**
+Match the Azure Storage services to the correct requirements.
 
-1. VM'in işletim sistemi diski
-2. Siparişleri işleyen arka plan servisine iş öğeleri iletmek
-3. Şemasız, anahtar-değer biçiminde cihaz meta verisi
-4. Log ve yedek dosyalarını saklamak
-5. Ağ sürücüsü olarak bağlanan paylaşılan klasör
+To answer, drag the appropriate service from the column on the left to its requirement on the right. Each service may be used once, more than once, or not at all.
+
+NOTE: Each correct match is worth one point.
+
+**Services:** Azure Blob Storage · Azure Files · Azure Queue Storage · Azure Table Storage · Azure Disk Storage
+
+1. The operating system disk of a virtual machine — ☐
+2. Passing work items to a background service that processes orders — ☐
+3. Schemaless device metadata in a key-value format — ☐
+4. Storing log files and backup files — ☐
+5. A shared folder that is mounted as a network drive — ☐
 
 <details><summary>Cevap</summary>
 
@@ -51,38 +59,42 @@ Her ihtiyacı storage servisiyle eşleştirin: **Blob · Files · Queue · Table
 </details>
 
 #### Soru 4: Tek seçim
-Aşağıdaki redundancy seçeneklerinden hangisi verinin **üç kopyasını tek bir datacenter** içinde tutar?
+Which redundancy option keeps **three copies of the data within a single datacenter**?
 
-- A) ZRS
-- B) GRS
-- C) LRS
-- D) GZRS
+- A) Zone-redundant storage (ZRS)
+- B) Geo-redundant storage (GRS)
+- C) Locally redundant storage (LRS)
+- D) Geo-zone-redundant storage (GZRS)
 
 <details><summary>Cevap</summary>
 
 **C.** LRS (locally redundant storage) birincil bölgede tek datacenter içinde 3 kopya tutar; datacenter felaketine dayanmaz.
 </details>
 
-#### Soru 5: Senaryo
-Bir şirketin verisi, regülasyon gereği **yalnızca bir bölgede** kalmalı; ancak bölgedeki bir datacenter (availability zone) tamamen çökerse de veriye **kesintisiz** erişilebilmeli. Hangi seçenek **en uygundur**?
+#### Soru 5: Tek seçim
+Due to regulations, your company's data must remain **in a single Azure region**. The data must remain accessible **without interruption** if a datacenter (availability zone) in the region fails completely.
 
-- A) LRS
-- B) ZRS
-- C) GRS
-- D) RA-GZRS
+Which redundancy option should you recommend?
+
+- A) Locally redundant storage (LRS)
+- B) Zone-redundant storage (ZRS)
+- C) Geo-redundant storage (GRS)
+- D) Read-access geo-zone-redundant storage (RA-GZRS)
 
 <details><summary>Cevap</summary>
 
 **B.** ZRS veriyi tek bölgedeki üç availability zone'a yayar: zone arızasında erişim sürer ve veri bölgeden çıkmaz. GRS/RA-GZRS veriyi ikinci bir bölgeye kopyalar (gereksinime aykırı); LRS zone arızasına dayanmaz.
 </details>
 
-#### Soru 6: Senaryo
-Bir şirket, birincil Azure bölgesi tamamen kullanılamaz hale gelse bile, **failover beklemeden** verisini okumaya devam edebilmek istiyor. Hangi seçeneği seçmelidir?
+#### Soru 6: Tek seçim
+Your company wants to continue reading its data **without waiting for a failover**, even if the primary Azure region becomes completely unavailable.
 
-- A) GRS
-- B) ZRS
-- C) RA-GRS
-- D) LRS
+Which redundancy option should the company choose?
+
+- A) Geo-redundant storage (GRS)
+- B) Zone-redundant storage (ZRS)
+- C) Read-access geo-redundant storage (RA-GRS)
+- D) Locally redundant storage (LRS)
 
 <details><summary>Cevap</summary>
 
@@ -90,23 +102,26 @@ Bir şirket, birincil Azure bölgesi tamamen kullanılamaz hale gelse bile, **fa
 </details>
 
 #### Soru 7: Evet / Hayır
+For each of the following statements, select **Yes** if the statement is true. Otherwise, select **No**.
 
-- a) GRS ile ikincil bölgedeki veri, failover yapılmadan her zaman okunabilir. — Evet: ☐ · Hayır: ☐
-- b) GZRS, birincil bölgede veriyi availability zone'lara yayar ve ikincil bölgeye de kopyalar. — Evet: ☐ · Hayır: ☐
-- **c) ZRS, bölgesel bir felakete karşı koruma sağlar.** — Evet: ☐ · Hayır: ☐
+NOTE: Each correct selection is worth one point.
+
+- a) With GRS, the data in the secondary region can always be read without a failover. — Yes: ☐ · No: ☐
+- b) GZRS spreads data across availability zones in the primary region and also copies the data to a secondary region. — Yes: ☐ · No: ☐
+- c) ZRS protects against a regional disaster. — Yes: ☐ · No: ☐
 
 <details><summary>Cevap</summary>
 
-**a) Hayır · b) Evet · c) Hayır.** Sürekli okuma yalnızca RA- seçeneklerinde vardır; GZRS = ZRS (birincil) + ikincil bölgede LRS; ZRS tek bölgededir.
+**a) No · b) Yes · c) No.** Sürekli okuma yalnızca RA- seçeneklerinde vardır; GZRS = ZRS (birincil) + ikincil bölgede LRS; ZRS tek bölgededir.
 </details>
 
 #### Soru 8: Tek seçim
-GRS ve GZRS'te ikincil bölge nasıl belirlenir?
+With GRS and GZRS, how is the secondary region determined?
 
-- A) Müşteri dünyadaki herhangi bir bölgeyi seçer
-- B) Birincil bölgenin region pair'i kullanılır
-- C) Her zaman aynı bölgedeki başka bir zone kullanılır
-- D) Azure her ay farklı bir bölge seçer
+- A) The customer selects any region in the world.
+- B) The paired region of the primary region is used.
+- C) Another zone in the same region is always used.
+- D) Azure selects a different region every month.
 
 <details><summary>Cevap</summary>
 
@@ -114,7 +129,9 @@ GRS ve GZRS'te ikincil bölge nasıl belirlenir?
 </details>
 
 #### Soru 9: Tek seçim
-Yıllarca saklanması gereken ve **yılda bir kez bile okunmayabilecek** uyumluluk kayıtları için **en düşük depolama maliyetini** hangi access tier sağlar?
+Your company must retain compliance records for years. The records might **not be read even once a year**.
+
+Which access tier provides the **lowest storage cost** for the records?
 
 - A) Hot
 - B) Cool
@@ -127,26 +144,38 @@ Yıllarca saklanması gereken ve **yılda bir kez bile okunmayabilecek** uyumlul
 </details>
 
 #### Soru 10: Evet / Hayır
+For each of the following statements, select **Yes** if the statement is true. Otherwise, select **No**.
 
-- a) Archive tier'daki bir blob, Hot tier'daki gibi anında indirilebilir. — Evet: ☐ · Hayır: ☐
-- b) Archive'daki bir blob'u okumak için önce Hot, Cool veya Cold tier'a rehydrate etmek gerekir ve bu saatler sürebilir. — Evet: ☐ · Hayır: ☐
-- c) Cool tier'daki bir blob'u 30 günden önce silmek ek ücret doğurabilir. — Evet: ☐ · Hayır: ☐
+NOTE: Each correct selection is worth one point.
 
-<details><summary>Cevap</summary>
-
-**a) Hayır · b) Evet · c) Evet.** Archive çevrimdışıdır; rehydrate standart öncelikte saatler sürebilir; Cool (30), Cold (90), Archive (180 gün) için erken silme ücreti vardır.
-</details>
-
-#### Soru 11: Sıralama
-Aşağıdaki blob access tier'larını **depolama maliyeti en yüksekten en düşüğe** sıralayın: Archive · Hot · Cold · Cool
+- a) A blob in the Archive tier can be downloaded immediately, the same as a blob in the Hot tier. — Yes: ☐ · No: ☐
+- b) To read a blob in the Archive tier, you must first rehydrate it to the Hot, Cool, or Cold tier, which can take hours. — Yes: ☐ · No: ☐
+- c) Deleting a blob in the Cool tier before 30 days can incur an additional charge. — Yes: ☐ · No: ☐
 
 <details><summary>Cevap</summary>
 
-**Hot → Cool → Cold → Archive.** Erişim (okuma) maliyeti ise ters yönde artar.
+**a) No · b) Yes · c) Yes.** Archive çevrimdışıdır; rehydrate standart öncelikte saatler sürebilir; Cool (30), Cold (90), Archive (180 gün) için erken silme ücreti vardır.
 </details>
 
-#### Soru 12: Senaryo
-Bir web sitesinin ana sayfa görselleri günde on binlerce kez okunuyor. Bu görseller hangi tier'da tutulmalıdır?
+#### Soru 11: Cümle tamamlama
+Select the answer that correctly completes the sentence.
+
+> When compared to the Hot access tier, the Cool access tier has **[answer choice]**.
+
+- A) a lower storage cost and a higher data access cost
+- B) a higher storage cost and a lower data access cost
+- C) a higher storage cost and a higher data access cost
+- D) the same storage cost and the same data access cost
+
+<details><summary>Cevap</summary>
+
+**A.** Depolama maliyeti en yüksekten en düşüğe: **Hot → Cool → Cold → Archive.** Erişim (okuma) maliyeti ise ters yönde artar. Cool, Hot'a göre daha ucuz depolar ama okuması daha pahalıdır.
+</details>
+
+#### Soru 12: Tek seçim
+The home page images of a website are read tens of thousands of times per day.
+
+In which access tier should the images be stored?
 
 - A) Hot
 - B) Cool
@@ -159,7 +188,9 @@ Bir web sitesinin ana sayfa görselleri günde on binlerce kez okunuyor. Bu gör
 </details>
 
 #### Soru 13: Tek seçim
-Bir yönetici, yerel bir klasördeki binlerce dosyayı **komut satırından, betikle** bir blob container'a kopyalamak istiyor. Hangi aracı kullanmalıdır?
+An administrator wants to copy thousands of files from a local folder to a blob container **from the command line by using a script**.
+
+Which tool should the administrator use?
 
 - A) Azure Storage Explorer
 - B) AzCopy
@@ -172,7 +203,9 @@ Bir yönetici, yerel bir klasördeki binlerce dosyayı **komut satırından, bet
 </details>
 
 #### Soru 14: Tek seçim
-Bir kullanıcı, blob ve dosya paylaşımlarına **grafik bir masaüstü uygulamasıyla** göz atmak, dosya yükleyip indirmek istiyor. Hangi araç **en uygundur**?
+A user wants to browse blob containers and file shares, and upload and download files, by using a **graphical desktop application**.
+
+Which tool should the user use?
 
 - A) AzCopy
 - B) Azure Storage Explorer
@@ -184,21 +217,25 @@ Bir kullanıcı, blob ve dosya paylaşımlarına **grafik bir masaüstü uygulam
 **B.** Azure Storage Explorer; Windows, macOS ve Linux'ta çalışan grafik yönetim aracıdır (arka planda AzCopy kullanır).
 </details>
 
-#### Soru 15: Senaryo
-Bir şirketin şubelerinde Windows Server dosya sunucuları var. Şirket, dosyaların merkezi olarak Azure'da tutulmasını, ama şubelerdeki kullanıcıların **sık kullanılan dosyalara yerel sunucudan hızlı erişmesini** ve seyrek dosyaların yerel diskte yer kaplamamasını istiyor. Ne kullanmalıdır?
+#### Soru 15: Tek seçim
+Your company has Windows Server file servers in its branch offices. The company wants to store the files centrally in Azure. Users in the branch offices must have **fast access to frequently used files from the local server**, and infrequently used files must not consume local disk space.
 
-- A) AzCopy ile her gece kopyalama
-- B) Azure File Sync (cloud tiering ile)
+What should the company use?
+
+- A) A nightly copy by using AzCopy
+- B) Azure File Sync with cloud tiering
 - C) Azure Data Box
-- D) Blob Storage Archive tier
+- D) The Archive tier of Azure Blob Storage
 
 <details><summary>Cevap</summary>
 
 **B.** Azure File Sync, Windows Server'ı Azure Files'ın önbelleği yapar; iki yönlü senkron ve cloud tiering (seyrek dosyalar yalnızca bulutta) sağlar.
 </details>
 
-#### Soru 16: Senaryo
-Bir şirket 250 TB veriyi Azure'a taşımak istiyor; internet bağlantısı yavaş ve taşıma ağ üzerinden aylar sürecek. **En uygun** çözüm nedir?
+#### Soru 16: Tek seçim
+Your company plans to migrate 250 TB of data to Azure. The internet connection is slow, and transferring the data over the network would take months.
+
+What should you recommend?
 
 - A) AzCopy
 - B) Azure Storage Explorer
@@ -211,7 +248,9 @@ Bir şirket 250 TB veriyi Azure'a taşımak istiyor; internet bağlantısı yava
 </details>
 
 #### Soru 17: Tek seçim
-Bir şirket, datacenter'ındaki yüzlerce sunucuyu **keşfetmek**, Azure'da uygun **boyutlarını ve tahmini maliyetini değerlendirmek** ve ardından taşımak için merkezi bir araç arıyor. Hangisi?
+Your company needs a central tool to **discover** hundreds of servers in its datacenter, **assess** their appropriate sizes and estimated costs in Azure, and then migrate them.
+
+Which tool should the company use?
 
 - A) Azure Data Box
 - B) Azure Migrate
@@ -224,12 +263,14 @@ Bir şirket, datacenter'ındaki yüzlerce sunucuyu **keşfetmek**, Azure'da uygu
 </details>
 
 #### Soru 18: Çoklu seçim (iki doğru cevap)
-Azure Data Box hakkında **hangi iki** ifade doğrudur?
+Which **two** statements about Azure Data Box are true? Each correct answer presents a complete solution.
 
-- A) Veriyi hem Azure'a aktarmak hem de Azure'dan dışarı almak için kullanılabilir.
-- B) Sunucuları keşfedip boyutlandırma önerisi üretir.
-- C) Ağ bağlantısının yetersiz veya pahalı olduğu büyük veri taşımaları için uygundur.
-- D) Windows Server ile Azure Files arasında sürekli senkron sağlar.
+NOTE: Each correct selection is worth one point.
+
+- A) It can be used to import data to Azure and to export data from Azure.
+- B) It discovers servers and generates sizing recommendations.
+- C) It is suitable for large data migrations when network connectivity is insufficient or expensive.
+- D) It provides continuous synchronization between Windows Server and Azure Files.
 
 <details><summary>Cevap</summary>
 
@@ -237,7 +278,9 @@ Azure Data Box hakkında **hangi iki** ifade doğrudur?
 </details>
 
 #### Soru 19: Tek seçim
-Bir ekip; Blob, Files, Queue ve Table servislerini **tek bir hesapta** kullanmak ve ileride GRS'e geçebilmek istiyor. Hangi storage account türünü seçmelidir?
+A team wants to use Blob, Files, Queue, and Table services **in a single account** and be able to switch to GRS later.
+
+Which type of storage account should the team choose?
 
 - A) Premium block blobs
 - B) Premium file shares
@@ -250,24 +293,31 @@ Bir ekip; Blob, Files, Queue ve Table servislerini **tek bir hesapta** kullanmak
 </details>
 
 #### Soru 20: Evet / Hayır
+For each of the following statements, select **Yes** if the statement is true. Otherwise, select **No**.
 
-| İfade | Evet | Hayır |
-|---|---|---|
-| a) Storage account adı Azure genelinde benzersiz olmalıdır. | ☐ | ☐ |
-| b) Premium storage account'lar GRS redundancy'yi destekler. | ☐ | ☐ |
-| c) Bir blob'un access tier'ı blob düzeyinde değiştirilebilir. | ☐ | ☐ |
+NOTE: Each correct selection is worth one point.
+
+- a) The name of a storage account must be globally unique across Azure. — Yes: ☐ · No: ☐
+- b) Premium storage accounts support geo-redundant storage (GRS). — Yes: ☐ · No: ☐
+- c) The access tier of a blob can be changed at the blob level. — Yes: ☐ · No: ☐
 
 <details><summary>Cevap</summary>
 
-**a) Evet · b) Hayır · c) Evet.** Ad, endpoint URL'sinin parçasıdır (`<ad>.blob.core.windows.net`); Premium türler yalnızca LRS/ZRS sunar; tier blob düzeyinde ayarlanabilir (`az storage blob set-tier`, `SetAccessTier`).
+**a) Yes · b) No · c) Yes.** Ad, endpoint URL'sinin parçasıdır (`<ad>.blob.core.windows.net`); Premium türler yalnızca LRS/ZRS sunar; tier blob düzeyinde ayarlanabilir (`az storage blob set-tier`, `SetAccessTier`).
 </details>
 
 #### Soru 21: Eşleştirme
-Her kullanım senaryosunu doğru blob türüyle eşleştirin: **Block blob · Append blob · Page blob**
+Match the blob types to the correct use cases.
 
-1. Bir uygulamanın sürekli sonuna yeni satır eklediği log dosyası
-2. Kullanıcıların yüklediği fotoğraflar ve PDF belgeleri
-3. Rastgele okuma/yazma yapılan sanal makine diski
+To answer, drag the appropriate blob type from the column on the left to its use case on the right. Each blob type may be used once, more than once, or not at all.
+
+NOTE: Each correct match is worth one point.
+
+**Blob types:** Block blob · Append blob · Page blob
+
+1. A log file to which an application continuously adds new lines at the end — ☐
+2. Photos and PDF documents that users upload — ☐
+3. A virtual machine disk that requires random read and write operations — ☐
 
 <details><summary>Cevap</summary>
 
@@ -275,12 +325,17 @@ Her kullanım senaryosunu doğru blob türüyle eşleştirin: **Block blob · Ap
 </details>
 
 #### Soru 22: Tek seçim
-Bir uygulamanın bileşenleri arasında **asenkron iş listesi** oluşturmak gerekiyor: web katmanı sipariş mesajlarını bırakacak, arka plan işi bunları sırayla alıp işleyecek. Ayrıca sipariş meta verileri **şemasız anahtar-değer** biçiminde saklanacak. Sırasıyla hangi servisler kullanılmalıdır?
+An application has the following requirements:
 
-- A) Azure Files, ardından Blob Storage
-- B) Azure Queue Storage, ardından Azure Table Storage
-- C) Managed disk, ardından Azure Files
-- D) Table Storage, ardından Queue Storage
+- The web tier places order messages in an **asynchronous work list**, and a background job retrieves and processes them in order.
+- Order metadata is stored as **schemaless key-value** data.
+
+Which services should you use, in order?
+
+- A) Azure Files, and then Azure Blob Storage
+- B) Azure Queue Storage, and then Azure Table Storage
+- C) A managed disk, and then Azure Files
+- D) Azure Table Storage, and then Azure Queue Storage
 
 <details><summary>Cevap</summary>
 
@@ -288,11 +343,13 @@ Bir uygulamanın bileşenleri arasında **asenkron iş listesi** oluşturmak ger
 </details>
 
 #### Soru 23: Tek seçim
-Bir ekip, çok küçük nesnelere **çok düşük gecikmeyle** ve yüksek işlem hızıyla erişmesi gereken bir uygulama için storage account seçiyor; coğrafi (GRS) redundancy gerekmiyor. Hangisi **en uygundur**?
+A team is choosing a storage account for an application that must access very small objects with **very low latency** and high transaction rates. Geo-redundancy (GRS) is not required.
 
-- A) Standard general-purpose v2, Archive tier
-- B) Premium block blob storage account (SSD tabanlı)
-- C) Standard general-purpose v2, RA-GZRS
+What should the team choose?
+
+- A) A standard general-purpose v2 account and the Archive tier
+- B) A premium block blob storage account (SSD-based)
+- C) A standard general-purpose v2 account with RA-GZRS
 - D) Azure Data Box
 
 <details><summary>Cevap</summary>
@@ -301,14 +358,17 @@ Bir ekip, çok küçük nesnelere **çok düşük gecikmeyle** ve yüksek işlem
 </details>
 
 #### Soru 24: Evet / Hayır
+For each of the following statements, select **Yes** if the statement is true. Otherwise, select **No**.
 
-- a) Archive tier'daki bir blob, rehydrate edilmeden doğrudan okunamaz. — Evet: ☐ · Hayır: ☐
-- b) Hot tier'da depolama ücreti en yüksek, erişim (okuma) ücreti ise en düşüktür. — Evet: ☐ · Hayır: ☐
-- c) Seyrek okunan veriyi Hot yerine Cool tier'da tutmak her zaman toplam maliyeti artırır. — Evet: ☐ · Hayır: ☐
+NOTE: Each correct selection is worth one point.
+
+- a) A blob in the Archive tier cannot be read directly without being rehydrated. — Yes: ☐ · No: ☐
+- b) The Hot tier has the highest storage cost and the lowest data access cost. — Yes: ☐ · No: ☐
+- c) Storing infrequently accessed data in the Cool tier instead of the Hot tier always increases the total cost. — Yes: ☐ · No: ☐
 
 <details><summary>Cevap</summary>
 
-**a) Evet · b) Evet · c) Hayır.** Tier seçimi bir dengedir: depolama ucuzladıkça erişim pahalılaşır. **Seyrek** okunan veride Cool/Cold daha ucuz depolama sayesinde toplam maliyeti genellikle **düşürür**; sık okunan veride ise Hot daha ucuzdur.
+**a) Yes · b) Yes · c) No.** Tier seçimi bir dengedir: depolama ucuzladıkça erişim pahalılaşır. **Seyrek** okunan veride Cool/Cold daha ucuz depolama sayesinde toplam maliyeti genellikle **düşürür**; sık okunan veride ise Hot daha ucuzdur.
 </details>
 
 ---

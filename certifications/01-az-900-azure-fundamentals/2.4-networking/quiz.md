@@ -4,18 +4,18 @@
 
 > Teori: [README.md](README.md) · Sınav alanı: *Describe Azure architecture and services* (%35-40) · 21 soru
 >
-> Sorular **özgündür** ve sınav formatındadır; gerçek sınav soruları gizlilik sözleşmesi (NDA) kapsamındadır ve burada kullanılmaz. Hedef: **≥ 17/21**.
-
-> 💡 Soruları çözdükten sonra alttaki **Cevap** butonuna tıklayarak gerekçeli çözümü inceleyebilirsiniz. Hedef: ≥ %80 başarı.
+> Sorular gerçek sınavdaki gibi **İngilizce**dir ve Microsoft'un resmî soru tiplerini kullanır: multiple choice, multiple answer, Yes/No, drag and drop (eşleştirme), scenario series ("Does this meet the goal?"). Gerçek sınav soruları NDA kapsamında olduğu için kullanılmadı; sorular özgündür, kalıp ve ifadeler resmî Practice Assessment'la aynı tarzdadır. Önce cevabını ver, sonra `<details>` içindeki Türkçe gerekçeyi oku. Hedef: **≥ 17/21**.
 
 ---
 
 #### Soru 1: Tek seçim
-Bir şirket, genel merkezini Azure'a **public internetten geçmeyen**, özel ve yüksek bant genişlikli bir bağlantıyla bağlamak istiyor. Hangi servisi kullanmalıdır?
+Your company wants to connect its headquarters to Azure by using a private, high-bandwidth connection that **does not traverse the public internet**.
 
-- A) VPN Gateway (site-to-site)
-- B) ExpressRoute
-- C) VNet peering
+Which Azure service should you use?
+
+- A) Azure VPN Gateway (site-to-site)
+- B) Azure ExpressRoute
+- C) Virtual network peering
 - D) Azure DNS
 
 <details><summary>Cevap</summary>
@@ -24,12 +24,14 @@ Bir şirket, genel merkezini Azure'a **public internetten geçmeyen**, özel ve 
 </details>
 
 #### Soru 2: Tek seçim
-Küçük bir ofis, Azure'daki VNet'ine **düşük maliyetle** ve **şifreli** bir bağlantı istiyor; bağlantının internet üzerinden geçmesi sorun değil. Hangisi **en uygundur**?
+A small office needs a **low-cost**, **encrypted** connection to its Azure virtual network. It is acceptable for the connection to traverse the internet.
+
+What should you recommend?
 
 - A) ExpressRoute Direct
-- B) Site-to-site VPN (VPN Gateway)
-- C) VNet peering
-- D) Private endpoint
+- B) A site-to-site VPN by using Azure VPN Gateway
+- C) Virtual network peering
+- D) A private endpoint
 
 <details><summary>Cevap</summary>
 
@@ -37,7 +39,9 @@ Küçük bir ofis, Azure'daki VNet'ine **düşük maliyetle** ve **şifreli** bi
 </details>
 
 #### Soru 3: Tek seçim
-Bir geliştirici, evdeki dizüstü bilgisayarından bir Azure VNet'indeki test VM'lerine güvenli olarak bağlanmak istiyor. Hangi VPN bağlantı türü **en uygundur**?
+A developer needs to connect securely from a laptop at home to test virtual machines in an Azure virtual network.
+
+Which type of VPN connection should the developer use?
 
 - A) Site-to-site
 - B) Point-to-site
@@ -50,23 +54,28 @@ Bir geliştirici, evdeki dizüstü bilgisayarından bir Azure VNet'indeki test V
 </details>
 
 #### Soru 4: Evet / Hayır
+For each of the following statements, select **Yes** if the statement is true. Otherwise, select **No**.
 
-- a) VNet peering ile bağlanan VNet'ler arasındaki trafik Microsoft omurga ağında kalır. — Evet: ☐ · Hayır: ☐
-- b) VNet-A, VNet-B ile; VNet-B de VNet-C ile peering yaptıysa, VNet-A ile VNet-C doğrudan iletişim kurabilir. — Evet: ☐ · Hayır: ☐
-- **c) Farklı region'lardaki iki VNet peering ile bağlanabilir.** — Evet: ☐ · Hayır: ☐
+NOTE: Each correct selection is worth one point.
+
+- a) Traffic between virtual networks that are connected by peering stays on the Microsoft backbone network. — Yes: ☐ · No: ☐
+- b) If VNet-A is peered with VNet-B, and VNet-B is peered with VNet-C, VNet-A can communicate directly with VNet-C. — Yes: ☐ · No: ☐
+- c) Two virtual networks in different Azure regions can be connected by using peering. — Yes: ☐ · No: ☐
 
 <details><summary>Cevap</summary>
 
-**a) Evet · b) Hayır · c) Evet.** Peering internete çıkmaz; **geçişli değildir** (A↔C ayrı peering ister); farklı region'lar için **global peering** vardır.
+**a) Yes · b) No · c) Yes.** Peering internete çıkmaz; **geçişli değildir** (A↔C ayrı peering ister); farklı region'lar için **global peering** vardır.
 </details>
 
 #### Soru 5: Tek seçim
-Aynı subscription'daki iki Azure VNet'ini, **gateway kurmadan**, düşük gecikmeyle birbirine bağlamanın en basit yolu hangisidir?
+You need to connect two Azure virtual networks in the same subscription with low latency and **without deploying a gateway**.
 
-- A) Site-to-site VPN
-- B) ExpressRoute
-- C) VNet peering
-- D) Public endpoint
+What is the simplest solution?
+
+- A) A site-to-site VPN
+- B) Azure ExpressRoute
+- C) Virtual network peering
+- D) A public endpoint
 
 <details><summary>Cevap</summary>
 
@@ -74,23 +83,28 @@ Aynı subscription'daki iki Azure VNet'ini, **gateway kurmadan**, düşük gecik
 </details>
 
 #### Soru 6: Evet / Hayır
+For each of the following statements, select **Yes** if the statement is true. Otherwise, select **No**.
 
-- **a) Bir Azure VNet birden çok region'a yayılabilir.** — Evet: ☐ · Hayır: ☐
-- b) Bir VNet, adres alanını subnet'lere bölerek kaynakları segmentlere ayırmaya olanak tanır. — Evet: ☐ · Hayır: ☐
-- **c) Peering yapılacak iki VNet'in adres alanları çakışabilir.** — Evet: ☐ · Hayır: ☐
+NOTE: Each correct selection is worth one point.
+
+- a) An Azure virtual network can span multiple Azure regions. — Yes: ☐ · No: ☐
+- b) A virtual network lets you segment resources by dividing its address space into subnets. — Yes: ☐ · No: ☐
+- c) The address spaces of two virtual networks that will be peered can overlap. — Yes: ☐ · No: ☐
 
 <details><summary>Cevap</summary>
 
-**a) Hayır · b) Evet · c) Hayır.** VNet tek bir region'dadır (o region'ın zone'larına yayılır); peering için adres alanları çakışmamalıdır.
+**a) No · b) Yes · c) No.** VNet tek bir region'dadır (o region'ın zone'larına yayılır); peering için adres alanları çakışmamalıdır.
 </details>
 
 #### Soru 7: Çoklu seçim (iki doğru cevap)
-Azure Virtual Network'ün **hangi iki** yeteneği resmî tanımda yer alır?
+Which **two** capabilities are provided by Azure Virtual Network? Each correct answer presents a complete solution.
 
-- A) Ağı subnet'lere bölerek izole etme (segmentasyon)
-- B) Domain adı satın alma
-- C) On-prem ağlarla iletişim (VPN/ExpressRoute)
-- D) Uygulama kodunu derleme
+NOTE: Each correct selection is worth one point.
+
+- A) Isolation and segmentation of a network by dividing it into subnets
+- B) Purchasing domain names
+- C) Communication with on-premises networks by using VPN or ExpressRoute
+- D) Compiling application code
 
 <details><summary>Cevap</summary>
 
@@ -98,12 +112,14 @@ Azure Virtual Network'ün **hangi iki** yeteneği resmî tanımda yer alır?
 </details>
 
 #### Soru 8: Tek seçim
-Bir şirket, `contoso.com` domain'inin DNS kayıtlarını Azure'da barındırmak ve kayıtları kimin değiştirebileceğini **Azure RBAC** ile yönetmek istiyor. Hangi servisi kullanmalıdır?
+Your company wants to host the DNS records of the `contoso.com` domain in Azure and use **Azure role-based access control (Azure RBAC)** to manage who can change the records.
+
+Which service should the company use?
 
 - A) Azure DNS
 - B) Azure Virtual Network
-- C) VPN Gateway
-- D) ExpressRoute
+- C) Azure VPN Gateway
+- D) Azure ExpressRoute
 
 <details><summary>Cevap</summary>
 
@@ -111,38 +127,45 @@ Bir şirket, `contoso.com` domain'inin DNS kayıtlarını Azure'da barındırmak
 </details>
 
 #### Soru 9: Evet / Hayır
+For each of the following statements, select **Yes** if the statement is true. Otherwise, select **No**.
 
-| İfade | Evet | Hayır |
-|---|---|---|
-| a) Azure DNS kullanarak yeni bir domain adı satın alabilirsiniz. | ☐ | ☐ |
-| b) Private DNS zone, VNet içinde özel isim çözümlemesi sağlar. | ☐ | ☐ |
-| c) Azure DNS kayıtları Azure portal ve Azure CLI ile yönetilebilir. | ☐ | ☐ |
+NOTE: Each correct selection is worth one point.
+
+- a) You can purchase a new domain name by using Azure DNS. — Yes: ☐ · No: ☐
+- b) A private DNS zone provides custom name resolution within a virtual network. — Yes: ☐ · No: ☐
+- c) Azure DNS records can be managed by using the Azure portal and the Azure CLI. — Yes: ☐ · No: ☐
 
 <details><summary>Cevap</summary>
 
-**a) Hayır · b) Evet · c) Evet.** Azure DNS domain **barındırır**, satmaz; domain bir registrar'dan alınır ve NS kayıtları Azure DNS'e yönlendirilir.
+**a) No · b) Yes · c) Yes.** Azure DNS domain **barındırır**, satmaz; domain bir registrar'dan alınır ve NS kayıtları Azure DNS'e yönlendirilir.
 </details>
 
-#### Soru 10: Senaryo
-Bir uygulama ekibi, Azure SQL Database'e yalnızca VNet içinden, **özel bir IP adresi** üzerinden erişilmesini ve veritabanının **public erişiminin tamamen kapatılmasını** istiyor. Ne kullanmalıdır?
+#### Soru 10: Senaryo serisi
+Note: This question is part of a series of questions that present the same scenario. Each question in the series contains a unique solution that might meet the stated goals. Some question sets might have more than one correct solution, while others might not have a correct solution.
 
-- A) Public endpoint
-- B) Private endpoint (Azure Private Link)
-- C) VNet peering
-- D) Azure DNS public zone
+An application team uses an Azure SQL database. You need to ensure that the database can be accessed only from a virtual network by using a **private IP address**, and that **public access to the database is disabled**.
+
+Solution: You create a private endpoint for the database by using Azure Private Link, and you disable public network access.
+
+Does this meet the goal?
+
+- A) Yes
+- B) No
 
 <details><summary>Cevap</summary>
 
-**B.** Private endpoint, PaaS servisine VNet'ten özel IP ile erişim sağlar; trafik Microsoft ağında kalır ve public erişim kapatılabilir.
+**A (Yes).** Private endpoint, PaaS servisine VNet'ten özel IP ile erişim sağlar; trafik Microsoft ağında kalır. Public erişim ayrıca kapatıldığı için hedef tam karşılanır. VNet peering (iki VNet'i bağlar) veya public DNS zone bu hedefi karşılamazdı.
 </details>
 
 #### Soru 11: Tek seçim
-Bir storage account'a private endpoint eklendi, fakat VNet içindeki VM'ler storage adını hâlâ **public IP**'ye çözüyor. En olası eksik nedir?
+A private endpoint was added to a storage account, but the virtual machines in the virtual network still resolve the storage account name to a **public IP address**.
 
-- A) Storage account'un redundancy türü
-- B) Private DNS zone'un (`privatelink.blob.core.windows.net`) oluşturulup VNet'e bağlanması
-- C) VPN Gateway kurulması
-- D) VM'in boyutunun büyütülmesi
+What is most likely missing?
+
+- A) The redundancy option of the storage account
+- B) A private DNS zone (`privatelink.blob.core.windows.net`) that is linked to the virtual network
+- C) An Azure VPN gateway
+- D) A larger virtual machine size
 
 <details><summary>Cevap</summary>
 
@@ -150,25 +173,33 @@ Bir storage account'a private endpoint eklendi, fakat VNet içindeki VM'ler stor
 </details>
 
 #### Soru 12: Eşleştirme
-Her ihtiyacı bağlantı seçeneğiyle eşleştirin: **VNet peering · Site-to-site VPN · ExpressRoute · Point-to-site VPN**
+Match the connectivity options to the correct requirements.
 
-1. Şirket datacenter'ı ↔ Azure, internetten geçmeden, öngörülebilir gecikme
-2. Ofis ağı ↔ Azure, internet üzerinden şifreli tünel
-3. Azure VNet ↔ Azure VNet, Microsoft omurgasında
-4. Tek bir kullanıcının bilgisayarı ↔ Azure VNet
+To answer, drag the appropriate option from the column on the left to its requirement on the right. Each option may be used once, more than once, or not at all.
+
+NOTE: Each correct match is worth one point.
+
+**Options:** Virtual network peering · Site-to-site VPN · ExpressRoute · Point-to-site VPN
+
+1. Connect the company datacenter to Azure without traversing the internet, with predictable latency — ☐
+2. Connect an office network to Azure by using an encrypted tunnel over the internet — ☐
+3. Connect an Azure virtual network to another Azure virtual network over the Microsoft backbone — ☐
+4. Connect a single user's computer to an Azure virtual network — ☐
 
 <details><summary>Cevap</summary>
 
-**1 → ExpressRoute · 2 → Site-to-site VPN · 3 → VNet peering · 4 → Point-to-site VPN.**
+**1 → ExpressRoute · 2 → Site-to-site VPN · 3 → Virtual network peering · 4 → Point-to-site VPN.**
 </details>
 
 #### Soru 13: Tek seçim
-Bir şirket, VNet içindeki sunucuların `db.internal.contoso.com` gibi **yalnızca iç ağda çözülen** isimlerle birbirine ulaşmasını istiyor. İsimler internete açık olmayacak. Hangisi kullanılmalıdır?
+Your company wants servers in a virtual network to reach each other by using names such as `db.internal.contoso.com` that are resolved **only within the internal network**. The names must not be exposed to the internet.
 
-- A) Azure Private DNS zone
-- B) Genel (public) DNS zone
-- C) Public IP adresi
-- D) ExpressRoute
+What should you use?
+
+- A) An Azure private DNS zone
+- B) A public DNS zone
+- C) A public IP address
+- D) Azure ExpressRoute
 
 <details><summary>Cevap</summary>
 
@@ -176,12 +207,14 @@ Bir şirket, VNet içindeki sunucuların `db.internal.contoso.com` gibi **yalnı
 </details>
 
 #### Soru 14: Tek seçim
-Bir VM'in, internetten **doğrudan erişilebilir** olması gerekmiyor; yalnızca aynı VNet'teki diğer VM'lerle konuşacak. Bu VM için hangisi doğru yaklaşımdır?
+A virtual machine does **not** need to be directly accessible from the internet. It will communicate only with other virtual machines in the same virtual network.
 
-- A) VM'e yalnızca private IP vermek (public IP eklememek)
-- B) VM'e mutlaka statik bir public IP eklemek
-- C) VM'i başka bir region'a taşımak
-- D) VM için ExpressRoute devresi kurmak
+What is the correct approach for this virtual machine?
+
+- A) Assign only a private IP address to the virtual machine (do not add a public IP address).
+- B) Always add a static public IP address to the virtual machine.
+- C) Move the virtual machine to another region.
+- D) Create an ExpressRoute circuit for the virtual machine.
 
 <details><summary>Cevap</summary>
 
@@ -189,25 +222,28 @@ Bir VM'in, internetten **doğrudan erişilebilir** olması gerekmiyor; yalnızca
 </details>
 
 #### Soru 15: Evet / Hayır
+For each of the following statements, select **Yes** if the statement is true. Otherwise, select **No**.
 
-| İfade | Evet | Hayır |
-|---|---|---|
-| a) ExpressRoute ile Microsoft 365 gibi Microsoft bulut servislerine de bağlanılabilir. | ☐ | ☐ |
-| b) Site-to-site VPN, on-prem ile Azure'u internet üzerinden şifreli tünelle bağlar. | ☐ | ☐ |
-| c) ExpressRoute trafiği public internet üzerinden şifreli bir tünelle taşır. | ☐ | ☐ |
+NOTE: Each correct selection is worth one point.
+
+- a) ExpressRoute can also be used to connect to Microsoft cloud services such as Microsoft 365. — Yes: ☐ · No: ☐
+- b) A site-to-site VPN connects an on-premises network to Azure by using an encrypted tunnel over the internet. — Yes: ☐ · No: ☐
+- c) ExpressRoute carries traffic over the public internet by using an encrypted tunnel. — Yes: ☐ · No: ☐
 
 <details><summary>Cevap</summary>
 
-**a) Evet · b) Evet · c) Hayır.** ExpressRoute özel bir bağlantıdır; trafik public internete çıkmaz. "İnternet üzerinden şifreli tünel" VPN Gateway'in tanımıdır.
+**a) Yes · b) Yes · c) No.** ExpressRoute özel bir bağlantıdır; trafik public internete çıkmaz. "İnternet üzerinden şifreli tünel" VPN Gateway'in tanımıdır.
 </details>
 
 #### Soru 16: Tek seçim
-Bir VNet'te web sunucularını ve veritabanı sunucularını ayrı gruplara ayırıp her gruba farklı ağ güvenlik kuralları uygulamak istiyorsunuz. Ne kullanmalısınız?
+You need to separate the web servers and the database servers in a virtual network into different groups and apply different network security rules to each group.
 
-- A) Ayrı subnet'ler (ağ segmentasyonu)
-- B) Ayrı Azure DNS zone'ları
-- C) ExpressRoute devreleri
-- D) Ayrı resource group'lar
+What should you use?
+
+- A) Separate subnets (network segmentation)
+- B) Separate Azure DNS zones
+- C) ExpressRoute circuits
+- D) Separate resource groups
 
 <details><summary>Cevap</summary>
 
@@ -215,62 +251,74 @@ Bir VNet'te web sunucularını ve veritabanı sunucularını ayrı gruplara ayı
 </details>
 
 #### Soru 17: Tek seçim
-Aşağıdakilerden hangisi bir **public endpoint**'tir?
+Which of the following is an example of a **public endpoint**?
 
-- A) Bir storage account'un `mystorage.blob.core.windows.net` adresinin internetten erişilebilir olması
-- B) VNet içindeki `10.1.2.5` özel IP'li private endpoint
-- C) Bir VM'in yalnızca subnet içinden erişilebilen NIC'i
-- D) Private DNS zone'daki bir A kaydı
+- A) The address `mystorage.blob.core.windows.net` of a storage account that is accessible from the internet
+- B) A private endpoint that has the private IP address `10.1.2.5` in a virtual network
+- C) The network interface of a virtual machine that is accessible only from within its subnet
+- D) An A record in a private DNS zone
 
 <details><summary>Cevap</summary>
 
 **A.** Public endpoint, kaynağa internetten erişilen genel adrestir. B, C ve D özel ağ içi adreslemedir.
 </details>
 
-#### Soru 18: Senaryo
-Bir şirket üç Azure VNet'ini (hub, spoke-1, spoke-2) birbirine bağlıyor: hub↔spoke-1 ve hub↔spoke-2 peering'leri var. spoke-1'deki VM'ler spoke-2'deki VM'lere ulaşamıyor. Neden?
+#### Soru 18: Tek seçim
+Your company has three Azure virtual networks named Hub, Spoke1, and Spoke2. Hub is peered with Spoke1, and Hub is peered with Spoke2. The virtual machines in Spoke1 cannot reach the virtual machines in Spoke2.
 
-- A) VNet peering yalnızca farklı region'lar arasında çalışır
-- B) VNet peering geçişli değildir; spoke-1↔spoke-2 için ayrı bir peering gerekir
-- C) Spoke VNet'lerin DNS zone'u yoktur
-- D) Peering için ExpressRoute zorunludur
+What is the cause?
+
+- A) Virtual network peering works only between different regions.
+- B) Virtual network peering is not transitive; a separate peering is required between Spoke1 and Spoke2.
+- C) The spoke virtual networks do not have DNS zones.
+- D) ExpressRoute is required for peering.
 
 <details><summary>Cevap</summary>
 
-**B.** Peering transitive (geçişli) değildir. Çözüm: spoke-1↔spoke-2 arasında doğrudan ayrı bir peering tanımlamaktır.
+**B.** Peering transitive (geçişli) değildir. Çözüm: Spoke1↔Spoke2 arasında doğrudan ayrı bir peering tanımlamaktır.
 </details>
 
 #### Soru 19: Evet / Hayır
+For each of the following statements, select **Yes** if the statement is true. Otherwise, select **No**.
 
-- a) Private endpoint, bir PaaS servisine VNet içindeki özel bir IP adresiyle erişim sağlar. — Evet: ☐ · Hayır: ☐
-- b) Public endpoint kullanan bir servise internetten erişilebilir; erişim kimlik doğrulama ve erişim kurallarıyla kısıtlanabilir. — Evet: ☐ · Hayır: ☐
-- c) Bir servise private endpoint eklendiğinde, servisin public erişimi her zaman otomatik olarak kapanır. — Evet: ☐ · Hayır: ☐
+NOTE: Each correct selection is worth one point.
+
+- a) A private endpoint provides access to a PaaS service by using a private IP address in a virtual network. — Yes: ☐ · No: ☐
+- b) A service that uses a public endpoint is reachable from the internet, and access can be restricted by using authentication and access rules. — Yes: ☐ · No: ☐
+- c) When you add a private endpoint to a service, public access to the service is always disabled automatically. — Yes: ☐ · No: ☐
 
 <details><summary>Cevap</summary>
 
-**a) Evet · b) Evet · c) Hayır.** Private endpoint özel erişim yolu ekler; public erişim ayrıca ve bilinçli olarak **kapatılmalıdır**. Amaç izolasyonsa private endpoint + public erişimin kapatılması birlikte uygulanır.
+**a) Yes · b) Yes · c) No.** Private endpoint özel erişim yolu ekler; public erişim ayrıca ve bilinçli olarak **kapatılmalıdır**. Amaç izolasyonsa private endpoint + public erişimin kapatılması birlikte uygulanır.
 </details>
 
 #### Soru 20: Tek seçim
-Bir şirket VNet'ini web, uygulama ve veri katmanları için **ayrı subnet'lere** bölüyor; veri subnet'ine yalnızca uygulama subnet'inden erişilebilecek. Bu yaklaşımın **temel güvenlik faydası** nedir?
+Your company divides a virtual network into **separate subnets** for the web, application, and data tiers. The data subnet will be accessible only from the application subnet.
 
-- A) Tüm kaynakların internetten erişilebilir olması
-- B) Ağ segmentasyonu: bir katman ele geçirilse bile saldırganın diğer katmanlara yayılması sınırlanır
-- C) VM'lerin daha hızlı başlaması
-- D) Storage maliyetinin düşmesi
+What is the **main security benefit** of this approach?
+
+- A) All resources are accessible from the internet.
+- B) Network segmentation: if one tier is compromised, the attacker's ability to move to other tiers is limited.
+- C) Virtual machines start faster.
+- D) Storage costs decrease.
 
 <details><summary>Cevap</summary>
 
 **B.** Subnet'lerle **ağ segmentasyonu**, her segmente ayrı kurallar uygulanmasını ve yatay hareketin sınırlanmasını sağlar; defense in depth'in **ağ** katmanıdır (→ C1.10).
 </details>
 
-#### Soru 21: Senaryo
-Bir şirket, kurum içi datacenter'ı ile Azure arasında büyük hacimli ERP verisini **öngörülebilir gecikmeyle** taşımak istiyor ve trafiğin **public internete çıkmaması** şart. Ayrıca evden çalışan birkaç yöneticinin dizüstü bilgisayarlarından Azure VNet'e güvenli bağlanması gerekiyor. Hangi kombinasyon **en uygundur**?
+#### Soru 21: Tek seçim
+Your company has the following requirements:
 
-- A) Datacenter için point-to-site VPN, yöneticiler için ExpressRoute
-- B) Datacenter için ExpressRoute, yöneticiler için point-to-site VPN
-- C) Her ikisi için VNet peering
-- D) Her ikisi için Azure DNS
+- Transfer large volumes of ERP data between the on-premises datacenter and Azure with **predictable latency**. The traffic must **not traverse the public internet**.
+- Allow a few managers who work from home to connect securely from their laptops to an Azure virtual network.
+
+Which combination should you recommend?
+
+- A) A point-to-site VPN for the datacenter and ExpressRoute for the managers
+- B) ExpressRoute for the datacenter and a point-to-site VPN for the managers
+- C) Virtual network peering for both
+- D) Azure DNS for both
 
 <details><summary>Cevap</summary>
 

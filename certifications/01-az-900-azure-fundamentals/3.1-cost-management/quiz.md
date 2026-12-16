@@ -4,17 +4,17 @@
 
 > Teori: [README.md](README.md) · Sınav alanı: *Describe Azure management and governance* (%30-35) · 23 soru
 >
-> Sorular **özgündür** ve sınav formatındadır; gerçek sınav soruları gizlilik sözleşmesi (NDA) kapsamındadır ve burada kullanılmaz. Hedef: **≥ 19/23**.
-
-> 💡 Soruları çözdükten sonra alttaki **Cevap** butonuna tıklayarak gerekçeli çözümü inceleyebilirsiniz. Hedef: ≥ %80 başarı.
+> Sorular gerçek sınavdaki gibi **İngilizce**dir ve Microsoft'un resmî soru tiplerini kullanır: multiple choice, multiple answer, Yes/No, drag and drop (eşleştirme), scenario series ("Does this meet the goal?"). Gerçek sınav soruları NDA kapsamında olduğu için kullanılmadı; sorular özgündür, kalıp ve ifadeler resmî Practice Assessment'la aynı tarzdadır. Önce cevabını ver, sonra `<details>` içindeki Türkçe gerekçeyi oku. Hedef: **≥ 19/23**.
 
 ---
 
 #### Soru 1: Tek seçim
-Bir ekip, **henüz kurmadığı** bir web uygulamasının (App Service + Azure SQL Database + Storage) aylık Azure maliyetini tahmin etmek istiyor. Hangi aracı kullanmalıdır?
+A team wants to estimate the monthly Azure cost of a web app that it **has not deployed yet**. The app will use Azure App Service, Azure SQL Database, and Azure Storage.
 
-- A) Microsoft Cost Management — cost analysis
-- B) Azure Pricing Calculator
+Which tool should the team use?
+
+- A) Cost analysis in Microsoft Cost Management
+- B) The Azure pricing calculator
 - C) Azure Advisor
 - D) Azure Service Health
 
@@ -24,10 +24,12 @@ Bir ekip, **henüz kurmadığı** bir web uygulamasının (App Service + Azure S
 </details>
 
 #### Soru 2: Tek seçim
-Bir yönetici, Azure aboneliğinde **şu ana kadar gerçekleşen** harcamayı kaynak grubuna ve tag'e göre gruplayıp ay sonu için **tahmini harcamayı** (forecast) da görmek istiyor. Hangi aracı kullanmalıdır?
+An administrator wants to group the **actual spending to date** in an Azure subscription by resource group and tag, and to view the **forecasted spending** for the end of the month.
 
-- A) Azure Pricing Calculator
-- B) Microsoft Cost Management (cost analysis)
+Which tool should the administrator use?
+
+- A) The Azure pricing calculator
+- B) Cost analysis in Microsoft Cost Management
 - C) Azure Policy
 - D) Azure Service Health
 
@@ -37,12 +39,14 @@ Bir yönetici, Azure aboneliğinde **şu ana kadar gerçekleşen** harcamayı ka
 </details>
 
 #### Soru 3: Çoklu seçim (iki doğru cevap)
-Aşağıdakilerden **hangi ikisi** bir Azure kaynağının maliyetini **doğrudan** etkiler?
+Which **two** factors **directly** affect the cost of an Azure resource? Each correct answer presents a complete solution.
 
-- A) Kaynağın dağıtıldığı bölge
-- B) Kaynağın adı
-- C) Kaynağın SKU'su / boyutu
-- D) Kaynağı oluşturan kullanıcının rolü
+NOTE: Each correct selection is worth one point.
+
+- A) The region to which the resource is deployed
+- B) The name of the resource
+- C) The SKU or size of the resource
+- D) The role of the user who created the resource
 
 <details><summary>Cevap</summary>
 
@@ -50,49 +54,59 @@ Aşağıdakilerden **hangi ikisi** bir Azure kaynağının maliyetini **doğruda
 </details>
 
 #### Soru 4: Evet / Hayır
+For each of the following statements, select **Yes** if the statement is true. Otherwise, select **No**.
 
-| İfade | Evet | Hayır |
-|---|---|---|
-| a) Azure'a gelen (inbound) veri trafiği genellikle ücretsizdir. | ☐ | ☐ |
-| b) Bir Azure bölgesinden internete çıkan (egress) veri trafiği ücretlendirilebilir. | ☐ | ☐ |
-| c) Aynı VM boyutunun fiyatı tüm Azure bölgelerinde aynıdır. | ☐ | ☐ |
+NOTE: Each correct selection is worth one point.
+
+- a) Inbound data transfer into Azure datacenters is generally free. — Yes: ☐ · No: ☐
+- b) Outbound data transfer (egress) from an Azure region to the internet can be charged. — Yes: ☐ · No: ☐
+- c) The price of the same virtual machine size is the same in all Azure regions. — Yes: ☐ · No: ☐
 
 <details><summary>Cevap</summary>
 
-**a) Evet · b) Evet · c) Hayır.** Ingress genellikle ücretsiz, egress ücretlidir; fiyatlar bölgeye göre değişir.
+**a) Yes · b) Yes · c) No.** Ingress genellikle ücretsiz, egress ücretlidir; fiyatlar bölgeye göre değişir.
 </details>
 
-#### Soru 5: Senaryo
-Bir şirket, aylık Azure harcaması belirlediği limitin **%80'ine ulaştığında** finans ekibine otomatik e-posta gönderilmesini istiyor. Ne yapılandırmalıdır?
+#### Soru 5: Senaryo serisi
+Note: This question is part of a series of questions that present the same scenario. Each question in the series contains a unique solution that might meet the stated goals. Some question sets might have more than one correct solution, while others might not have a correct solution.
 
-- A) Azure Policy ile Deny politikası
-- B) Cost Management'ta bir budget ve uyarı eşiği
-- C) Resource lock
-- D) Pricing Calculator tahmini
+Your company wants an email to be sent automatically to the finance team when the monthly Azure spending reaches **80 percent** of a defined limit.
+
+Solution: You create an Azure Policy definition that has the Deny effect.
+
+Does this meet the goal?
+
+- A) Yes
+- B) No
 
 <details><summary>Cevap</summary>
 
-**B.** Budget + eşik uyarısı (e-posta veya action group). Policy ve lock maliyet uyarısı göndermez; Pricing Calculator tahmin aracıdır.
+**B (No).** Policy kaynak kurallarını zorlar; maliyet eşiğinde uyarı göndermez. Doğru çözüm **Cost Management'ta bir budget ve %80 uyarı eşiği** tanımlamaktır (e-posta veya action group). Resource lock ve Pricing Calculator da maliyet uyarısı üretmez.
 </details>
 
 #### Soru 6: Evet / Hayır
+For each of the following statements, select **Yes** if the statement is true. Otherwise, select **No**.
 
-- a) Cost Management'ta bir budget aşıldığında Azure kaynakları otomatik olarak durdurulur. — Evet: ☐ · Hayır: ☐
-- b) Budget uyarısı bir action group'a bağlanarak otomasyon tetiklenebilir. — Evet: ☐ · Hayır: ☐
-- c) Cost analysis ile maliyetler resource group veya tag'e göre gruplanabilir. — Evet: ☐ · Hayır: ☐
+NOTE: Each correct selection is worth one point.
+
+- a) When a budget in Microsoft Cost Management is exceeded, Azure resources are stopped automatically. — Yes: ☐ · No: ☐
+- b) A budget alert can be connected to an action group to trigger automation. — Yes: ☐ · No: ☐
+- c) Cost analysis can group costs by resource group or tag. — Yes: ☐ · No: ☐
 
 <details><summary>Cevap</summary>
 
-**a) Hayır · b) Evet · c) Evet.** Budget yalnızca uyarır; kapatma gibi eylemler action group üzerinden kurulan otomasyonla yapılır.
+**a) No · b) Yes · c) Yes.** Budget yalnızca uyarır; kapatma gibi eylemler action group üzerinden kurulan otomasyonla yapılır.
 </details>
 
 #### Soru 7: Tek seçim
-Bir şirket, maliyetleri **departmanlara göre** raporlamak istiyor. Kaynaklara hangi bilgi eklenmelidir?
+Your company wants to report costs **by department**.
 
-- A) Resource lock
-- B) `costCenter` gibi bir **tag**
-- C) Ek bir subscription rolü
-- D) Daha yüksek bir region
+What should you add to the resources?
+
+- A) A resource lock
+- B) A **tag**, such as `costCenter`
+- C) An additional subscription role
+- D) A different region
 
 <details><summary>Cevap</summary>
 
@@ -100,22 +114,27 @@ Bir şirket, maliyetleri **departmanlara göre** raporlamak istiyor. Kaynaklara 
 </details>
 
 #### Soru 8: Evet / Hayır
+For each of the following statements, select **Yes** if the statement is true. Otherwise, select **No**.
 
-- a) Bir resource group'a eklenen tag'ler, gruptaki kaynaklara varsayılan olarak otomatik uygulanır. — Evet: ☐ · Hayır: ☐
-- b) Azure Policy, eksik tag'lerin resource group'tan kaynaklara kopyalanması için kullanılabilir. — Evet: ☐ · Hayır: ☐
-- **c) Tag'ler anahtar-değer çiftlerinden oluşur.** — Evet: ☐ · Hayır: ☐
+NOTE: Each correct selection is worth one point.
+
+- a) Tags that are added to a resource group are applied automatically to the resources in the group by default. — Yes: ☐ · No: ☐
+- b) Azure Policy can be used to copy missing tags from a resource group to its resources. — Yes: ☐ · No: ☐
+- c) Tags consist of name-value pairs. — Yes: ☐ · No: ☐
 
 <details><summary>Cevap</summary>
 
-**a) Hayır · b) Evet · c) Evet.** Tag'ler miras alınmaz; Policy (Modify etkisi, ör. *Inherit a tag from the resource group if missing*) bunu sağlar.
+**a) No · b) Yes · c) Yes.** Tag'ler miras alınmaz; Policy (Modify etkisi, ör. *Inherit a tag from the resource group if missing*) bunu sağlar.
 </details>
 
 #### Soru 9: Tek seçim
-Bir şirket, Software Assurance kapsamındaki mevcut **Windows Server ve SQL Server lisanslarını** Azure'daki VM'lerde kullanarak maliyetini düşürmek istiyor. Hangi seçenek bunu sağlar?
+Your company wants to reduce costs by using its existing **Windows Server and SQL Server licenses** that have Software Assurance on Azure virtual machines.
 
-- A) Spot VM
+What should the company use?
+
+- A) Azure Spot Virtual Machines
 - B) Azure Hybrid Benefit
-- C) Dev/test fiyatlandırması
+- C) Dev/Test pricing
 - D) Azure Marketplace
 
 <details><summary>Cevap</summary>
@@ -123,13 +142,15 @@ Bir şirket, Software Assurance kapsamındaki mevcut **Windows Server ve SQL Ser
 **B.** Azure Hybrid Benefit, mevcut lisansların Azure'da kullanılmasıyla lisans maliyetini düşürür.
 </details>
 
-#### Soru 10: Senaryo
-Bir uygulamanın veritabanı sunucusu önümüzdeki üç yıl 7/24 aynı boyutta çalışacak. **En büyük indirimi** hangi seçenek sağlar?
+#### Soru 10: Tek seçim
+The database server of an application will run 24/7 at the same size for the next three years.
+
+Which option provides the **largest discount**?
 
 - A) Pay-as-you-go
-- B) 3 yıllık reservation
-- C) Spot VM
-- D) Ücretsiz hesap
+- B) A three-year Azure reservation
+- C) Azure Spot Virtual Machines
+- D) An Azure free account
 
 <details><summary>Cevap</summary>
 
@@ -137,12 +158,14 @@ Bir uygulamanın veritabanı sunucusu önümüzdeki üç yıl 7/24 aynı boyutta
 </details>
 
 #### Soru 11: Tek seçim
-Bir geliştirici bir VM'i sildi, ancak ertesi ay faturada hâlâ o VM'e ait **disk ve public IP** ücretleri görülüyor. Bu hangi maliyet faktörüne örnektir?
+A developer deleted a virtual machine, but the next month's invoice still shows **disk and public IP address** charges for the virtual machine.
 
-- A) Coğrafya
-- B) Bakım (unutulan/kullanılmayan kaynaklar)
+Which cost factor does this illustrate?
+
+- A) Geography
+- B) Maintenance (orphaned or unused resources)
 - C) Azure Marketplace
-- D) Subscription türü
+- D) Subscription type
 
 <details><summary>Cevap</summary>
 
@@ -150,38 +173,48 @@ Bir geliştirici bir VM'i sildi, ancak ertesi ay faturada hâlâ o VM'e ait **di
 </details>
 
 #### Soru 12: Eşleştirme
-Her ihtiyacı araçla eşleştirin: **Pricing Calculator · Cost Management (cost analysis) · Cost Management (budgets) · Azure Advisor**
+Match the tools to the correct requirements.
 
-1. Geçen ayın gerçekleşen maliyetini servis bazında görmek
-2. Az kullanılan VM'leri küçültme önerisi almak
-3. Yeni bir projenin tahmini aylık maliyetini çıkarmak
-4. Harcama eşiği aşılınca uyarı almak
+To answer, drag the appropriate tool from the column on the left to its requirement on the right. Each tool may be used once, more than once, or not at all.
+
+NOTE: Each correct match is worth one point.
+
+**Tools:** Azure pricing calculator · Cost analysis (Microsoft Cost Management) · Budgets (Microsoft Cost Management) · Azure Advisor
+
+1. View last month's actual cost per service — ☐
+2. Get a recommendation to resize underutilized virtual machines — ☐
+3. Estimate the monthly cost of a new project — ☐
+4. Receive an alert when a spending threshold is exceeded — ☐
 
 <details><summary>Cevap</summary>
 
-**1 → Cost analysis · 2 → Advisor · 3 → Pricing Calculator · 4 → Budgets.**
+**1 → Cost analysis · 2 → Azure Advisor · 3 → Pricing calculator · 4 → Budgets.**
 </details>
 
 #### Soru 13: Tek seçim
-Bir şirket Azure Marketplace'ten ücretli, üçüncü taraf bir yazılım imajıyla VM dağıtıyor. Fatura hakkında hangisi doğrudur?
+Your company deploys a virtual machine from a paid, third-party software image in Azure Marketplace.
 
-- A) Yalnızca Microsoft'un VM ücreti ödenir
-- B) VM ücretine ek olarak satıcının yazılım ücreti de ödenebilir
-- C) Marketplace ürünleri her zaman ücretsizdir
-- D) Marketplace ürünleri yalnızca Enterprise Agreement ile alınabilir
+Which statement about the billing is true?
+
+- A) Only the Microsoft virtual machine charge is paid.
+- B) The vendor's software charge can be paid in addition to the virtual machine charge.
+- C) Azure Marketplace products are always free.
+- D) Azure Marketplace products can be purchased only through an Enterprise Agreement.
 
 <details><summary>Cevap</summary>
 
 **B.** Marketplace ürünlerinde Azure altyapı ücreti + yayıncının (satıcının) ürün ücreti olabilir.
 </details>
 
-#### Soru 14: Senaryo
-Bir şirketin geliştirme ortamındaki VM'ler yalnızca hafta içi mesai saatlerinde kullanılıyor. Maliyeti düşürmek için **en uygun** adım hangisidir?
+#### Soru 14: Tek seçim
+The virtual machines in your company's development environment are used only during business hours on weekdays.
 
-- A) VM'leri 3 yıllık reservation'a almak
-- B) Mesai dışında VM'leri otomatik kapatmak (deallocate) ve dev/test fiyatlandırmasını kullanmak
-- C) VM'leri başka bir bölgeye taşımak
-- D) VM'lere daha çok tag eklemek
+What should you do to reduce costs?
+
+- A) Purchase three-year reservations for the virtual machines.
+- B) Automatically stop (deallocate) the virtual machines outside business hours and use Dev/Test pricing.
+- C) Move the virtual machines to another region.
+- D) Add more tags to the virtual machines.
 
 <details><summary>Cevap</summary>
 
@@ -189,22 +222,27 @@ Bir şirketin geliştirme ortamındaki VM'ler yalnızca hafta içi mesai saatler
 </details>
 
 #### Soru 15: Evet / Hayır
+For each of the following statements, select **Yes** if the statement is true. Otherwise, select **No**.
 
-- a) Pricing Calculator'ın sonucu bir tahmindir; gerçek fatura kullanıma göre farklı olabilir. — Evet: ☐ · Hayır: ☐
-- **b) Pricing Calculator'ı kullanmak için bir Azure aboneliği gerekir.** — Evet: ☐ · Hayır: ☐
-- c) Pricing Calculator'da reservation ve Azure Hybrid Benefit gibi seçeneklerin etkisi görülebilir. — Evet: ☐ · Hayır: ☐
+NOTE: Each correct selection is worth one point.
+
+- a) The result of the Azure pricing calculator is an estimate, and the actual invoice can differ based on usage. — Yes: ☐ · No: ☐
+- b) You must have an Azure subscription to use the Azure pricing calculator. — Yes: ☐ · No: ☐
+- c) The Azure pricing calculator can show the effect of options such as reservations and Azure Hybrid Benefit. — Yes: ☐ · No: ☐
 
 <details><summary>Cevap</summary>
 
-**a) Evet · b) Hayır · c) Evet.** Calculator herkese açıktır; satın alma seçeneklerini karşılaştırmaya izin verir; sonuç tahmindir.
+**a) Yes · b) No · c) Yes.** Calculator herkese açıktır; satın alma seçeneklerini karşılaştırmaya izin verir; sonuç tahmindir.
 </details>
 
 #### Soru 16: Tek seçim
-Bir kuruluş, kimsenin `costCenter` tag'i olmadan kaynak oluşturamamasını istiyor. Ne kullanmalıdır?
+An organization wants to ensure that nobody can create resources without a `costCenter` tag.
 
-- A) Cost Management budget
-- B) Azure Policy (*Require a tag* — Deny etkisi)
-- C) Resource lock (ReadOnly)
+What should the organization use?
+
+- A) A budget in Microsoft Cost Management
+- B) Azure Policy (*Require a tag on resources*, with the Deny effect)
+- C) A ReadOnly resource lock
 - D) Azure Advisor
 
 <details><summary>Cevap</summary>
@@ -212,26 +250,32 @@ Bir kuruluş, kimsenin `costCenter` tag'i olmadan kaynak oluşturamamasını ist
 **B.** Tag'i zorunlu kılmak Azure Policy'nin işidir (→ C1.12). Budget uyarır; lock silme/değiştirmeyi engeller; Advisor öneri verir.
 </details>
 
-#### Soru 17: Senaryo (hesap)
-Kendi datacenter'ında 3 yıllık maliyet: 1. yıl 380.000 $ (donanım peşin dahil), 2. ve 3. yıllar 100.000'er $. Azure'da aynı iş yükü her yıl 90.000 $. Aşağıdakilerden hangisi doğrudur?
+#### Soru 17: Çoklu seçim (iki doğru cevap)
+Your company is comparing the three-year cost of running a workload in its own datacenter with the cost of running the same workload in Azure.
 
-- A) On-prem 3 yılda daha ucuzdur
-- B) Azure 3 yılda yaklaşık 310.000 $ daha ucuzdur ve harcama yıllara eşit yayılır
-- C) Azure'da 1. yıl donanım için peşin ödeme gerekir
-- D) İki seçenek de aynı maliyettedir
+Which **two** costs should be included for the **on-premises** option to make a fair comparison? Each correct answer presents part of the solution.
+
+NOTE: Each correct selection is worth one point.
+
+- A) Server hardware purchases
+- B) Power, cooling, and datacenter staff
+- C) Azure outbound data transfer charges
+- D) Azure reservation commitments
 
 <details><summary>Cevap</summary>
 
-**B.** On-prem: 380.000 + 100.000 + 100.000 = 580.000 $; Azure: 3 × 90.000 = 270.000 $; fark 310.000 $. On-prem'de harcama 1. yılda yığılır (CapEx), Azure'da dönemseldir (OpEx). Kendi rakamlarınla aynı tabloyu kur: on-prem tarafında donanım + yazılım lisansı + enerji/soğutma + personel, Azure tarafında yıllık işletme gideri; ikisini aynı yıl sayısı için topla.
+**A ve B.** Adil bir karşılaştırma için on-prem tarafında donanım + yazılım lisansı + enerji/soğutma + personel gibi **tüm** sahip olma maliyetleri toplanır; Azure tarafında ise yıllık işletme gideri. C ve D Azure tarafının kalemleridir. Örnek: on-prem 380.000 $ (1. yıl, donanım peşin) + 2 × 100.000 $ = 580.000 $; Azure 3 × 90.000 $ = 270.000 $. On-prem'de harcama 1. yılda yığılır (CapEx), Azure'da yıllara eşit yayılır (OpEx).
 </details>
 
 #### Soru 18: Tek seçim
-Bir şirket kesintiye dayanıklı, gece çalışan toplu veri işleme işlerinin maliyetini **en aza** indirmek istiyor; işler kesilirse yeniden başlatılabiliyor. Hangi seçenek **en uygundur**?
+Your company wants to **minimize** the cost of interruptible batch data-processing jobs that run at night. The jobs can be restarted if they are interrupted.
 
-- A) Spot VM
-- B) 3 yıllık reservation
+Which option should you recommend?
+
+- A) Azure Spot Virtual Machines
+- B) A three-year Azure reservation
 - C) Azure Hybrid Benefit
-- D) Premium SSD diskler
+- D) Premium SSD disks
 
 <details><summary>Cevap</summary>
 
@@ -239,11 +283,13 @@ Bir şirket kesintiye dayanıklı, gece çalışan toplu veri işleme işlerinin
 </details>
 
 #### Soru 19: Tek seçim
-Bir öğrenci, ücretsiz Azure kredisi kullanıyor ve kredi bittiğinde **kaynakların otomatik olarak devre dışı kalmasını**, hiçbir ek ücret doğmamasını istiyor. Hangi mekanizma bunu sağlar?
+A student uses free Azure credits and wants **resources to be disabled automatically** when the credits run out, so that no additional charges are incurred.
 
-- A) Cost Management budget (yalnızca e-posta uyarısı)
-- B) Pricing Calculator
-- C) Subscription'ın **spending limit** (harcama limiti) özelliği
+Which mechanism provides this?
+
+- A) A budget in Microsoft Cost Management (email alert only)
+- B) The Azure pricing calculator
+- C) The **spending limit** of the subscription
 - D) Resource tags
 
 <details><summary>Cevap</summary>
@@ -252,12 +298,18 @@ Bir öğrenci, ücretsiz Azure kredisi kullanıyor ve kredi bittiğinde **kaynak
 </details>
 
 #### Soru 20: Eşleştirme
-Her raporlama ihtiyacını doğru tag ile eşleştirin: **env · costCenter · project · owner**
+Match the tags to the correct reporting requirements.
 
-1. Bir kaynakta sorun çıktığında kime ulaşılacağını bilmek
-2. Üretim ile test ortamlarının maliyetini ayrı görmek
-3. Faturayı departman bütçelerine dağıtmak
-4. E-ticaret girişiminin toplam bulut maliyetini çıkarmak
+To answer, drag the appropriate tag from the column on the left to its requirement on the right. Each tag may be used once, more than once, or not at all.
+
+NOTE: Each correct match is worth one point.
+
+**Tags:** env · costCenter · project · owner
+
+1. Know whom to contact when a resource has a problem — ☐
+2. View the costs of the production and test environments separately — ☐
+3. Allocate the invoice to department budgets — ☐
+4. Calculate the total cloud cost of an e-commerce initiative — ☐
 
 <details><summary>Cevap</summary>
 
@@ -265,12 +317,14 @@ Her raporlama ihtiyacını doğru tag ile eşleştirin: **env · costCenter · p
 </details>
 
 #### Soru 21: Çoklu seçim (iki doğru cevap)
-Bir storage account'un **aylık depolama maliyetini** aşağıdakilerden **hangi ikisi** doğrudan etkiler?
+Which **two** factors directly affect the **monthly storage cost** of a storage account? Each correct answer presents a complete solution.
 
-- A) Seçilen redundancy seçeneği (ör. LRS yerine GZRS)
-- B) Hesaba erişen kullanıcıların Entra ID'deki görünen adları
-- C) Verinin bulunduğu access tier (Hot, Cool, Cold, Archive)
-- D) Hesaba atanan tag sayısı
+NOTE: Each correct selection is worth one point.
+
+- A) The selected redundancy option, such as GZRS instead of LRS
+- B) The display names in Microsoft Entra ID of the users who access the account
+- C) The access tier of the data (Hot, Cool, Cold, or Archive)
+- D) The number of tags assigned to the account
 
 <details><summary>Cevap</summary>
 
@@ -278,12 +332,16 @@ Bir storage account'un **aylık depolama maliyetini** aşağıdakilerden **hangi
 </details>
 
 #### Soru 22: Çoklu seçim (iki doğru cevap)
-Bir şirket Azure faturasını düşürmek istiyor. Aşağıdakilerden **hangi ikisi** geçerli **cost optimization** adımlarıdır?
+Your company wants to reduce its Azure bill.
 
-- A) Az kullanılan VM'leri daha küçük bir boyuta indirmek (right-sizing)
-- B) Tüm storage hesaplarını LRS'ten RA-GZRS'e yükseltmek
-- C) Kullanılmayan diskleri ve public IP'leri silmek
-- D) Tüm kaynakları pay-as-you-go'dan çıkarıp her birine 3 yıllık reservation almak
+Which **two** actions are valid **cost optimization** steps? Each correct answer presents a complete solution.
+
+NOTE: Each correct selection is worth one point.
+
+- A) Resize underutilized virtual machines to a smaller size (right-sizing).
+- B) Upgrade all storage accounts from LRS to RA-GZRS.
+- C) Delete unused disks and public IP addresses.
+- D) Purchase a three-year reservation for every resource, regardless of usage.
 
 <details><summary>Cevap</summary>
 
@@ -291,12 +349,14 @@ Bir şirket Azure faturasını düşürmek istiyor. Aşağıdakilerden **hangi i
 </details>
 
 #### Soru 23: Tek seçim
-Bir şirket, uygulamasının Azure'dan **internete** gönderdiği veri miktarı arttıkça faturanın da arttığını fark ediyor; içeri yüklenen veri ise faturayı etkilemiyor. Bu durum hangi maliyet faktörünü gösterir?
+Your company notices that its invoice increases as the amount of data that its application sends from Azure **to the internet** increases. Data uploaded into Azure does not affect the invoice.
 
-- A) Bölge (region) fiyat farkı
-- B) Ağ bant genişliği — giden (egress) trafik ücretlidir, gelen trafik genellikle ücretsizdir
-- C) Subscription türü
-- D) Tag eksikliği
+Which cost factor does this illustrate?
+
+- A) Price differences between regions
+- B) Network bandwidth: outbound (egress) traffic is charged, and inbound traffic is generally free
+- C) Subscription type
+- D) Missing tags
 
 <details><summary>Cevap</summary>
 
